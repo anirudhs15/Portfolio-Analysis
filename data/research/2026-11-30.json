@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "market_wrap": {
+    "text": "Nifty jumped 2.12% to 26,150.55 and the Sensex 2.02% to 85,021, the Nifty's first close above 26,000 in 11 months, on strong global cues, easing crude oil and record foreign inflows of about ₹1.54 lakh crore in November. Every sector except media rose, led by PSU banks, IT, metals and private banks; mid and small caps gained about 1% each. MCX gold and silver slipped as the dollar stayed firm.",
+    "source_name": "Moneycontrol",
+    "source_url": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"
+  },
+  "reasons": [
+    {"match": ["KRONOX"], "theme": "Small caps", "driver": "Company / other",
+     "reason": "No company news found today. The stock rose with the small-cap rally and touched about 9% higher intraday before closing up 6.3%; a report on the move found no new announcement behind it.",
+     "sentiment": "positive",
+     "sources": [{"name": "Univest", "url": "https://univest.in/blogs/why-kronox-lab-sciences-ltd-share-price-rise-today-2026"}]},
+    {"match": ["NETWEB"], "theme": "IT rally", "driver": "Market",
+     "reason": "Rose with the broad market and the IT index (Nifty IT +2.1%) as global AI and chip stocks rebounded; no company news found today.",
+     "sentiment": "positive",
+     "sources": [{"name": "Moneycontrol closing report", "url": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"},
+                 {"name": "ETV Bharat", "url": "https://www.etvbharat.com/en/business/stock-market-news-on-november-30-bse-sensex-nifty-top-stocks-crude-oil-prices-fii-buying-enn26113001103"}]},
+    {"match": ["HAPPSTMNDS"], "theme": "Stock weakness", "driver": "Company / other",
+     "reason": "No company news found today. It fell even as the IT index rose 2%, continuing a slide that took it to a 52-week low of ₹272.6 on 27 Nov amid rising debt and interest costs and a higher promoter pledge (25%).",
+     "sentiment": "negative",
+     "sources": [{"name": "MarketsMojo", "url": "https://www.marketsmojo.com/news/stocks-in-action/happiest-minds-technologies-ltd-falls-to-52-week-low-of-rs2726-4276322"}]},
+    {"match": ["SILVERBEES"], "theme": "Silver", "driver": "Commodity",
+     "reason": "Domestic silver gave up its morning gains and slipped on profit-taking after last week's sharp rebound, with a firm US dollar and higher Treasury yields, even though COMEX silver was higher.",
+     "sentiment": "negative",
+     "sources": [{"name": "Upstox gold & silver tracker", "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"}]},
+    {"match": ["GOLDBEES"], "theme": "Gold", "driver": "Commodity",
+     "reason": "MCX gold fell about 0.5% to around ₹1.25 lakh per 10 g on profit-taking, a firm dollar and higher US yields.",
+     "sentiment": "negative",
+     "sources": [{"name": "Upstox gold & silver tracker", "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"}]}
+  ],
+  "news": []
+}
