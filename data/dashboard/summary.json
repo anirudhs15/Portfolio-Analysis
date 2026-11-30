@@ -1,35 +1,35 @@
 [
  {
   "as_of": "2026-11-30",
-  "mode": "close",
-  "generated_at": "2026-11-30T15:42:15+05:30",
-  "total_value": 588372.34,
-  "day_inr": -91.89,
-  "day_pct": -0.02,
+  "mode": "night",
+  "generated_at": "2026-11-30T21:45:45+05:30",
+  "total_value": 591492.85,
+  "day_inr": 3028.61,
+  "day_pct": 0.51,
   "nifty_pct": 2.12,
-  "vs_nifty_pct": -2.14,
+  "vs_nifty_pct": -1.61,
   "invested": 655740.86,
-  "gain_inr": -67459.87,
-  "gain_pct": -10.29,
+  "gain_inr": -64339.93,
+  "gain_pct": -9.81,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 588280.98,
+  "value_with_cost": 591400.94,
   "no_cost": [
    {
     "name": "CPSE ETF",
-    "value": 91.36
+    "value": 91.92
    }
   ],
   "holdings_count": 24,
   "stocks_count": 9,
   "funds_count": 15,
   "effective_holdings": 12.7,
-  "top5_pct": 54.0,
-  "volatility_pct": 17.86,
+  "top5_pct": 53.6,
+  "volatility_pct": 17.93,
   "beta": 0.81,
-  "max_drawdown_pct": -19.82,
-  "sharpe": 0.4,
-  "one_year_return_pct": 13.6,
-  "movers_count": 3,
+  "max_drawdown_pct": -19.88,
+  "sharpe": 0.37,
+  "one_year_return_pct": 13.05,
+  "movers_count": 6,
   "market_wrap": "Nifty jumped 2.12% to 26,150.55 and the Sensex 2.02% to 85,021, the Nifty's first close above 26,000 in 11 months, on strong global cues, easing crude oil and record foreign inflows of about ₹1.54 lakh crore in November. Every sector except media rose, led by PSU banks, IT, metals and private banks; mid and small caps gained about 1% each. MCX gold and silver slipped as the dollar stayed firm.",
   "market_wrap_source": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"
  }

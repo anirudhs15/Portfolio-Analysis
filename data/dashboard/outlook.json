@@ -1,11 +1,11 @@
 [
  {
   "theme": "Silver",
-  "view": "Silver and gold have rebounded for two days from near one-year lows on value buying (Silver BeES +4.2% and Gold BeES +2.8% on 27 November), but stronger-than-expected US inflation has kept a December US rate rise priced in, which has been the main pressure on bullion.",
+  "view": "Silver rallied sharply on 27 November from 14-month lows (COMEX silver up about 8% that morning) but gave back part of it on 30 November on profit-taking, a firm dollar and higher US yields. A December US rate rise is still priced in, which has been the main pressure on bullion.",
   "watch": "The 8–9 December Fed decision and the dollar.",
   "tone": "cautious",
-  "source_name": "Upstox gold & silver tracker (27 Nov)",
-  "source_url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/"
+  "source_name": "Upstox gold & silver tracker (30 Nov)",
+  "source_url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"
  },
  {
   "theme": "Small & mid caps",
@@ -33,10 +33,10 @@
  },
  {
   "theme": "Interest rates",
-  "view": "The RBI is in a tightening phase, which tends to lower bond prices in the short term and raise yields on new bonds.",
+  "view": "The RBI raised the repo rate to 5.50% in October with a 'calibrated tightening' stance. Crude has since fallen and foreign inflows have returned, easing one inflation pressure; the 4 December decision could be a hike, a pause, or a pause with softer guidance.",
   "watch": "RBI decision on 4 December.",
   "tone": "cautious",
-  "source_name": "5paisa",
-  "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+  "source_name": "Univest (RBI December preview)",
+  "source_url": "https://univest.in/blogs/rbi-policy-december-2026-preview"
  }
 ]

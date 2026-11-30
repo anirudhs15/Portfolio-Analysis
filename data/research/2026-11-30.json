@@ -6,27 +6,186 @@
     "source_url": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"
   },
   "reasons": [
-    {"match": ["KRONOX"], "theme": "Small caps", "driver": "Company / other",
-     "reason": "No company news found today. The stock rose with the small-cap rally and touched about 9% higher intraday before closing up 6.3%; a report on the move found no new announcement behind it.",
-     "sentiment": "positive",
-     "sources": [{"name": "Univest", "url": "https://univest.in/blogs/why-kronox-lab-sciences-ltd-share-price-rise-today-2026"}]},
-    {"match": ["NETWEB"], "theme": "IT rally", "driver": "Market",
-     "reason": "Rose with the broad market and the IT index (Nifty IT +2.1%) as global AI and chip stocks rebounded; no company news found today.",
-     "sentiment": "positive",
-     "sources": [{"name": "Moneycontrol closing report", "url": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"},
-                 {"name": "ETV Bharat", "url": "https://www.etvbharat.com/en/business/stock-market-news-on-november-30-bse-sensex-nifty-top-stocks-crude-oil-prices-fii-buying-enn26113001103"}]},
-    {"match": ["HAPPSTMNDS"], "theme": "Stock weakness", "driver": "Company / other",
-     "reason": "No company news found today. It fell even as the IT index rose 2%, continuing a slide that took it to a 52-week low of ₹272.6 on 27 Nov amid rising debt and interest costs and a higher promoter pledge (25%).",
-     "sentiment": "negative",
-     "sources": [{"name": "MarketsMojo", "url": "https://www.marketsmojo.com/news/stocks-in-action/happiest-minds-technologies-ltd-falls-to-52-week-low-of-rs2726-4276322"}]},
-    {"match": ["SILVERBEES"], "theme": "Silver", "driver": "Commodity",
-     "reason": "Domestic silver gave up its morning gains and slipped on profit-taking after last week's sharp rebound, with a firm US dollar and higher Treasury yields, even though COMEX silver was higher.",
-     "sentiment": "negative",
-     "sources": [{"name": "Upstox gold & silver tracker", "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"}]},
-    {"match": ["GOLDBEES"], "theme": "Gold", "driver": "Commodity",
-     "reason": "MCX gold fell about 0.5% to around ₹1.25 lakh per 10 g on profit-taking, a firm dollar and higher US yields.",
-     "sentiment": "negative",
-     "sources": [{"name": "Upstox gold & silver tracker", "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"}]}
+    {
+      "match": [
+        "KRONOX"
+      ],
+      "theme": "Small caps",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock rose with the small-cap rally and touched about 9% higher intraday before closing up 6.3%; a report on the move found no new announcement behind it.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Univest",
+          "url": "https://univest.in/blogs/why-kronox-lab-sciences-ltd-share-price-rise-today-2026"
+        }
+      ]
+    },
+    {
+      "match": [
+        "NETWEB"
+      ],
+      "theme": "IT rally",
+      "driver": "Market",
+      "reason": "Rose with the broad market and the IT index (Nifty IT +2.1%) as global AI and chip stocks rebounded; no company news found today.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Moneycontrol closing report",
+          "url": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/business/stock-market-news-on-november-30-bse-sensex-nifty-top-stocks-crude-oil-prices-fii-buying-enn26113001103"
+        }
+      ]
+    },
+    {
+      "match": [
+        "HAPPSTMNDS"
+      ],
+      "theme": "Stock weakness",
+      "driver": "Company / other",
+      "reason": "No company news found today. It fell even as the IT index rose 2%, continuing a slide that took it to a 52-week low of ₹272.6 on 27 Nov amid rising debt and interest costs and a higher promoter pledge (25%).",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "MarketsMojo",
+          "url": "https://www.marketsmojo.com/news/stocks-in-action/happiest-minds-technologies-ltd-falls-to-52-week-low-of-rs2726-4276322"
+        }
+      ]
+    },
+    {
+      "match": [
+        "SILVERBEES"
+      ],
+      "theme": "Silver",
+      "driver": "Commodity",
+      "reason": "Domestic silver gave up its morning gains and slipped on profit-taking after last week's sharp rebound, with a firm US dollar and higher Treasury yields, even though COMEX silver was higher.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "Upstox gold & silver tracker",
+          "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"
+        }
+      ]
+    },
+    {
+      "match": [
+        "GOLDBEES"
+      ],
+      "theme": "Gold",
+      "driver": "Commodity",
+      "reason": "MCX gold fell about 0.5% to around ₹1.25 lakh per 10 g on profit-taking, a firm dollar and higher US yields.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "Upstox gold & silver tracker",
+          "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"
+        }
+      ]
+    },
+    {
+      "match": [
+        "150615",
+        "149760",
+        "150737"
+      ],
+      "theme": "Silver",
+      "driver": "Commodity",
+      "reason": "These are 27 November NAVs (fund-of-funds report a day late), catching Friday's silver rally: COMEX silver jumped about 8% and MCX silver about 4–5% on value buying after a fall to 14-month lows. Silver slipped today (Silver BeES −1.8%), which should show in the next NAVs.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Upstox gold & silver tracker (27 Nov)",
+          "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/"
+        }
+      ]
+    }
   ],
-  "news": []
+  "news": [],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "event": "RBI interest-rate decision",
+      "detail": "Meeting runs 2–4 December. The RBI raised the repo rate to 5.50% in October; since then crude has fallen and foreign money has returned, so a pause and another hike are both being discussed. The outcome matters for your bond fund and for small and mid caps.",
+      "affects": "Bond fund, small & mid caps",
+      "source_name": "Univest (RBI December preview)",
+      "source_url": "https://univest.in/blogs/rbi-policy-december-2026-preview"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "US Federal Reserve rate decision",
+      "detail": "Meeting runs 8–9 December; after hotter-than-expected October core inflation (25 Nov), markets fully price a quarter-point rise, the main pressure on silver and gold lately.",
+      "affects": "Silver and gold funds (about 30% of the portfolio)",
+      "source_name": "StockAnalysis (US PCE, October 2026)",
+      "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US PCE inflation (November)",
+      "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
+      "affects": "Silver and gold funds",
+      "source_name": "StockAnalysis (US PCE, October 2026)",
+      "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+    },
+    {
+      "date": "2027-01-15",
+      "event": "December-quarter results season begins (approx.)",
+      "detail": "Companies usually report from mid-January to mid-February; results moved Manorama, Hindustan Copper and KRN this quarter.",
+      "affects": "All 9 stocks",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "date": "2027-02-05",
+      "event": "Next RBI decision after December",
+      "detail": "Meeting runs 3–5 February 2027.",
+      "affects": "Bond fund, rate-sensitive holdings",
+      "source_name": "5paisa",
+      "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+    }
+  ],
+  "outlook": [
+    {
+      "theme": "Silver",
+      "view": "Silver rallied sharply on 27 November from 14-month lows (COMEX silver up about 8% that morning) but gave back part of it on 30 November on profit-taking, a firm dollar and higher US yields. A December US rate rise is still priced in, which has been the main pressure on bullion.",
+      "watch": "The 8–9 December Fed decision and the dollar.",
+      "tone": "cautious",
+      "source_name": "Upstox gold & silver tracker (30 Nov)",
+      "source_url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"
+    },
+    {
+      "theme": "Small & mid caps",
+      "view": "They have outperformed large caps this year, but lagged today's bank-led rally (Nifty Smallcap 100 −0.13%) and tend to fall harder when rates rise or foreign investors sell.",
+      "watch": "RBI decision on 4 December and foreign investor flows.",
+      "tone": "mixed",
+      "source_name": "Business Standard market close",
+      "source_url": "https://www.business-standard.com/markets/news/stock-market-live-november-20-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126112000118_1.html"
+    },
+    {
+      "theme": "Technology",
+      "view": "Indian IT services stocks led the 27 November fall (HCL Tech, Infosys and TCS down about 2.5–2.8%) on proposed US tariffs on trading partners including India; Geojit also flagged that a revival in Asian AI stocks could divert flows away from India.",
+      "watch": "US tariff decisions and December-quarter results from January.",
+      "tone": "mixed",
+      "source_name": "Business Today (closing bell, 27 Nov)",
+      "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-989-pts-nifty-ends-at-25607-what-fridays-market-fall-reflects-569980-2026-11-27"
+    },
+    {
+      "theme": "Copper & metals",
+      "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
+      "watch": "Global copper prices and the dollar.",
+      "tone": "mixed",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+    },
+    {
+      "theme": "Interest rates",
+      "view": "The RBI raised the repo rate to 5.50% in October with a 'calibrated tightening' stance. Crude has since fallen and foreign inflows have returned, easing one inflation pressure; the 4 December decision could be a hike, a pause, or a pause with softer guidance.",
+      "watch": "RBI decision on 4 December.",
+      "tone": "cautious",
+      "source_name": "Univest (RBI December preview)",
+      "source_url": "https://univest.in/blogs/rbi-policy-december-2026-preview"
+    }
+  ]
 }
