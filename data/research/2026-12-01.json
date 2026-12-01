@@ -77,9 +77,67 @@
           "url": "https://scanx.trade/stock-market-news/companies/krn-heat-exchanger-host-investor-meets-neemrana/56808918"
         }
       ]
+    },
+    {
+      "match": [
+        "118632"
+      ],
+      "theme": "Market rally",
+      "driver": "Market",
+      "reason": "Tracked Monday's broad rally, when the Nifty jumped 2.1% to 26,150 on record foreign inflows, firm Asian markets, a stronger rupee and lower crude, led by banks, IT, FMCG and realty. Today's NAV was not yet published, so this is the 30 November NAV; today's 1% Nifty fall should show in the next one.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Moneycontrol closing report (30 Nov)",
+          "url": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"
+        }
+      ]
+    },
+    {
+      "match": [
+        "127042"
+      ],
+      "theme": "Market rally",
+      "driver": "Market",
+      "reason": "Rose with Monday's rally, which broadened into mid and small caps as the Nifty gained 2.1% on record foreign inflows and lower crude. Today's NAV was not yet published, so this is the 30 November NAV; today's 1% Nifty fall should show in the next one.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Moneycontrol closing report (30 Nov)",
+          "url": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"
+        }
+      ]
+    },
+    {
+      "match": [
+        "140107"
+      ],
+      "theme": "Market rally",
+      "driver": "Market",
+      "reason": "The PSU basket rose with Monday's broad 2.1% Nifty rally on record foreign inflows, a stronger rupee and lower crude; no fund-specific news. Today's NAV was not yet published, so this is the 30 November NAV; today's 1% Nifty fall should show in the next one.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Moneycontrol closing report (30 Nov)",
+          "url": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"
+        }
+      ]
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "date": "2026-12-01",
+      "holding": "Hindustan Copper",
+      "match": [
+        "HINDCOPPER"
+      ],
+      "headline": "Anand Rathi trims Hindustan Copper target to ₹625 (Buy kept); Citi has a Sell with ₹365",
+      "summary": "The stock is down about 21% in three months as COMEX copper fell about 16% since September on an unwind of AI-linked trades, rising inventories and expected US rate rises. Anand Rathi links part of the fall to the government's August OFS; Citi cites weak demand and rate-hike risk.",
+      "impact": "negative",
+      "source_name": "Business Today",
+      "source_url": "https://www.businesstoday.in/markets/stocks/story/hindustan-copper-shares-move-in-line-global-metal-rates-down-21-in-three-months-whats-next-570529-2026-12-01"
+    }
+  ],
   "events": [
     {
       "date": "2026-12-04",
