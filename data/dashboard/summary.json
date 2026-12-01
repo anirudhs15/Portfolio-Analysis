@@ -1,18 +1,18 @@
 [
  {
-  "as_of": "2026-11-30",
-  "mode": "night",
-  "generated_at": "2026-11-30T21:45:45+05:30",
-  "total_value": 591492.85,
-  "day_inr": 3028.61,
-  "day_pct": 0.51,
-  "nifty_pct": 2.12,
-  "vs_nifty_pct": -1.61,
+  "as_of": "2026-12-01",
+  "mode": "close",
+  "generated_at": "2026-12-01T15:42:34+05:30",
+  "total_value": 592499.19,
+  "day_inr": 1006.34,
+  "day_pct": 0.17,
+  "nifty_pct": -0.98,
+  "vs_nifty_pct": 1.15,
   "invested": 655740.86,
-  "gain_inr": -64339.93,
-  "gain_pct": -9.81,
+  "gain_inr": -63333.59,
+  "gain_pct": -9.66,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 591400.94,
+  "value_with_cost": 592407.28,
   "no_cost": [
    {
     "name": "CPSE ETF",
@@ -22,15 +22,15 @@
   "holdings_count": 24,
   "stocks_count": 9,
   "funds_count": 15,
-  "effective_holdings": 12.7,
-  "top5_pct": 53.6,
-  "volatility_pct": 17.93,
+  "effective_holdings": 12.8,
+  "top5_pct": 53.5,
+  "volatility_pct": 17.95,
   "beta": 0.81,
   "max_drawdown_pct": -19.88,
-  "sharpe": 0.37,
-  "one_year_return_pct": 13.05,
-  "movers_count": 6,
-  "market_wrap": "Nifty jumped 2.12% to 26,150.55 and the Sensex 2.02% to 85,021, the Nifty's first close above 26,000 in 11 months, on strong global cues, easing crude oil and record foreign inflows of about ₹1.54 lakh crore in November. Every sector except media rose, led by PSU banks, IT, metals and private banks; mid and small caps gained about 1% each. MCX gold and silver slipped as the dollar stayed firm.",
-  "market_wrap_source": "https://www.moneycontrol.com/news/business/markets/sensex-gains-900-pts-nifty-above-25-850-easing-crude-prices-among-key-factors-behind-market-rise-14091448.html"
+  "sharpe": 0.39,
+  "one_year_return_pct": 13.51,
+  "movers_count": 4,
+  "market_wrap": "Nifty fell 0.98% to 25,893.25 and the Sensex 0.63% to 84,483 as investors booked profits after November's strong rally. Every sector except media and consumer durables ended lower: auto fell about 2% after weaker-than-expected November sales from some makers, with realty, PSU banks and IT also down. Small caps bucked the trend (smallcap index +0.8%) while mid caps slipped 0.4%.",
+  "market_wrap_source": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-01-12-2026-alpha-liveblog-14092215.html"
  }
 ]
