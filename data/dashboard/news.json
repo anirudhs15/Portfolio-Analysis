@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-02",
+  "holding": "Vikram Solar",
+  "headline": "Vikram Solar says its 9 GW TOPCon cell plant in Tamil Nadu is on schedule to start production this month",
+  "summary": "Capacity will be commissioned in phases; the plant is meant to supply cells for most of its own module output and cut reliance on imports. A 9 GW ingot-and-wafer phase is targeted for FY29.",
+  "impact": "positive",
+  "source_name": "Solar Now (Machine Maker)",
+  "source_url": "https://now.solar/2026/12/02/vikram-solar-to-begin-production-at-9-gw-topcon-cell-plant-machine-maker/",
+  "isins": "INE078V01014",
+  "scope": "holding"
+ },
+ {
   "date": "2026-12-01",
   "holding": "Hindustan Copper",
   "headline": "Anand Rathi trims Hindustan Copper target to ₹625 (Buy kept); Citi has a Sell with ₹365",

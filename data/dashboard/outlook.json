@@ -1,11 +1,11 @@
 [
  {
   "theme": "Silver",
-  "view": "Silver rallied sharply on 27 November from 14-month lows (COMEX silver up about 8% that morning) but gave back part of it on 30 November on profit-taking, a firm dollar and higher US yields. A December US rate rise is still priced in, which has been the main pressure on bullion.",
+  "view": "Silver and gold rebounded on MCX on 2 December evening (silver about +1.7% to ₹1.56 lakh/kg, gold +1.6%) after recent weakness; gold is still about 35% below its January high. A December US rate rise is still priced in, which has been the main pressure on bullion.",
   "watch": "The 8–9 December Fed decision and the dollar.",
   "tone": "cautious",
-  "source_name": "Upstox gold & silver tracker (30 Nov)",
-  "source_url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/"
+  "source_name": "Zee Business (MCX evening, 2 Dec)",
+  "source_url": "https://www.zeebiz.com/markets/commodities/news-gold-trades-at-rs-126-lakh-silver-at-rs-155-lakh-as-bullion-prices-rise-on-mcx-in-evening-406343"
  },
  {
   "theme": "Small & mid caps",
@@ -33,10 +33,10 @@
  },
  {
   "theme": "Interest rates",
-  "view": "The RBI raised the repo rate to 5.50% in October with a 'calibrated tightening' stance. Crude has since fallen and foreign inflows have returned, easing one inflation pressure; the 4 December decision could be a hike, a pause, or a pause with softer guidance.",
+  "view": "The RBI raised the repo rate to 5.50% in October. With Q2 GDP at 7.9% and inflation above the tolerance band, brokerages expect a further 25–50 bps on 4 December, and some see the cycle reaching 6.00–6.25% by early 2027.",
   "watch": "RBI decision on 4 December.",
   "tone": "cautious",
-  "source_name": "Univest (RBI December preview)",
-  "source_url": "https://univest.in/blogs/rbi-policy-december-2026-preview"
+  "source_name": "Business Upturn (brokerage expectations, 1 Dec)",
+  "source_url": "https://businessupturn.com/finance/economy/rbi-may-raise-repo-rate-by-25-to-50-bps-on-4-december-deutsche-bank-and-emkay-see-50-bps-nirmal-bang-25-bps/"
  }
 ]

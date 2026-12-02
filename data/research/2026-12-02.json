@@ -1,66 +1,203 @@
 {
-  "date": "2026-12-02",
-  "market_wrap": {
-    "text": "Nifty fell 0.86% to 25,670 and the Sensex 1.01% to 83,630.69, a second straight losing session after November's sharp rally. IT led the decline (Nifty IT -2.24%, TCS -3.5%), with FMCG, oil & gas and cement also weak; Brent crude near $95 after tanker attacks in West Asia, a strong dollar, US yields above 5% and a softer rupee weighed on sentiment. Small caps held up better (Smallcap 100 -0.44%) than mid caps (-1.04%).",
-    "source_name": "Zee Business closing bell",
-    "source_url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
-  },
-  "reasons": [
+ "date": "2026-12-02",
+ "market_wrap": {
+  "text": "Nifty fell 0.86% to 25,670 and the Sensex 1.01% to 83,630.69, a second straight losing session after November's sharp rally. IT led the decline (Nifty IT -2.24%, TCS -3.5%), with FMCG, oil & gas and cement also weak; Brent crude near $95 after tanker attacks in West Asia, a strong dollar, US yields above 5% and a softer rupee weighed on sentiment. Small caps held up better (Smallcap 100 -0.44%) than mid caps (-1.04%).",
+  "source_name": "Zee Business closing bell",
+  "source_url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
+ },
+ "reasons": [
+  {
+   "match": [
+    "KRN"
+   ],
+   "theme": "Stock-specific gain",
+   "driver": "Company / other",
+   "reason": "No company news found today. The stock rose about 5% (its daily price band) against a falling market, extending a run of more than 100% over the past month after September-quarter revenue roughly doubled year on year.",
+   "sentiment": "positive",
+   "sources": [
     {
-      "match": ["KRN"],
-      "theme": "Stock-specific gain",
-      "driver": "Company / other",
-      "reason": "No company news found today. The stock rose about 5% (its daily price band) against a falling market, extending a run of more than 100% over the past month after September-quarter revenue roughly doubled year on year.",
-      "sentiment": "positive",
-      "sources": [
-        {"name": "NDTV Profit stock page", "url": "https://www.ndtvprofit.com/stocks/krn-heat-share-price-KRN"},
-        {"name": "Mint Q2 results page", "url": "https://www.livemint.com/market/market-stats/krn-heat-exchanger-and-refrigeration-q2-results-s0005959"}
-      ]
+     "name": "NDTV Profit stock page",
+     "url": "https://www.ndtvprofit.com/stocks/krn-heat-share-price-KRN"
     },
     {
-      "match": ["KRONOX"],
-      "theme": "Small-cap rebound",
-      "driver": "Company / other",
-      "reason": "No company news found today. It extended a three-day rebound (+6% on each of the two previous sessions) from around ₹174 in late November, while small caps fell less than the wider market.",
-      "sentiment": "positive",
-      "sources": [
-        {"name": "StockAnalysis price history", "url": "https://stockanalysis.com/quote/nse/KRONOX/history/"},
-        {"name": "Zee Business closing bell", "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"}
-      ]
-    },
-    {
-      "match": ["BLEL"],
-      "theme": "Giving back Tuesday's spike",
-      "driver": "Company / other",
-      "reason": "No company news found today. The stock gave back part of Tuesday's 8.4% jump, which came on unusually heavy volume (about 58 lakh shares) with no announcement behind it.",
-      "sentiment": "negative",
-      "sources": [
-        {"name": "Upstox stock page", "url": "https://upstox.com/stocks/behari-lal-engineering-l-share-price/"},
-        {"name": "MarketsMojo", "url": "https://www.marketsmojo.com/news/stocks-in-action/behari-lal-engineering-ltd-sees-technical-momentum-shift-amid-mixed-market-returns-4281053"}
-      ]
-    },
-    {
-      "match": ["HINDCOPPER"],
-      "theme": "Copper weakness, strong dollar",
-      "driver": "Company / other",
-      "reason": "No company news found today. LME copper was roughly flat (about $12,280/t) with a dollar near a 21-month high capping metals after copper's worst month since 2011 in November; the stock is down about 21% in three months.",
-      "sentiment": "negative",
-      "sources": [
-        {"name": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40451726"},
-        {"name": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/hindustan-copper-shares-move-in-line-global-metal-rates-down-21-in-three-months-whats-next-570529-2026-12-01"}
-      ]
-    },
-    {
-      "match": ["HAPPSTMNDS"],
-      "theme": "IT sector sell-off",
-      "driver": "Sector",
-      "reason": "No company news found today. It fell in line with the IT sector, the day's worst (Nifty IT -2.24%; TCS -3.5%, HCLTech -2.8%, Infosys -2%), and trades close to its 52-week low.",
-      "sentiment": "negative",
-      "sources": [
-        {"name": "Zee Business closing bell", "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"},
-        {"name": "Mint stock page", "url": "https://www.livemint.com/market/market-stats/stocks-happiest-minds-technologies-share-price-nse-bse-s0003230"}
-      ]
+     "name": "Mint Q2 results page",
+     "url": "https://www.livemint.com/market/market-stats/krn-heat-exchanger-and-refrigeration-q2-results-s0005959"
     }
-  ],
-  "news": []
+   ]
+  },
+  {
+   "match": [
+    "KRONOX"
+   ],
+   "theme": "Small-cap rebound",
+   "driver": "Company / other",
+   "reason": "No company news found today. It extended a three-day rebound (+6% on each of the two previous sessions) from around ₹174 in late November, while small caps fell less than the wider market.",
+   "sentiment": "positive",
+   "sources": [
+    {
+     "name": "StockAnalysis price history",
+     "url": "https://stockanalysis.com/quote/nse/KRONOX/history/"
+    },
+    {
+     "name": "Zee Business closing bell",
+     "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
+    }
+   ]
+  },
+  {
+   "match": [
+    "BLEL"
+   ],
+   "theme": "Giving back Tuesday's spike",
+   "driver": "Company / other",
+   "reason": "No company news found today. The stock gave back part of Tuesday's 8.4% jump, which came on unusually heavy volume (about 58 lakh shares) with no announcement behind it.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Upstox stock page",
+     "url": "https://upstox.com/stocks/behari-lal-engineering-l-share-price/"
+    },
+    {
+     "name": "MarketsMojo",
+     "url": "https://www.marketsmojo.com/news/stocks-in-action/behari-lal-engineering-ltd-sees-technical-momentum-shift-amid-mixed-market-returns-4281053"
+    }
+   ]
+  },
+  {
+   "match": [
+    "HINDCOPPER"
+   ],
+   "theme": "Copper weakness, strong dollar",
+   "driver": "Company / other",
+   "reason": "No company news found today. LME copper was roughly flat (about $12,280/t) with a dollar near a 21-month high capping metals after copper's worst month since 2011 in November; the stock is down about 21% in three months.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40451726"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/markets/stocks/story/hindustan-copper-shares-move-in-line-global-metal-rates-down-21-in-three-months-whats-next-570529-2026-12-01"
+    }
+   ]
+  },
+  {
+   "match": [
+    "HAPPSTMNDS"
+   ],
+   "theme": "IT sector sell-off",
+   "driver": "Sector",
+   "reason": "No company news found today. It fell in line with the IT sector, the day's worst (Nifty IT -2.24%; TCS -3.5%, HCLTech -2.8%, Infosys -2%), and trades close to its 52-week low.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Zee Business closing bell",
+     "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
+    },
+    {
+     "name": "Mint stock page",
+     "url": "https://www.livemint.com/market/market-stats/stocks-happiest-minds-technologies-share-price-nse-bse-s0003230"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-02",
+   "holding": "Vikram Solar",
+   "match": [
+    "VIKRAMSOLR"
+   ],
+   "headline": "Vikram Solar says its 9 GW TOPCon cell plant in Tamil Nadu is on schedule to start production this month",
+   "summary": "Capacity will be commissioned in phases; the plant is meant to supply cells for most of its own module output and cut reliance on imports. A 9 GW ingot-and-wafer phase is targeted for FY29.",
+   "impact": "positive",
+   "source_name": "Solar Now (Machine Maker)",
+   "source_url": "https://now.solar/2026/12/02/vikram-solar-to-begin-production-at-9-gw-topcon-cell-plant-machine-maker/"
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-04",
+   "event": "RBI interest-rate decision",
+   "detail": "Meeting runs 2–4 December. After 7.9% GDP growth in July–September and inflation above the RBI's band, brokerages expect another hike: Deutsche Bank and Emkay see 50 bps, Nirmal Bang 25 bps, from the current 5.50%. The outcome matters for your bond fund and for small and mid caps.",
+   "affects": "Bond fund, small & mid caps",
+   "source_name": "Business Upturn (brokerage expectations, 1 Dec)",
+   "source_url": "https://businessupturn.com/finance/economy/rbi-may-raise-repo-rate-by-25-to-50-bps-on-4-december-deutsche-bank-and-emkay-see-50-bps-nirmal-bang-25-bps/"
+  },
+  {
+   "date": "2026-12-09",
+   "event": "US Federal Reserve rate decision",
+   "detail": "Meeting runs 8–9 December; after hotter-than-expected October core inflation (25 Nov), markets fully price a quarter-point rise, the main pressure on silver and gold lately.",
+   "affects": "Silver and gold funds (about 30% of the portfolio)",
+   "source_name": "StockAnalysis (US PCE, October 2026)",
+   "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "US PCE inflation (November)",
+   "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
+   "affects": "Silver and gold funds",
+   "source_name": "StockAnalysis (US PCE, October 2026)",
+   "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+  },
+  {
+   "date": "2027-01-15",
+   "event": "December-quarter results season begins (approx.)",
+   "detail": "Companies usually report from mid-January to mid-February; results moved Manorama, Hindustan Copper and KRN this quarter.",
+   "affects": "All 9 stocks",
+   "source_name": "",
+   "source_url": ""
+  },
+  {
+   "date": "2027-02-05",
+   "event": "Next RBI decision after December",
+   "detail": "Meeting runs 3–5 February 2027.",
+   "affects": "Bond fund, rate-sensitive holdings",
+   "source_name": "5paisa",
+   "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+  }
+ ],
+ "outlook": [
+  {
+   "theme": "Silver",
+   "view": "Silver and gold rebounded on MCX on 2 December evening (silver about +1.7% to ₹1.56 lakh/kg, gold +1.6%) after recent weakness; gold is still about 35% below its January high. A December US rate rise is still priced in, which has been the main pressure on bullion.",
+   "watch": "The 8–9 December Fed decision and the dollar.",
+   "tone": "cautious",
+   "source_name": "Zee Business (MCX evening, 2 Dec)",
+   "source_url": "https://www.zeebiz.com/markets/commodities/news-gold-trades-at-rs-126-lakh-silver-at-rs-155-lakh-as-bullion-prices-rise-on-mcx-in-evening-406343"
+  },
+  {
+   "theme": "Small & mid caps",
+   "view": "They have outperformed large caps this year, but lagged today's bank-led rally (Nifty Smallcap 100 −0.13%) and tend to fall harder when rates rise or foreign investors sell.",
+   "watch": "RBI decision on 4 December and foreign investor flows.",
+   "tone": "mixed",
+   "source_name": "Business Standard market close",
+   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-november-20-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126112000118_1.html"
+  },
+  {
+   "theme": "Technology",
+   "view": "Indian IT services stocks led the 27 November fall (HCL Tech, Infosys and TCS down about 2.5–2.8%) on proposed US tariffs on trading partners including India; Geojit also flagged that a revival in Asian AI stocks could divert flows away from India.",
+   "watch": "US tariff decisions and December-quarter results from January.",
+   "tone": "mixed",
+   "source_name": "Business Today (closing bell, 27 Nov)",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-989-pts-nifty-ends-at-25607-what-fridays-market-fall-reflects-569980-2026-11-27"
+  },
+  {
+   "theme": "Copper & metals",
+   "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
+   "watch": "Global copper prices and the dollar.",
+   "tone": "mixed",
+   "source_name": "Business Standard",
+   "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+  },
+  {
+   "theme": "Interest rates",
+   "view": "The RBI raised the repo rate to 5.50% in October. With Q2 GDP at 7.9% and inflation above the tolerance band, brokerages expect a further 25–50 bps on 4 December, and some see the cycle reaching 6.00–6.25% by early 2027.",
+   "watch": "RBI decision on 4 December.",
+   "tone": "cautious",
+   "source_name": "Business Upturn (brokerage expectations, 1 Dec)",
+   "source_url": "https://businessupturn.com/finance/economy/rbi-may-raise-repo-rate-by-25-to-50-bps-on-4-december-deutsche-bank-and-emkay-see-50-bps-nirmal-bang-25-bps/"
+  }
+ ]
 }
