@@ -1,11 +1,11 @@
 [
  {
   "theme": "Silver",
-  "view": "Silver and gold rebounded on MCX on 2 December evening (silver about +1.7% to ₹1.56 lakh/kg, gold +1.6%) after recent weakness; gold is still about 35% below its January high. A December US rate rise is still priced in, which has been the main pressure on bullion.",
+  "view": "Silver rose for a third day on 3 December (MCX futures about +2.5% to ₹1.62 lakh/kg, Comex near $46/oz) as easing dollar-liquidity pressure in US money markets prompted short covering, though a US rate rise is still expected next week.",
   "watch": "The 8–9 December Fed decision and the dollar.",
   "tone": "cautious",
-  "source_name": "Zee Business (MCX evening, 2 Dec)",
-  "source_url": "https://www.zeebiz.com/markets/commodities/news-gold-trades-at-rs-126-lakh-silver-at-rs-155-lakh-as-bullion-prices-rise-on-mcx-in-evening-406343"
+  "source_name": "Business Standard (bullion, 3 Dec)",
+  "source_url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html"
  },
  {
   "theme": "Small & mid caps",
@@ -17,11 +17,11 @@
  },
  {
   "theme": "Technology",
-  "view": "Indian IT services stocks led the 27 November fall (HCL Tech, Infosys and TCS down about 2.5–2.8%) on proposed US tariffs on trading partners including India; Geojit also flagged that a revival in Asian AI stocks could divert flows away from India.",
+  "view": "IT stocks fell again on 3 December on Salesforce's soft outlook, after Nifty IT dropped 2.24% on 2 December; earlier, proposed US tariffs on trading partners including India hit the sector.",
   "watch": "US tariff decisions and December-quarter results from January.",
   "tone": "mixed",
-  "source_name": "Business Today (closing bell, 27 Nov)",
-  "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-989-pts-nifty-ends-at-25607-what-fridays-market-fall-reflects-569980-2026-11-27"
+  "source_name": "Moneycontrol closing bell (3 Dec)",
+  "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-03-12-2026-alpha-liveblog-14094482.html"
  },
  {
   "theme": "Copper & metals",

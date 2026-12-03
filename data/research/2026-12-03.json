@@ -1,122 +1,305 @@
 {
- "date": "2026-12-03",
- "market_wrap": {
-  "text": "Nifty slipped 0.22% to 25,613.65 and the Sensex 0.31% to 83,367.37, a third straight losing session, after erasing early gains on caution ahead of Friday's RBI rate decision, where brokerages expect a 25–50 bps hike, and crude near $94. PSU banks (-2%) and Bank Nifty (-1%) led the fall and IT stayed weak on Salesforce's soft outlook, while healthcare and media gained and small caps ended roughly flat.",
-  "source_name": "Moneycontrol closing bell",
-  "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-03-12-2026-alpha-liveblog-14094482.html"
- },
- "reasons": [
-  {
-   "match": ["SILVERBEES"],
-   "theme": "Silver rebound",
-   "driver": "Commodity",
-   "reason": "Silver rose for a third day (MCX futures about +2.5% to ₹1.62 lakh/kg, Comex near $46/oz) as easing dollar-liquidity pressure in US money markets prompted short covering in precious metals, despite a strong dollar and a US rate rise still expected next week.",
-   "sentiment": "positive",
-   "sources": [
-    {"name": "Business Standard (bullion, 3 Dec)", "url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html"}
-   ]
+  "date": "2026-12-03",
+  "market_wrap": {
+    "text": "Nifty slipped 0.22% to 25,613.65 and the Sensex 0.31% to 83,367.37, a third straight losing session, after erasing early gains on caution ahead of Friday's RBI rate decision, where brokerages expect a 25–50 bps hike, and crude near $94. PSU banks (-2%) and Bank Nifty (-1%) led the fall and IT stayed weak on Salesforce's soft outlook, while healthcare and media gained and small caps ended roughly flat.",
+    "source_name": "Moneycontrol closing bell",
+    "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-03-12-2026-alpha-liveblog-14094482.html"
   },
-  {
-   "match": ["HAPPSTMNDS"],
-   "theme": "CCI clears ITC Infotech deal",
-   "driver": "Company news",
-   "reason": "The Competition Commission approved ITC Infotech's purchase of a 22.1% promoter stake and the planned merger of Happiest Minds into ITC Infotech; the next step is ITC Infotech buying the first 11% tranche at ₹390 a share. The stock rose as much as 14% intraday and closed up about 10%.",
-   "sentiment": "positive",
-   "sources": [
-    {"name": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/happiest-minds-shares-rally-10-as-cci-clears-proposed-merger-with-itc-infotech-570898-2026-12-03"}
-   ]
-  },
-  {
-   "match": ["NETWEB"],
-   "theme": "Rebound against weak IT",
-   "driver": "Company / other",
-   "reason": "No major company news found today; the only fresh filing was an NSE Sustainability ESG score of 70 (up from 69). The stock rebounded about 6.7% on heavier-than-usual volume while Nifty IT fell 0.8%, after a pullback from its 52-week high of ₹5,813.",
-   "sentiment": "positive",
-   "sources": [
-    {"name": "Hexawealth", "url": "https://hexawealth.in/news/netweb-gains-esg-rating-upgrade"}
-   ]
-  },
-  {
-   "match": ["KRN"],
-   "theme": "Upper circuit again",
-   "driver": "Company / other",
-   "reason": "No company news found today. The stock locked at its 5% upper price band for a second straight day (about 10% over two sessions), with delivery volume on 2 December roughly double its five-day average.",
-   "sentiment": "positive",
-   "sources": [
-    {"name": "MarketsMojo", "url": "https://www.marketsmojo.com/news/stocks-in-action/krn-heat-exchanger-and-refrigeration-ltd-hits-upper-circuit-amid-strong-buying-pressure-4282647"}
-   ]
-  },
-  {
-   "match": ["VIKRAMSOLR"],
-   "theme": "Module reliability award",
-   "driver": "Company news",
-   "reason": "Vikram Solar was named a Top Performer in Kiwa PVEL's PV Module Reliability Scorecard for its TOPCon modules, its second listing this year. The stock rose about 2% from a fresh 52-week low.",
-   "sentiment": "positive",
-   "sources": [
-    {"name": "EquityBulls", "url": "https://www.equitybulls.com/news/380048/vikram-solar-reaffirms-top-performer-status-kiwa-pvel"}
-   ]
-  },
-  {
-   "match": ["KRONOX"],
-   "theme": "Pause after rebound",
-   "driver": "Company / other",
-   "reason": "No company news found today beyond a routine post-offer filing: Indo Borax's open offer at ₹157.27 drew only 457 shares, leaving its stake at 64.26%. The stock gave back some of its recent rebound in a weak market.",
-   "sentiment": "negative",
-   "sources": [
-    {"name": "ScanX", "url": "https://scanx.trade/stock-market-news/companies/kronox-lab-sciences-open-offer-receives-just-457-shares-tendered/57768310"}
-   ]
-  },
-  {
-   "match": ["MANORAMA"],
-   "theme": "Drift lower",
-   "driver": "Company / other",
-   "reason": "No company news found today; the last filings were around its 12 November results. The stock slipped about 2% on low volume as FMCG stocks also fell (Nifty FMCG -0.2%).",
-   "sentiment": "negative",
-   "sources": [
-    {"name": "NDTV Profit stock page", "url": "https://www.ndtvprofit.com/stocks/manorama-ind-share-price-MANORAMA"}
-   ]
-  },
-  {
-   "match": ["BLEL"],
-   "theme": "Further cooling",
-   "driver": "Company / other",
-   "reason": "No company news found today. The stock eased about 1% on light volume (about 1 lakh shares by early afternoon against a 20-day average of about 5 lakh), continuing to give back last Tuesday's unexplained spike.",
-   "sentiment": "negative",
-   "sources": [
-    {"name": "Mint stock page", "url": "https://www.livemint.com/market/market-stats/stocks-behari-lal-engineering-ltd-share-price-nse-bse-s0006938"}
-   ]
-  }
- ],
- "news": [
-  {
-   "date": "2026-12-03",
-   "holding": "Happiest Minds Technologies",
-   "match": ["HAPPSTMNDS"],
-   "headline": "CCI approves ITC Infotech's 22.1% stake purchase and merger with Happiest Minds",
-   "summary": "Next: ITC Infotech buys a first 11% tranche at ₹390/share and gets a board seat; the merger still needs exchange, SEBI, shareholder, creditor and NCLT approval. Shareholders would get 25 ITC Infotech shares for every 81 Happiest Minds shares, with ITC Infotech to be listed.",
-   "impact": "positive",
-   "source_name": "Business Today",
-   "source_url": "https://www.businesstoday.in/markets/stocks/story/happiest-minds-shares-rally-10-as-cci-clears-proposed-merger-with-itc-infotech-570898-2026-12-03"
-  },
-  {
-   "date": "2026-12-03",
-   "holding": "Vikram Solar",
-   "match": ["VIKRAMSOLR"],
-   "headline": "Vikram Solar named Top Performer in Kiwa PVEL module reliability scorecard",
-   "summary": "Its G12R 132-cell and 96-cell rooftop TOPCon modules passed the accelerated stress tests; it is the company's ninth scorecard year as a Top Performer.",
-   "impact": "positive",
-   "source_name": "EquityBulls",
-   "source_url": "https://www.equitybulls.com/news/380048/vikram-solar-reaffirms-top-performer-status-kiwa-pvel"
-  },
-  {
-   "date": "2026-12-02",
-   "holding": "Kronox Lab Sciences",
-   "match": ["KRONOX"],
-   "headline": "Indo Borax's open offer for Kronox drew just 457 shares",
-   "summary": "The ₹157.27/share offer for up to 25.79% closed with negligible take-up, so Indo Borax holds 64.26% and the public 35.74%. Indo Borax has pledged its entire Kronox stake against a ₹225 crore loan.",
-   "impact": "neutral",
-   "source_name": "ScanX",
-   "source_url": "https://scanx.trade/stock-market-news/companies/kronox-lab-sciences-open-offer-receives-just-457-shares-tendered/57768310"
-  }
- ]
+  "reasons": [
+    {
+      "match": [
+        "SILVERBEES"
+      ],
+      "theme": "Silver rebound",
+      "driver": "Commodity",
+      "reason": "Silver rose for a third day (MCX futures about +2.5% to ₹1.62 lakh/kg, Comex near $46/oz) as easing dollar-liquidity pressure in US money markets prompted short covering in precious metals, despite a strong dollar and a US rate rise still expected next week.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Business Standard (bullion, 3 Dec)",
+          "url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html"
+        }
+      ]
+    },
+    {
+      "match": [
+        "HAPPSTMNDS"
+      ],
+      "theme": "CCI clears ITC Infotech deal",
+      "driver": "Company news",
+      "reason": "The Competition Commission approved ITC Infotech's purchase of a 22.1% promoter stake and the planned merger of Happiest Minds into ITC Infotech; the next step is ITC Infotech buying the first 11% tranche at ₹390 a share. The stock rose as much as 14% intraday and closed up about 10%.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/happiest-minds-shares-rally-10-as-cci-clears-proposed-merger-with-itc-infotech-570898-2026-12-03"
+        }
+      ]
+    },
+    {
+      "match": [
+        "NETWEB"
+      ],
+      "theme": "Rebound against weak IT",
+      "driver": "Company / other",
+      "reason": "No major company news found today; the only fresh filing was an NSE Sustainability ESG score of 70 (up from 69). The stock rebounded about 6.7% on heavier-than-usual volume while Nifty IT fell 0.8%, after a pullback from its 52-week high of ₹5,813.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Hexawealth",
+          "url": "https://hexawealth.in/news/netweb-gains-esg-rating-upgrade"
+        }
+      ]
+    },
+    {
+      "match": [
+        "KRN"
+      ],
+      "theme": "Upper circuit again",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock locked at its 5% upper price band for a second straight day (about 10% over two sessions), with delivery volume on 2 December roughly double its five-day average.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "MarketsMojo",
+          "url": "https://www.marketsmojo.com/news/stocks-in-action/krn-heat-exchanger-and-refrigeration-ltd-hits-upper-circuit-amid-strong-buying-pressure-4282647"
+        }
+      ]
+    },
+    {
+      "match": [
+        "VIKRAMSOLR"
+      ],
+      "theme": "Module reliability award",
+      "driver": "Company news",
+      "reason": "Vikram Solar was named a Top Performer in Kiwa PVEL's PV Module Reliability Scorecard for its TOPCon modules, its second listing this year. The stock rose about 2% from a fresh 52-week low.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "EquityBulls",
+          "url": "https://www.equitybulls.com/news/380048/vikram-solar-reaffirms-top-performer-status-kiwa-pvel"
+        }
+      ]
+    },
+    {
+      "match": [
+        "KRONOX"
+      ],
+      "theme": "Pause after rebound",
+      "driver": "Company / other",
+      "reason": "No company news found today beyond a routine post-offer filing: Indo Borax's open offer at ₹157.27 drew only 457 shares, leaving its stake at 64.26%. The stock gave back some of its recent rebound in a weak market.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "ScanX",
+          "url": "https://scanx.trade/stock-market-news/companies/kronox-lab-sciences-open-offer-receives-just-457-shares-tendered/57768310"
+        }
+      ]
+    },
+    {
+      "match": [
+        "MANORAMA"
+      ],
+      "theme": "Drift lower",
+      "driver": "Company / other",
+      "reason": "No company news found today; the last filings were around its 12 November results. The stock slipped about 2% on low volume as FMCG stocks also fell (Nifty FMCG -0.2%).",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "NDTV Profit stock page",
+          "url": "https://www.ndtvprofit.com/stocks/manorama-ind-share-price-MANORAMA"
+        }
+      ]
+    },
+    {
+      "match": [
+        "BLEL"
+      ],
+      "theme": "Further cooling",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock eased about 1% on light volume (about 1 lakh shares by early afternoon against a 20-day average of about 5 lakh), continuing to give back last Tuesday's unexplained spike.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "Mint stock page",
+          "url": "https://www.livemint.com/market/market-stats/stocks-behari-lal-engineering-ltd-share-price-nse-bse-s0006938"
+        }
+      ]
+    },
+    {
+      "match": [
+        "120594"
+      ],
+      "theme": "IT sell-off (2 Dec NAV)",
+      "driver": "Sector",
+      "reason": "This is the 2 December NAV (today's NAV was not yet published). It reflects Tuesday's IT-led fall, when Nifty IT dropped 2.24% and TCS 3.5%.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "Zee Business closing bell (2 Dec)",
+          "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
+        }
+      ]
+    },
+    {
+      "match": [
+        "118632",
+        "118778",
+        "127042",
+        "118989",
+        "145137",
+        "147946",
+        "140107"
+      ],
+      "theme": "Broad fall (2 Dec NAV)",
+      "driver": "Market",
+      "reason": "These are 2 December NAVs (today's were not yet published). They track Tuesday's second straight decline (Nifty -0.86%, Midcap -1.04%, Smallcap 100 -0.44%) on weak IT, crude near $95, a strong dollar and a softer rupee.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "Zee Business closing bell (2 Dec)",
+          "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-falls-852-points-nifty-slips-below-25700-for-second-straight-session-it-stocks-drag-406321"
+        }
+      ]
+    },
+    {
+      "match": [
+        "150615",
+        "149760",
+        "150737"
+      ],
+      "theme": "Silver, one day behind",
+      "driver": "Commodity",
+      "reason": "These fund-of-funds report a day late, so today's NAVs reflect the 2 December dip in the underlying silver ETFs (Nippon Silver ETF -0.8% that day). Today's ~3% silver rebound, seen in your Silver ETF, should show up in the next NAV.",
+      "sentiment": "neutral",
+      "sources": [
+        {
+          "name": "Business Standard (bullion, 3 Dec)",
+          "url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-03",
+      "holding": "Happiest Minds Technologies",
+      "match": [
+        "HAPPSTMNDS"
+      ],
+      "headline": "CCI approves ITC Infotech's 22.1% stake purchase and merger with Happiest Minds",
+      "summary": "Next: ITC Infotech buys a first 11% tranche at ₹390/share and gets a board seat; the merger still needs exchange, SEBI, shareholder, creditor and NCLT approval. Shareholders would get 25 ITC Infotech shares for every 81 Happiest Minds shares, with ITC Infotech to be listed.",
+      "impact": "positive",
+      "source_name": "Business Today",
+      "source_url": "https://www.businesstoday.in/markets/stocks/story/happiest-minds-shares-rally-10-as-cci-clears-proposed-merger-with-itc-infotech-570898-2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "holding": "Vikram Solar",
+      "match": [
+        "VIKRAMSOLR"
+      ],
+      "headline": "Vikram Solar named Top Performer in Kiwa PVEL module reliability scorecard",
+      "summary": "Its G12R 132-cell and 96-cell rooftop TOPCon modules passed the accelerated stress tests; it is the company's ninth scorecard year as a Top Performer.",
+      "impact": "positive",
+      "source_name": "EquityBulls",
+      "source_url": "https://www.equitybulls.com/news/380048/vikram-solar-reaffirms-top-performer-status-kiwa-pvel"
+    },
+    {
+      "date": "2026-12-02",
+      "holding": "Kronox Lab Sciences",
+      "match": [
+        "KRONOX"
+      ],
+      "headline": "Indo Borax's open offer for Kronox drew just 457 shares",
+      "summary": "The ₹157.27/share offer for up to 25.79% closed with negligible take-up, so Indo Borax holds 64.26% and the public 35.74%. Indo Borax has pledged its entire Kronox stake against a ₹225 crore loan.",
+      "impact": "neutral",
+      "source_name": "ScanX",
+      "source_url": "https://scanx.trade/stock-market-news/companies/kronox-lab-sciences-open-offer-receives-just-457-shares-tendered/57768310"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "event": "RBI interest-rate decision",
+      "detail": "Meeting runs 2–4 December. After 7.9% GDP growth in July–September and inflation above the RBI's band, brokerages expect another hike: Deutsche Bank and Emkay see 50 bps, Nirmal Bang 25 bps, from the current 5.50%. The outcome matters for your bond fund and for small and mid caps.",
+      "affects": "Bond fund, small & mid caps",
+      "source_name": "Business Upturn (brokerage expectations, 1 Dec)",
+      "source_url": "https://businessupturn.com/finance/economy/rbi-may-raise-repo-rate-by-25-to-50-bps-on-4-december-deutsche-bank-and-emkay-see-50-bps-nirmal-bang-25-bps/"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "US Federal Reserve rate decision",
+      "detail": "Meeting runs 8–9 December; after hotter-than-expected October core inflation (25 Nov), markets fully price a quarter-point rise, the main pressure on silver and gold lately.",
+      "affects": "Silver and gold funds (about 30% of the portfolio)",
+      "source_name": "StockAnalysis (US PCE, October 2026)",
+      "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US PCE inflation (November)",
+      "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
+      "affects": "Silver and gold funds",
+      "source_name": "StockAnalysis (US PCE, October 2026)",
+      "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+    },
+    {
+      "date": "2027-01-15",
+      "event": "December-quarter results season begins (approx.)",
+      "detail": "Companies usually report from mid-January to mid-February; results moved Manorama, Hindustan Copper and KRN this quarter.",
+      "affects": "All 9 stocks",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "date": "2027-02-05",
+      "event": "Next RBI decision after December",
+      "detail": "Meeting runs 3–5 February 2027.",
+      "affects": "Bond fund, rate-sensitive holdings",
+      "source_name": "5paisa",
+      "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+    }
+  ],
+  "outlook": [
+    {
+      "theme": "Silver",
+      "view": "Silver rose for a third day on 3 December (MCX futures about +2.5% to ₹1.62 lakh/kg, Comex near $46/oz) as easing dollar-liquidity pressure in US money markets prompted short covering, though a US rate rise is still expected next week.",
+      "watch": "The 8–9 December Fed decision and the dollar.",
+      "tone": "cautious",
+      "source_name": "Business Standard (bullion, 3 Dec)",
+      "source_url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html"
+    },
+    {
+      "theme": "Small & mid caps",
+      "view": "They have outperformed large caps this year, but lagged today's bank-led rally (Nifty Smallcap 100 −0.13%) and tend to fall harder when rates rise or foreign investors sell.",
+      "watch": "RBI decision on 4 December and foreign investor flows.",
+      "tone": "mixed",
+      "source_name": "Business Standard market close",
+      "source_url": "https://www.business-standard.com/markets/news/stock-market-live-november-20-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126112000118_1.html"
+    },
+    {
+      "theme": "Technology",
+      "view": "IT stocks fell again on 3 December on Salesforce's soft outlook, after Nifty IT dropped 2.24% on 2 December; earlier, proposed US tariffs on trading partners including India hit the sector.",
+      "watch": "US tariff decisions and December-quarter results from January.",
+      "tone": "mixed",
+      "source_name": "Moneycontrol closing bell (3 Dec)",
+      "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-03-12-2026-alpha-liveblog-14094482.html"
+    },
+    {
+      "theme": "Copper & metals",
+      "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
+      "watch": "Global copper prices and the dollar.",
+      "tone": "mixed",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+    },
+    {
+      "theme": "Interest rates",
+      "view": "The RBI raised the repo rate to 5.50% in October. With Q2 GDP at 7.9% and inflation above the tolerance band, brokerages expect a further 25–50 bps on 4 December, and some see the cycle reaching 6.00–6.25% by early 2027.",
+      "watch": "RBI decision on 4 December.",
+      "tone": "cautious",
+      "source_name": "Business Upturn (brokerage expectations, 1 Dec)",
+      "source_url": "https://businessupturn.com/finance/economy/rbi-may-raise-repo-rate-by-25-to-50-bps-on-4-december-deutsche-bank-and-emkay-see-50-bps-nirmal-bang-25-bps/"
+    }
+  ]
 }
