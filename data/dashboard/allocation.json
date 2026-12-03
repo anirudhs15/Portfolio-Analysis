@@ -2,116 +2,116 @@
  {
   "dimension": "Asset class",
   "name": "Equity",
-  "value": 414748.32,
-  "pct": 69.65
+  "value": 415657.94,
+  "pct": 69.58
  },
  {
   "dimension": "Asset class",
   "name": "Gold & Silver",
-  "value": 129664.76,
-  "pct": 21.78
+  "value": 130656.41,
+  "pct": 21.87
  },
  {
   "dimension": "Asset class",
   "name": "Debt",
   "value": 29568.0,
-  "pct": 4.97
+  "pct": 4.95
  },
  {
   "dimension": "Asset class",
   "name": "Hybrid",
   "value": 21481.52,
-  "pct": 3.61
+  "pct": 3.6
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Small",
-  "value": 144033.24,
-  "pct": 34.73
+  "value": 144970.06,
+  "pct": 34.88
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Mid",
-  "value": 107385.34,
-  "pct": 25.89
+  "value": 107438.14,
+  "pct": 25.85
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Thematic / other",
-  "value": 96560.26,
-  "pct": 23.28
+  "value": 96480.26,
+  "pct": 23.21
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Large",
   "value": 66769.48,
-  "pct": 16.1
+  "pct": 16.06
  },
  {
   "dimension": "Category",
   "name": "Silver",
-  "value": 113207.34,
-  "pct": 19.01
+  "value": 113971.98,
+  "pct": 19.08
  },
  {
   "dimension": "Category",
   "name": "Small Cap",
   "value": 106630.34,
-  "pct": 17.91
+  "pct": 17.85
  },
  {
   "dimension": "Category",
   "name": "Mid Cap",
   "value": 100898.94,
-  "pct": 16.94
+  "pct": 16.89
  },
  {
   "dimension": "Category",
   "name": "Sector / thematic",
   "value": 88620.88,
-  "pct": 14.88
+  "pct": 14.84
  },
  {
   "dimension": "Category",
   "name": "Large Cap",
   "value": 66769.48,
-  "pct": 11.21
+  "pct": 11.18
  },
  {
   "dimension": "Category",
   "name": "Corporate Bond",
   "value": 29568.0,
-  "pct": 4.97
+  "pct": 4.95
  },
  {
   "dimension": "Category",
   "name": "Technology",
-  "value": 24525.05,
-  "pct": 4.12
- },
- {
-  "dimension": "Category",
-  "name": "Basic Materials",
-  "value": 21633.56,
-  "pct": 3.63
+  "value": 25739.25,
+  "pct": 4.31
  },
  {
   "dimension": "Category",
   "name": "Arbitrage (hybrid)",
   "value": 21481.52,
-  "pct": 3.61
+  "pct": 3.6
+ },
+ {
+  "dimension": "Category",
+  "name": "Basic Materials",
+  "value": 21448.68,
+  "pct": 3.59
  },
  {
   "dimension": "Category",
   "name": "Gold",
-  "value": 16457.42,
-  "pct": 2.76
+  "value": 16684.43,
+  "pct": 2.79
  },
  {
   "dimension": "Category",
   "name": "Consumer Defensive",
-  "value": 5576.7,
-  "pct": 0.94
+  "value": 5457.0,
+  "pct": 0.91
  },
  {
   "dimension": "Category",
