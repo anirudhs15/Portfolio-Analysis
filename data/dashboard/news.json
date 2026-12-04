@@ -11,6 +11,17 @@
   "scope": "market"
  },
  {
+  "date": "2026-12-04",
+  "holding": "Silver and gold funds",
+  "headline": "US lost 6,000 jobs in November against expectations of +90,000",
+  "summary": "US non-farm payrolls fell by 6,000 in November and earlier months were revised down by 78,000 in total, while unemployment eased to 4.0%. Gold and silver extended losses after the release ahead of next week's Fed meeting.",
+  "impact": "negative",
+  "source_name": "Upstox (bullion, 4 Dec)",
+  "source_url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/",
+  "isins": "INF846K015J4,INF204KC1378,INF179KC1DU7,INF204KC1402,INF204KB17I5",
+  "scope": "holding"
+ },
+ {
   "date": "2026-12-03",
   "holding": "Happiest Minds Technologies",
   "headline": "CCI approves ITC Infotech's 22.1% stake purchase and merger with Happiest Minds",

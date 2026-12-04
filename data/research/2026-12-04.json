@@ -7,54 +7,103 @@
   },
   "reasons": [
     {
-      "match": ["SILVERBEES"],
+      "match": [
+        "SILVERBEES"
+      ],
       "theme": "Silver sell-off after rate hike",
       "driver": "Commodity",
-      "reason": "MCX silver fell as much as 6% intraday to about ₹1.53 lakh/kg after the RBI's 50 bps hike, with a strong dollar, US Treasury yields above 5% and profit booking after a three-day rally adding pressure ahead of US jobs data and next week's Fed meeting. The ETF has lost about 19% over the past month.",
+      "reason": "MCX silver fell more than 6% intraday to about ₹1.53 lakh/kg after the RBI's bigger-than-expected 50 bps hike, with a strong dollar and high US Treasury yields adding pressure; Comex silver was down about 3% in the evening after US November payrolls unexpectedly showed 6,000 jobs lost. The ETF has lost about 19% over the past month.",
       "sentiment": "negative",
       "sources": [
-        {"name": "Upstox (bullion, 4 Dec)", "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"}
+        {
+          "name": "Upstox (bullion, 4 Dec)",
+          "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
+        }
       ]
     },
     {
-      "match": ["BLEL"],
+      "match": [
+        "BLEL"
+      ],
       "theme": "Volatile rebound",
       "driver": "Company / other",
       "reason": "No company news found today. The stock has swung sharply this week (it jumped about 8% on 2 December within a ₹367–432 range) while staying well below its 52-week high of about ₹548, and today's gain came as metal stocks were slightly lower.",
       "sentiment": "positive",
       "sources": [
-        {"name": "MarketsMojo (2 Dec)", "url": "https://www.marketsmojo.com/news/stocks-in-action/behari-lal-engineering-ltd-sees-technical-momentum-shift-amid-mixed-market-returns-4281053"}
+        {
+          "name": "MarketsMojo (2 Dec)",
+          "url": "https://www.marketsmojo.com/news/stocks-in-action/behari-lal-engineering-ltd-sees-technical-momentum-shift-amid-mixed-market-returns-4281053"
+        }
       ]
     },
     {
-      "match": ["VIKRAMSOLR"],
+      "match": [
+        "VIKRAMSOLR"
+      ],
       "theme": "Third day of gains",
       "driver": "Company / other",
       "reason": "No company news found today. The stock touched an intraday high of ₹149.5 (up about 7%), extending a two-day 8.6% rise, though it remains about 38% lower this year.",
       "sentiment": "positive",
       "sources": [
-        {"name": "MarketsMojo (4 Dec)", "url": "https://www.marketsmojo.com/news/stocks-in-action/vikram-solar-ltd-surges-to-intraday-high-with-723-gain-on-4-dec-2026-4284081"}
+        {
+          "name": "MarketsMojo (4 Dec)",
+          "url": "https://www.marketsmojo.com/news/stocks-in-action/vikram-solar-ltd-surges-to-intraday-high-with-723-gain-on-4-dec-2026-4284081"
+        }
       ]
     },
     {
-      "match": ["KFINTECH"],
+      "match": [
+        "KFINTECH"
+      ],
       "theme": "Investor meet, IT rally",
       "driver": "Company / other",
       "reason": "No major company news found today; management met institutional investors at the Antique BFSI Conference in Mumbai, presenting material already disclosed on 26 October. The gain came on a day Nifty IT rose about 1.9%.",
       "sentiment": "positive",
       "sources": [
-        {"name": "ScanX (KFin filing, 1 Dec)", "url": "https://scanx.trade/stock-market-news/companies/kfin-technologies-host-analyst-meet-antique-bfsi-conference/57676038"}
+        {
+          "name": "ScanX (KFin filing, 1 Dec)",
+          "url": "https://scanx.trade/stock-market-news/companies/kfin-technologies-host-analyst-meet-antique-bfsi-conference/57676038"
+        }
       ]
     },
     {
-      "match": ["HAPPSTMNDS"],
+      "match": [
+        "HAPPSTMNDS"
+      ],
       "theme": "Giving back part of the CCI rally",
       "driver": "Company / other",
       "reason": "No new company news found today beyond a routine filing with details of the CCI approval; the stock slipped after jumping about 10% on 3 December on that approval, even as Nifty IT rose. Analysts quoted on 3 December saw resistance around ₹340–355.",
       "sentiment": "negative",
       "sources": [
-        {"name": "Livemint (3 Dec)", "url": "https://www.livemint.com/market/stock-market-news/happiest-minds-share-price-jumps-7-on-cci-nod-for-itc-infotech-deal-stock-up-11-in-a-week-what-lies-ahead-11796274768096.html"},
-        {"name": "Business Standard (3 Dec)", "url": "https://www.business-standard.com/markets/news/happiest-minds-shares-jump-13-as-cci-clears-itc-infotech-merger-deal-126120300227_1.html"}
+        {
+          "name": "Livemint (3 Dec)",
+          "url": "https://www.livemint.com/market/stock-market-news/happiest-minds-share-price-jumps-7-on-cci-nod-for-itc-infotech-deal-stock-up-11-in-a-week-what-lies-ahead-11796274768096.html"
+        },
+        {
+          "name": "Business Standard (3 Dec)",
+          "url": "https://www.business-standard.com/markets/news/happiest-minds-shares-jump-13-as-cci-clears-itc-infotech-merger-deal-126120300227_1.html"
+        }
+      ]
+    },
+    {
+      "match": [
+        "150615",
+        "149760",
+        "150737"
+      ],
+      "theme": "Lagged silver rebound",
+      "driver": "Commodity",
+      "reason": "These fund-of-funds report a day late, so these are 3 December NAVs, reflecting that day's silver rally (MCX silver up about ₹3,900 to ₹1.62 lakh/kg) on easing US liquidity pressure. Today's sharp silver fall, already seen in your Silver ETF (−4.2%), should show up in tomorrow's NAVs.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Business Standard (bullion, 3 Dec)",
+          "url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html"
+        },
+        {
+          "name": "Upstox (bullion, 4 Dec)",
+          "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
+        }
       ]
     }
   ],
@@ -67,6 +116,106 @@
       "summary": "Five of six MPC members voted for 50 bps (one for 25 bps); the stance stays calibrated tightening and the growth forecast was raised. It is the largest single hike since September 2022, following a 25 bps rise in October. Gold and silver fell sharply after the decision.",
       "impact": "mixed",
       "source_name": "The Economic Times",
+      "source_url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-frontloads-rate-action-to-tame-inflation-raises-repo-by-50-bps/articleshow/136442542.cms"
+    },
+    {
+      "date": "2026-12-04",
+      "holding": "Silver and gold funds",
+      "match": [
+        "SILVERBEES",
+        "GOLDBEES",
+        "150615",
+        "149760",
+        "150737"
+      ],
+      "headline": "US lost 6,000 jobs in November against expectations of +90,000",
+      "summary": "US non-farm payrolls fell by 6,000 in November and earlier months were revised down by 78,000 in total, while unemployment eased to 4.0%. Gold and silver extended losses after the release ahead of next week's Fed meeting.",
+      "impact": "negative",
+      "source_name": "Upstox (bullion, 4 Dec)",
+      "source_url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-09",
+      "event": "US Federal Reserve rate decision",
+      "detail": "Meeting runs 8–9 December; after hotter-than-expected October core inflation (25 Nov), markets fully price a quarter-point rise, the main pressure on silver and gold lately.",
+      "affects": "Silver and gold funds (about 30% of the portfolio)",
+      "source_name": "StockAnalysis (US PCE, October 2026)",
+      "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "India CPI inflation (November)",
+      "detail": "October inflation was 6.09%, above the RBI's tolerance band; the RBI raised the repo rate 50 bps to 6% on 4 December and said further moves depend on incoming data.",
+      "affects": "Bond fund, rate-sensitive holdings",
+      "source_name": "PIB (CPI October 2026 release)",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?lang=1&PRID=2335416&reg=3"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US PCE inflation (November)",
+      "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
+      "affects": "Silver and gold funds",
+      "source_name": "StockAnalysis (US PCE, October 2026)",
+      "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+    },
+    {
+      "date": "2027-01-15",
+      "event": "December-quarter results season begins (approx.)",
+      "detail": "Companies usually report from mid-January to mid-February; results moved Manorama, Hindustan Copper and KRN this quarter.",
+      "affects": "All 9 stocks",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "date": "2027-02-05",
+      "event": "Next RBI decision after December",
+      "detail": "Meeting runs 3–5 February 2027. The repo rate is now 6% after the 4 December 50 bps hike; the RBI kept its calibrated-tightening stance and said the size and length of the cycle depend on data.",
+      "affects": "Bond fund, rate-sensitive holdings",
+      "source_name": "5paisa",
+      "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+    }
+  ],
+  "outlook": [
+    {
+      "theme": "Silver",
+      "view": "Silver gave back its three-day rebound on 4 December, falling more than 6% intraday on MCX after the RBI's 50 bps hike, a strong dollar and high US yields, and slipped further after weak US jobs data. Silver is still far below its high of about $122/oz earlier this year.",
+      "watch": "The 8–9 December Fed decision and the dollar.",
+      "tone": "cautious",
+      "source_name": "Upstox (bullion, 4 Dec)",
+      "source_url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
+    },
+    {
+      "theme": "Small & mid caps",
+      "view": "They have outperformed large caps this year but lagged the bank-led rally after the RBI hike on 4 December (Midcap 100 −0.47%, Smallcap 100 −0.29%), and tend to fall harder when rates rise or foreign investors sell.",
+      "watch": "Foreign investor flows and November CPI on 14 December.",
+      "tone": "mixed",
+      "source_name": "Business Standard market close",
+      "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    },
+    {
+      "theme": "Technology",
+      "view": "IT stocks fell again on 3 December on Salesforce's soft outlook, after Nifty IT dropped 2.24% on 2 December; earlier, proposed US tariffs on trading partners including India hit the sector.",
+      "watch": "US tariff decisions and December-quarter results from January.",
+      "tone": "mixed",
+      "source_name": "Moneycontrol closing bell (3 Dec)",
+      "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-03-12-2026-alpha-liveblog-14094482.html"
+    },
+    {
+      "theme": "Copper & metals",
+      "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
+      "watch": "Global copper prices and the dollar.",
+      "tone": "mixed",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+    },
+    {
+      "theme": "Interest rates",
+      "view": "The RBI raised the repo rate 50 bps to 6% on 4 December, its largest hike in over four years, as CPI crossed 6%; it kept a calibrated-tightening stance and raised its FY27 growth (7.5%) and inflation (5.3%) forecasts. The 10-year bond yield rose to about 7.35%.",
+      "watch": "November CPI on 14 December and the next RBI meeting in February.",
+      "tone": "cautious",
+      "source_name": "The Economic Times (RBI policy, 4 Dec)",
       "source_url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-frontloads-rate-action-to-tame-inflation-raises-repo-by-50-bps/articleshow/136442542.cms"
     }
   ]

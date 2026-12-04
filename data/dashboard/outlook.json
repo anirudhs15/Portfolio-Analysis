@@ -1,19 +1,19 @@
 [
  {
   "theme": "Silver",
-  "view": "Silver rose for a third day on 3 December (MCX futures about +2.5% to ₹1.62 lakh/kg, Comex near $46/oz) as easing dollar-liquidity pressure in US money markets prompted short covering, though a US rate rise is still expected next week.",
+  "view": "Silver gave back its three-day rebound on 4 December, falling more than 6% intraday on MCX after the RBI's 50 bps hike, a strong dollar and high US yields, and slipped further after weak US jobs data. Silver is still far below its high of about $122/oz earlier this year.",
   "watch": "The 8–9 December Fed decision and the dollar.",
   "tone": "cautious",
-  "source_name": "Business Standard (bullion, 3 Dec)",
-  "source_url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html"
+  "source_name": "Upstox (bullion, 4 Dec)",
+  "source_url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
  },
  {
   "theme": "Small & mid caps",
-  "view": "They have outperformed large caps this year, but lagged today's bank-led rally (Nifty Smallcap 100 −0.13%) and tend to fall harder when rates rise or foreign investors sell.",
-  "watch": "RBI decision on 4 December and foreign investor flows.",
+  "view": "They have outperformed large caps this year but lagged the bank-led rally after the RBI hike on 4 December (Midcap 100 −0.47%, Smallcap 100 −0.29%), and tend to fall harder when rates rise or foreign investors sell.",
+  "watch": "Foreign investor flows and November CPI on 14 December.",
   "tone": "mixed",
   "source_name": "Business Standard market close",
-  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-november-20-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126112000118_1.html"
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
  },
  {
   "theme": "Technology",
@@ -33,10 +33,10 @@
  },
  {
   "theme": "Interest rates",
-  "view": "The RBI raised the repo rate to 5.50% in October. With Q2 GDP at 7.9% and inflation above the tolerance band, brokerages expect a further 25–50 bps on 4 December, and some see the cycle reaching 6.00–6.25% by early 2027.",
-  "watch": "RBI decision on 4 December.",
+  "view": "The RBI raised the repo rate 50 bps to 6% on 4 December, its largest hike in over four years, as CPI crossed 6%; it kept a calibrated-tightening stance and raised its FY27 growth (7.5%) and inflation (5.3%) forecasts. The 10-year bond yield rose to about 7.35%.",
+  "watch": "November CPI on 14 December and the next RBI meeting in February.",
   "tone": "cautious",
-  "source_name": "Business Upturn (brokerage expectations, 1 Dec)",
-  "source_url": "https://businessupturn.com/finance/economy/rbi-may-raise-repo-rate-by-25-to-50-bps-on-4-december-deutsche-bank-and-emkay-see-50-bps-nirmal-bang-25-bps/"
+  "source_name": "The Economic Times (RBI policy, 4 Dec)",
+  "source_url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-frontloads-rate-action-to-tame-inflation-raises-repo-by-50-bps/articleshow/136442542.cms"
  }
 ]

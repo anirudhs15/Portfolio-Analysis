@@ -1,35 +1,35 @@
 [
  {
   "as_of": "2026-12-04",
-  "mode": "close",
-  "generated_at": "2026-12-04T15:42:30+05:30",
-  "total_value": 592811.68,
-  "day_inr": -961.77,
-  "day_pct": -0.16,
+  "mode": "night",
+  "generated_at": "2026-12-04T21:45:00+05:30",
+  "total_value": 595889.33,
+  "day_inr": 2115.89,
+  "day_pct": 0.36,
   "nifty_pct": 0.2,
-  "vs_nifty_pct": -0.36,
+  "vs_nifty_pct": 0.16,
   "invested": 655740.86,
-  "gain_inr": -63021.6,
-  "gain_pct": -9.61,
+  "gain_inr": -59944.4,
+  "gain_pct": -9.14,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 592719.27,
+  "value_with_cost": 595796.48,
   "no_cost": [
    {
     "name": "CPSE ETF",
-    "value": 92.42
+    "value": 92.87
    }
   ],
   "holdings_count": 24,
   "stocks_count": 9,
   "funds_count": 15,
   "effective_holdings": 12.8,
-  "top5_pct": 53.8,
-  "volatility_pct": 17.86,
+  "top5_pct": 53.5,
+  "volatility_pct": 17.89,
   "beta": 0.82,
-  "max_drawdown_pct": -19.65,
-  "sharpe": 0.34,
-  "one_year_return_pct": 12.66,
-  "movers_count": 5,
+  "max_drawdown_pct": -19.7,
+  "sharpe": 0.3,
+  "one_year_return_pct": 11.9,
+  "movers_count": 8,
   "market_wrap": "Nifty rose about 0.2% to roughly 25,699 and the Sensex about 430 points, snapping a three-day losing run, after the RBI raised the repo rate by a larger-than-expected 50 bps to 6% while keeping its calibrated-tightening stance; analysts said the bigger move eased fears of further hikes. Banks and PSU banks led, with IT and FMCG also outperforming, while NBFCs, realty and consumer durables fell and the Nifty Midcap 100 (−0.47%) and Smallcap 100 (−0.29%) lagged.",
   "market_wrap_source": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
  }
