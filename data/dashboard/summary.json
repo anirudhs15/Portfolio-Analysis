@@ -1,18 +1,18 @@
 [
  {
-  "as_of": "2026-12-03",
-  "mode": "night",
-  "generated_at": "2026-12-03T21:57:12+05:30",
-  "total_value": 593773.45,
-  "day_inr": -1694.14,
-  "day_pct": -0.28,
-  "nifty_pct": -0.08,
-  "vs_nifty_pct": -0.2,
+  "as_of": "2026-12-04",
+  "mode": "close",
+  "generated_at": "2026-12-04T15:42:30+05:30",
+  "total_value": 592811.68,
+  "day_inr": -961.77,
+  "day_pct": -0.16,
+  "nifty_pct": 0.2,
+  "vs_nifty_pct": -0.36,
   "invested": 655740.86,
-  "gain_inr": -62059.83,
-  "gain_pct": -9.46,
+  "gain_inr": -63021.6,
+  "gain_pct": -9.61,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 593681.04,
+  "value_with_cost": 592719.27,
   "no_cost": [
    {
     "name": "CPSE ETF",
@@ -23,14 +23,14 @@
   "stocks_count": 9,
   "funds_count": 15,
   "effective_holdings": 12.8,
-  "top5_pct": 53.7,
-  "volatility_pct": 17.95,
+  "top5_pct": 53.8,
+  "volatility_pct": 17.86,
   "beta": 0.82,
-  "max_drawdown_pct": -19.79,
-  "sharpe": 0.41,
-  "one_year_return_pct": 13.94,
-  "movers_count": 8,
-  "market_wrap": "Nifty slipped 0.22% to 25,613.65 and the Sensex 0.31% to 83,367.37, a third straight losing session, after erasing early gains on caution ahead of Friday's RBI rate decision, where brokerages expect a 25–50 bps hike, and crude near $94. PSU banks (-2%) and Bank Nifty (-1%) led the fall and IT stayed weak on Salesforce's soft outlook, while healthcare and media gained and small caps ended roughly flat.",
-  "market_wrap_source": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-03-12-2026-alpha-liveblog-14094482.html"
+  "max_drawdown_pct": -19.65,
+  "sharpe": 0.34,
+  "one_year_return_pct": 12.66,
+  "movers_count": 5,
+  "market_wrap": "Nifty rose about 0.2% to roughly 25,699 and the Sensex about 430 points, snapping a three-day losing run, after the RBI raised the repo rate by a larger-than-expected 50 bps to 6% while keeping its calibrated-tightening stance; analysts said the bigger move eased fears of further hikes. Banks and PSU banks led, with IT and FMCG also outperforming, while NBFCs, realty and consumer durables fell and the Nifty Midcap 100 (−0.47%) and Smallcap 100 (−0.29%) lagged.",
+  "market_wrap_source": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
  }
 ]

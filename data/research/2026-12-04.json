@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "market_wrap": {
+    "text": "Nifty rose about 0.2% to roughly 25,699 and the Sensex about 430 points, snapping a three-day losing run, after the RBI raised the repo rate by a larger-than-expected 50 bps to 6% while keeping its calibrated-tightening stance; analysts said the bigger move eased fears of further hikes. Banks and PSU banks led, with IT and FMCG also outperforming, while NBFCs, realty and consumer durables fell and the Nifty Midcap 100 (−0.47%) and Smallcap 100 (−0.29%) lagged.",
+    "source_name": "Business Standard market close",
+    "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+  },
+  "reasons": [
+    {
+      "match": ["SILVERBEES"],
+      "theme": "Silver sell-off after rate hike",
+      "driver": "Commodity",
+      "reason": "MCX silver fell as much as 6% intraday to about ₹1.53 lakh/kg after the RBI's 50 bps hike, with a strong dollar, US Treasury yields above 5% and profit booking after a three-day rally adding pressure ahead of US jobs data and next week's Fed meeting. The ETF has lost about 19% over the past month.",
+      "sentiment": "negative",
+      "sources": [
+        {"name": "Upstox (bullion, 4 Dec)", "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"}
+      ]
+    },
+    {
+      "match": ["BLEL"],
+      "theme": "Volatile rebound",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock has swung sharply this week (it jumped about 8% on 2 December within a ₹367–432 range) while staying well below its 52-week high of about ₹548, and today's gain came as metal stocks were slightly lower.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "MarketsMojo (2 Dec)", "url": "https://www.marketsmojo.com/news/stocks-in-action/behari-lal-engineering-ltd-sees-technical-momentum-shift-amid-mixed-market-returns-4281053"}
+      ]
+    },
+    {
+      "match": ["VIKRAMSOLR"],
+      "theme": "Third day of gains",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock touched an intraday high of ₹149.5 (up about 7%), extending a two-day 8.6% rise, though it remains about 38% lower this year.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "MarketsMojo (4 Dec)", "url": "https://www.marketsmojo.com/news/stocks-in-action/vikram-solar-ltd-surges-to-intraday-high-with-723-gain-on-4-dec-2026-4284081"}
+      ]
+    },
+    {
+      "match": ["KFINTECH"],
+      "theme": "Investor meet, IT rally",
+      "driver": "Company / other",
+      "reason": "No major company news found today; management met institutional investors at the Antique BFSI Conference in Mumbai, presenting material already disclosed on 26 October. The gain came on a day Nifty IT rose about 1.9%.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "ScanX (KFin filing, 1 Dec)", "url": "https://scanx.trade/stock-market-news/companies/kfin-technologies-host-analyst-meet-antique-bfsi-conference/57676038"}
+      ]
+    },
+    {
+      "match": ["HAPPSTMNDS"],
+      "theme": "Giving back part of the CCI rally",
+      "driver": "Company / other",
+      "reason": "No new company news found today beyond a routine filing with details of the CCI approval; the stock slipped after jumping about 10% on 3 December on that approval, even as Nifty IT rose. Analysts quoted on 3 December saw resistance around ₹340–355.",
+      "sentiment": "negative",
+      "sources": [
+        {"name": "Livemint (3 Dec)", "url": "https://www.livemint.com/market/stock-market-news/happiest-minds-share-price-jumps-7-on-cci-nod-for-itc-infotech-deal-stock-up-11-in-a-week-what-lies-ahead-11796274768096.html"},
+        {"name": "Business Standard (3 Dec)", "url": "https://www.business-standard.com/markets/news/happiest-minds-shares-jump-13-as-cci-clears-itc-infotech-merger-deal-126120300227_1.html"}
+      ]
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-04",
+      "holding": "Market-wide (RBI policy)",
+      "match": [],
+      "headline": "RBI raises repo rate 50 bps to 6%, more than expected",
+      "summary": "Five of six MPC members voted for 50 bps (one for 25 bps); the stance stays calibrated tightening and the growth forecast was raised. It is the largest single hike since September 2022, following a 25 bps rise in October. Gold and silver fell sharply after the decision.",
+      "impact": "mixed",
+      "source_name": "The Economic Times",
+      "source_url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-frontloads-rate-action-to-tame-inflation-raises-repo-by-50-bps/articleshow/136442542.cms"
+    }
+  ]
+}
