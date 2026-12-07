@@ -1,36 +1,36 @@
 [
  {
   "as_of": "2026-12-07",
-  "mode": "close",
-  "generated_at": "2026-12-07T15:42:22+05:30",
-  "total_value": 597181.52,
-  "day_inr": 1292.18,
-  "day_pct": 0.22,
+  "mode": "night",
+  "generated_at": "2026-12-07T22:05:40+05:30",
+  "total_value": 593810.85,
+  "day_inr": -2078.49,
+  "day_pct": -0.35,
   "nifty_pct": 0.86,
-  "vs_nifty_pct": -0.65,
+  "vs_nifty_pct": -1.21,
   "invested": 655740.86,
-  "gain_inr": -58652.21,
-  "gain_pct": -8.94,
+  "gain_inr": -62021.93,
+  "gain_pct": -9.46,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 597088.66,
+  "value_with_cost": 593718.93,
   "no_cost": [
    {
     "name": "CPSE ETF",
-    "value": 92.87
+    "value": 91.92
    }
   ],
   "holdings_count": 24,
   "stocks_count": 9,
   "funds_count": 15,
-  "effective_holdings": 12.8,
-  "top5_pct": 53.4,
-  "volatility_pct": 18.07,
+  "effective_holdings": 12.7,
+  "top5_pct": 53.8,
+  "volatility_pct": 17.93,
   "beta": 0.82,
-  "max_drawdown_pct": -19.91,
+  "max_drawdown_pct": -19.85,
   "sharpe": 0.32,
-  "one_year_return_pct": 12.36,
-  "movers_count": 5,
-  "market_wrap": "The Nifty gained about 0.9% to roughly 25,921 by the snapshot (around 3 pm reports had it up about 0.4% near 25,810), led by a 4–5% jump in IT stocks such as Tech Mahindra, HCLTech, TCS and Infosys as investors rotated toward Indian IT after a global AI-stock sell-off and Nvidia's delayed filing; realty was the weakest sector and Kotak Mahindra Bank, Asian Paints and BSE Ltd fell. Investors are watching the US Fed decision on 9 December, and new NSE/BSE trading hours (closing auction 3:30–3:40 pm) started today.",
-  "market_wrap_source": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece"
+  "one_year_return_pct": 12.3,
+  "movers_count": 8,
+  "market_wrap": "The Nifty rose 222 points (0.9%) to 25,921 and the Sensex 681 points to 84,478, a second straight gain, as IT stocks rallied (Nifty IT up about 4.6% to a 10-month high, led by Tech Mahindra, HCLTech, TCS and Infosys) while Asian markets fell sharply on an anti-AI trade. Kotak Bank, Trent and Asian Paints were the main laggards; the rupee rose 25 paise to 92.72 as the dollar eased after soft US data.",
+  "market_wrap_source": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
  }
 ]

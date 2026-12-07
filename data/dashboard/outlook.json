@@ -1,11 +1,11 @@
 [
  {
   "theme": "Silver",
-  "view": "Silver gave back its three-day rebound on 4 December, falling more than 6% intraday on MCX after the RBI's 50 bps hike, a strong dollar and high US yields, and slipped further after weak US jobs data. Silver is still far below its high of about $122/oz earlier this year.",
-  "watch": "The 8–9 December Fed decision and the dollar.",
+  "view": "Silver ETFs rebounded about 4–5% on 7 December after losing more than 4% on 4 December, but MCX silver futures were still about 1.8% lower in the evening (around ₹1.59 lakh/kg) as US Treasury yields above 5% and bets on a Fed rate hike kept pressure on precious metals. Silver remains far below its high earlier this year.",
+  "watch": "The Fed decision on 9 December and the dollar.",
   "tone": "cautious",
-  "source_name": "Upstox (bullion, 4 Dec)",
-  "source_url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
+  "source_name": "Upstox (bullion, 7 Dec)",
+  "source_url": "https://upstox.com/news/market-news/commodities/mcx-gold-up-to-1-30-lakh-mcx-silver-trades-lower-amid-us-fed-rate-hike-bets-this-week-what-s-next-for-precious-metals/article-204556/"
  },
  {
   "theme": "Small & mid caps",
@@ -17,11 +17,11 @@
  },
  {
   "theme": "Technology",
-  "view": "IT stocks fell again on 3 December on Salesforce's soft outlook, after Nifty IT dropped 2.24% on 2 December; earlier, proposed US tariffs on trading partners including India hit the sector.",
-  "watch": "US tariff decisions and December-quarter results from January.",
+  "view": "IT stocks reversed their early-December losses on 7 December: Nifty IT jumped about 4.6% to a 10-month high as investors rotated into Indian IT during a sell-off in Asian AI-linked stocks. Analysts quoted by Business Today called the IT move a tactical opportunity after the recent upmove, while others urged selectivity on valuations.",
+  "watch": "Whether the rotation holds after the Fed decision; December-quarter results from January.",
   "tone": "mixed",
-  "source_name": "Moneycontrol closing bell (3 Dec)",
-  "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-03-12-2026-alpha-liveblog-14094482.html"
+  "source_name": "Business Today closing bell (7 Dec)",
+  "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
  },
  {
   "theme": "Copper & metals",

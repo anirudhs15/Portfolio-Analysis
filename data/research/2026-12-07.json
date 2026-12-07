@@ -1,61 +1,149 @@
 {
   "date": "2026-12-07",
   "market_wrap": {
-    "text": "The Nifty gained about 0.9% to roughly 25,921 by the snapshot (around 3 pm reports had it up about 0.4% near 25,810), led by a 4–5% jump in IT stocks such as Tech Mahindra, HCLTech, TCS and Infosys as investors rotated toward Indian IT after a global AI-stock sell-off and Nvidia's delayed filing; realty was the weakest sector and Kotak Mahindra Bank, Asian Paints and BSE Ltd fell. Investors are watching the US Fed decision on 9 December, and new NSE/BSE trading hours (closing auction 3:30–3:40 pm) started today.",
-    "source_name": "The Hindu BusinessLine (live, 3:30 pm)",
-    "source_url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece"
+    "text": "The Nifty rose 222 points (0.9%) to 25,921 and the Sensex 681 points to 84,478, a second straight gain, as IT stocks rallied (Nifty IT up about 4.6% to a 10-month high, led by Tech Mahindra, HCLTech, TCS and Infosys) while Asian markets fell sharply on an anti-AI trade. Kotak Bank, Trent and Asian Paints were the main laggards; the rupee rose 25 paise to 92.72 as the dollar eased after soft US data.",
+    "source_name": "Business Today closing bell (7 Dec)",
+    "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
   },
   "reasons": [
     {
-      "match": ["SILVERBEES"],
+      "match": [
+        "SILVERBEES"
+      ],
       "theme": "Silver rebounds ahead of Fed",
       "driver": "Commodity",
       "reason": "Silver ETFs rallied over 4% (Silver BeES +4.4% by midday), reversing Friday's fall as international bullion extended last week's recovery while investors weighed the US rate outlook ahead of the Fed's 8–9 December meeting. Weaker US jobs data had eased fears of rates staying high for long, though analysts expect swings around the Fed's guidance.",
       "sentiment": "positive",
       "sources": [
-        {"name": "Moneycontrol (gold & silver ETFs, 7 Dec)", "url": "https://www.moneycontrol.com/news/business/markets/silver-etfs-rally-over-4-gold-etfs-gain-nearly-3-as-bullion-prices-rise-ahead-of-us-fed-meeting-14097703.html"},
-        {"name": "CNBC TV18 (bullion, 7 Dec)", "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-why-bullion-is-rising-ahead-of-us-fed-decision-20049271.htm"}
+        {
+          "name": "Moneycontrol (gold & silver ETFs, 7 Dec)",
+          "url": "https://www.moneycontrol.com/news/business/markets/silver-etfs-rally-over-4-gold-etfs-gain-nearly-3-as-bullion-prices-rise-ahead-of-us-fed-meeting-14097703.html"
+        },
+        {
+          "name": "CNBC TV18 (bullion, 7 Dec)",
+          "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-why-bullion-is-rising-ahead-of-us-fed-decision-20049271.htm"
+        }
       ]
     },
     {
-      "match": ["GOLDBEES"],
+      "match": [
+        "GOLDBEES"
+      ],
       "theme": "Gold extends recovery",
       "driver": "Commodity",
       "reason": "Gold ETFs gained nearly 3% as MCX gold rose for a fourth straight session (up about ₹6,000 per 10 g over four days) and spot gold touched its highest since 18 November, with safe-haven demand during the sell-off in tech and AI stocks and investors awaiting the Fed decision on 9 December.",
       "sentiment": "positive",
       "sources": [
-        {"name": "Moneycontrol (gold & silver ETFs, 7 Dec)", "url": "https://www.moneycontrol.com/news/business/markets/silver-etfs-rally-over-4-gold-etfs-gain-nearly-3-as-bullion-prices-rise-ahead-of-us-fed-meeting-14097703.html"},
-        {"name": "The Economic Times (MCX gold, 7 Dec)", "url": "https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-jump-rs-6000/10g-in-4-days-silver-at-rs-1-62-lakh/kg-as-traders-eye-us-fed-meeting-key-levels-to-track/articleshow/136514398.cms"}
+        {
+          "name": "Moneycontrol (gold & silver ETFs, 7 Dec)",
+          "url": "https://www.moneycontrol.com/news/business/markets/silver-etfs-rally-over-4-gold-etfs-gain-nearly-3-as-bullion-prices-rise-ahead-of-us-fed-meeting-14097703.html"
+        },
+        {
+          "name": "The Economic Times (MCX gold, 7 Dec)",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-jump-rs-6000/10g-in-4-days-silver-at-rs-1-62-lakh/kg-as-traders-eye-us-fed-meeting-key-levels-to-track/articleshow/136514398.cms"
+        }
       ]
     },
     {
-      "match": ["KRONOX"],
+      "match": [
+        "KRONOX"
+      ],
       "theme": "Drift after open offer",
       "driver": "Company / other",
       "reason": "No company news found today. The Indo Borax open offer closed on 2 December with only 457 shares tendered at ₹157.27, and the new promoter has pledged its entire 64.26% stake to fund the acquisition; the stock had risen about 12% over the prior five sessions.",
       "sentiment": "negative",
       "sources": [
-        {"name": "ScanX (Kronox open offer, 2 Dec)", "url": "https://scanx.trade/stock-market-news/companies/kronox-lab-sciences-open-offer-receives-just-457-shares-tendered/57768310"}
+        {
+          "name": "ScanX (Kronox open offer, 2 Dec)",
+          "url": "https://scanx.trade/stock-market-news/companies/kronox-lab-sciences-open-offer-receives-just-457-shares-tendered/57768310"
+        }
       ]
     },
     {
-      "match": ["MANORAMA"],
+      "match": [
+        "MANORAMA"
+      ],
       "theme": "Recovered from morning dip",
       "driver": "Market",
       "reason": "No company news found today. The stock was down about 2.5% around midday before recovering to close higher as the FMCG index rose about 0.8%; a postal ballot on new MD and chairman appointments is open until 27 December.",
       "sentiment": "positive",
       "sources": [
-        {"name": "ScanX (Manorama postal ballot, 27 Nov)", "url": "https://scanx.trade/stock-market-news/companies/manorama-industries-seeks-approval-deep-saraf-md-singh-chairman/57328757"}
+        {
+          "name": "ScanX (Manorama postal ballot, 27 Nov)",
+          "url": "https://scanx.trade/stock-market-news/companies/manorama-industries-seeks-approval-deep-saraf-md-singh-chairman/57328757"
+        }
       ]
     },
     {
-      "match": ["KRN"],
+      "match": [
+        "KRN"
+      ],
       "theme": "Profit-taking, no news",
       "driver": "Company / other",
       "reason": "No company news found today. The stock opened at ₹1,062 against a previous close of ₹1,069.70 and slid through the session; its latest filings were investor meetings on 27 November and 1 December, and capital-goods stocks were among the weaker sectors today.",
       "sentiment": "negative",
       "sources": [
-        {"name": "NDTV Profit (KRN quote, 7 Dec)", "url": "https://www.ndtvprofit.com/stocks/krn-heat-share-price-KRN"}
+        {
+          "name": "NDTV Profit (KRN quote, 7 Dec)",
+          "url": "https://www.ndtvprofit.com/stocks/krn-heat-share-price-KRN"
+        }
+      ]
+    },
+    {
+      "match": [
+        "150615"
+      ],
+      "theme": "Friday's silver fall (NAV of 4 Dec)",
+      "driver": "Commodity",
+      "reason": "This is the 4 December NAV; AMFI had not published today's NAVs by about 10 pm IST. Silver fell sharply on 4 December, with MCX silver down more than 6% intraday after the RBI's 50 bps hike and Comex silver down about 3% after weak US jobs data; silver ETFs recovered about 4–5% on 7 December, which should show in the next NAV.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "Upstox (bullion, 4 Dec)",
+          "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
+        },
+        {
+          "name": "Outlook Money (gold & silver ETFs, 7 Dec)",
+          "url": "https://www.outlookmoney.com/invest/gold-silver-etfs-rally-us-fed-meeting-december-2026"
+        }
+      ]
+    },
+    {
+      "match": [
+        "149760"
+      ],
+      "theme": "Friday's silver fall (NAV of 4 Dec)",
+      "driver": "Commodity",
+      "reason": "This is the 4 December NAV; AMFI had not published today's NAVs by about 10 pm IST. Silver fell sharply on 4 December, with MCX silver down more than 6% intraday after the RBI's 50 bps hike and Comex silver down about 3% after weak US jobs data; silver ETFs recovered about 4–5% on 7 December, which should show in the next NAV.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "Upstox (bullion, 4 Dec)",
+          "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
+        },
+        {
+          "name": "Outlook Money (gold & silver ETFs, 7 Dec)",
+          "url": "https://www.outlookmoney.com/invest/gold-silver-etfs-rally-us-fed-meeting-december-2026"
+        }
+      ]
+    },
+    {
+      "match": [
+        "150737"
+      ],
+      "theme": "Friday's silver fall (NAV of 4 Dec)",
+      "driver": "Commodity",
+      "reason": "This is the 4 December NAV; AMFI had not published today's NAVs by about 10 pm IST. Silver fell sharply on 4 December, with MCX silver down more than 6% intraday after the RBI's 50 bps hike and Comex silver down about 3% after weak US jobs data; silver ETFs recovered about 4–5% on 7 December, which should show in the next NAV.",
+      "sentiment": "negative",
+      "sources": [
+        {
+          "name": "Upstox (bullion, 4 Dec)",
+          "url": "https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/"
+        },
+        {
+          "name": "Outlook Money (gold & silver ETFs, 7 Dec)",
+          "url": "https://www.outlookmoney.com/invest/gold-silver-etfs-rally-us-fed-meeting-december-2026"
+        }
       ]
     }
   ],
@@ -69,6 +157,48 @@
       "impact": "neutral",
       "source_name": "Moneycontrol (trading timings, 7 Dec)",
       "source_url": "https://www.moneycontrol.com/news/business/markets/nse-bse-timings-change-from-today-new-closing-auction-rules-extended-trading-hours-what-investors-must-know-14097403.html"
+    }
+  ],
+  "outlook": [
+    {
+      "theme": "Silver",
+      "view": "Silver ETFs rebounded about 4–5% on 7 December after losing more than 4% on 4 December, but MCX silver futures were still about 1.8% lower in the evening (around ₹1.59 lakh/kg) as US Treasury yields above 5% and bets on a Fed rate hike kept pressure on precious metals. Silver remains far below its high earlier this year.",
+      "watch": "The Fed decision on 9 December and the dollar.",
+      "tone": "cautious",
+      "source_name": "Upstox (bullion, 7 Dec)",
+      "source_url": "https://upstox.com/news/market-news/commodities/mcx-gold-up-to-1-30-lakh-mcx-silver-trades-lower-amid-us-fed-rate-hike-bets-this-week-what-s-next-for-precious-metals/article-204556/"
+    },
+    {
+      "theme": "Small & mid caps",
+      "view": "They have outperformed large caps this year but lagged the bank-led rally after the RBI hike on 4 December (Midcap 100 −0.47%, Smallcap 100 −0.29%), and tend to fall harder when rates rise or foreign investors sell.",
+      "watch": "Foreign investor flows and November CPI on 14 December.",
+      "tone": "mixed",
+      "source_name": "Business Standard market close",
+      "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    },
+    {
+      "theme": "Technology",
+      "view": "IT stocks reversed their early-December losses on 7 December: Nifty IT jumped about 4.6% to a 10-month high as investors rotated into Indian IT during a sell-off in Asian AI-linked stocks. Analysts quoted by Business Today called the IT move a tactical opportunity after the recent upmove, while others urged selectivity on valuations.",
+      "watch": "Whether the rotation holds after the Fed decision; December-quarter results from January.",
+      "tone": "mixed",
+      "source_name": "Business Today closing bell (7 Dec)",
+      "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+    },
+    {
+      "theme": "Copper & metals",
+      "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
+      "watch": "Global copper prices and the dollar.",
+      "tone": "mixed",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+    },
+    {
+      "theme": "Interest rates",
+      "view": "The RBI raised the repo rate 50 bps to 6% on 4 December, its largest hike in over four years, as CPI crossed 6%; it kept a calibrated-tightening stance and raised its FY27 growth (7.5%) and inflation (5.3%) forecasts. The 10-year bond yield rose to about 7.35%.",
+      "watch": "November CPI on 14 December and the next RBI meeting in February.",
+      "tone": "cautious",
+      "source_name": "The Economic Times (RBI policy, 4 Dec)",
+      "source_url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-frontloads-rate-action-to-tame-inflation-raises-repo-by-50-bps/articleshow/136442542.cms"
     }
   ]
 }
