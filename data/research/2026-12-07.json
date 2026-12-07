@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-07",
+  "market_wrap": {
+    "text": "The Nifty gained about 0.9% to roughly 25,921 by the snapshot (around 3 pm reports had it up about 0.4% near 25,810), led by a 4–5% jump in IT stocks such as Tech Mahindra, HCLTech, TCS and Infosys as investors rotated toward Indian IT after a global AI-stock sell-off and Nvidia's delayed filing; realty was the weakest sector and Kotak Mahindra Bank, Asian Paints and BSE Ltd fell. Investors are watching the US Fed decision on 9 December, and new NSE/BSE trading hours (closing auction 3:30–3:40 pm) started today.",
+    "source_name": "The Hindu BusinessLine (live, 3:30 pm)",
+    "source_url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-7-december-2026/article71783458.ece"
+  },
+  "reasons": [
+    {
+      "match": ["SILVERBEES"],
+      "theme": "Silver rebounds ahead of Fed",
+      "driver": "Commodity",
+      "reason": "Silver ETFs rallied over 4% (Silver BeES +4.4% by midday), reversing Friday's fall as international bullion extended last week's recovery while investors weighed the US rate outlook ahead of the Fed's 8–9 December meeting. Weaker US jobs data had eased fears of rates staying high for long, though analysts expect swings around the Fed's guidance.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "Moneycontrol (gold & silver ETFs, 7 Dec)", "url": "https://www.moneycontrol.com/news/business/markets/silver-etfs-rally-over-4-gold-etfs-gain-nearly-3-as-bullion-prices-rise-ahead-of-us-fed-meeting-14097703.html"},
+        {"name": "CNBC TV18 (bullion, 7 Dec)", "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-why-bullion-is-rising-ahead-of-us-fed-decision-20049271.htm"}
+      ]
+    },
+    {
+      "match": ["GOLDBEES"],
+      "theme": "Gold extends recovery",
+      "driver": "Commodity",
+      "reason": "Gold ETFs gained nearly 3% as MCX gold rose for a fourth straight session (up about ₹6,000 per 10 g over four days) and spot gold touched its highest since 18 November, with safe-haven demand during the sell-off in tech and AI stocks and investors awaiting the Fed decision on 9 December.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "Moneycontrol (gold & silver ETFs, 7 Dec)", "url": "https://www.moneycontrol.com/news/business/markets/silver-etfs-rally-over-4-gold-etfs-gain-nearly-3-as-bullion-prices-rise-ahead-of-us-fed-meeting-14097703.html"},
+        {"name": "The Economic Times (MCX gold, 7 Dec)", "url": "https://economictimes.indiatimes.com/markets/commodities/news/mcx-gold-prices-jump-rs-6000/10g-in-4-days-silver-at-rs-1-62-lakh/kg-as-traders-eye-us-fed-meeting-key-levels-to-track/articleshow/136514398.cms"}
+      ]
+    },
+    {
+      "match": ["KRONOX"],
+      "theme": "Drift after open offer",
+      "driver": "Company / other",
+      "reason": "No company news found today. The Indo Borax open offer closed on 2 December with only 457 shares tendered at ₹157.27, and the new promoter has pledged its entire 64.26% stake to fund the acquisition; the stock had risen about 12% over the prior five sessions.",
+      "sentiment": "negative",
+      "sources": [
+        {"name": "ScanX (Kronox open offer, 2 Dec)", "url": "https://scanx.trade/stock-market-news/companies/kronox-lab-sciences-open-offer-receives-just-457-shares-tendered/57768310"}
+      ]
+    },
+    {
+      "match": ["MANORAMA"],
+      "theme": "Recovered from morning dip",
+      "driver": "Market",
+      "reason": "No company news found today. The stock was down about 2.5% around midday before recovering to close higher as the FMCG index rose about 0.8%; a postal ballot on new MD and chairman appointments is open until 27 December.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "ScanX (Manorama postal ballot, 27 Nov)", "url": "https://scanx.trade/stock-market-news/companies/manorama-industries-seeks-approval-deep-saraf-md-singh-chairman/57328757"}
+      ]
+    },
+    {
+      "match": ["KRN"],
+      "theme": "Profit-taking, no news",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock opened at ₹1,062 against a previous close of ₹1,069.70 and slid through the session; its latest filings were investor meetings on 27 November and 1 December, and capital-goods stocks were among the weaker sectors today.",
+      "sentiment": "negative",
+      "sources": [
+        {"name": "NDTV Profit (KRN quote, 7 Dec)", "url": "https://www.ndtvprofit.com/stocks/krn-heat-share-price-KRN"}
+      ]
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-07",
+      "holding": "Market-wide (trading hours)",
+      "match": [],
+      "headline": "New NSE/BSE trading hours start: cash trading to 3:30 pm, 10-minute closing auction",
+      "summary": "From 7 December all stocks trade until 3:30 pm, followed by a closing auction from 3:30 to 3:40 pm that sets official closing prices for F&O stocks, so closing prices can differ from the 3:30 pm last traded price.",
+      "impact": "neutral",
+      "source_name": "Moneycontrol (trading timings, 7 Dec)",
+      "source_url": "https://www.moneycontrol.com/news/business/markets/nse-bse-timings-change-from-today-new-closing-auction-rules-extended-trading-hours-what-investors-must-know-14097403.html"
+    }
+  ]
+}
