@@ -3,21 +3,21 @@
   "run": {
     "date": "2026-12-08",
     "mode": "night",
-    "generated_at": "2026-12-08T21:44:34+05:30",
+    "generated_at": "2026-12-08T22:04:46+05:30",
     "market_open_today": true,
     "mf_status": "ok"
   },
   "summary": {
-    "total_value": 602987.4104,
-    "day_change_inr": 9184.6126,
-    "day_change_pct": 1.5467,
+    "total_value": 602980.9703,
+    "day_change_inr": 9170.1232,
+    "day_change_pct": 1.5443,
     "total_cost": 655740.86,
-    "total_gain_inr": -52846.412,
-    "total_gain_pct": -8.059,
+    "total_gain_inr": -52852.8521,
+    "total_gain_pct": -8.06,
     "cost_coverage_pct": 99.9846,
     "benchmark": "^NSEI",
     "benchmark_change_pct": 0.0546,
-    "vs_benchmark_pct": 1.4922,
+    "vs_benchmark_pct": 1.4897,
     "by_type": [
       {
         "type": "mf",
@@ -28,10 +28,10 @@
       },
       {
         "type": "stock",
-        "value": 94701.5321,
-        "prev": 93848.0416,
-        "change_inr": 853.4904,
-        "change_pct": 0.9094
+        "value": 94695.0919,
+        "prev": 93856.0909,
+        "change_inr": 839.001,
+        "change_pct": 0.8939
       }
     ]
   },
@@ -106,10 +106,10 @@
         "isin": "INF204KB17I5",
         "name": "Nippon India ETF Gold BeES",
         "type": "stock",
-        "day_change_pct": -0.3489,
-        "day_change_inr": -59.5704,
-        "contribution_pct": -0.01,
-        "market_value": 17014.48
+        "day_change_pct": -0.4336,
+        "day_change_inr": -74.0599,
+        "contribution_pct": -0.0125,
+        "market_value": 17008.0399
       },
       {
         "isin": "INE531E01026",
@@ -143,7 +143,7 @@
         "price": 216.09,
         "price_date": "2026-12-07",
         "market_value": 89957.1865,
-        "weight_pct": 14.9186,
+        "weight_pct": 14.9187,
         "day_change_pct": 2.1557,
         "day_change_inr": 1898.3052,
         "contribution_pct": 0.3197,
@@ -218,7 +218,7 @@
         "price": 26.0751,
         "price_date": "2026-12-07",
         "market_value": 26487.0866,
-        "weight_pct": 4.3926,
+        "weight_pct": 4.3927,
         "day_change_pct": 5.3889,
         "day_change_inr": 1354.3661,
         "contribution_pct": 0.2281,
@@ -411,7 +411,7 @@
       "price": 216.09,
       "price_date": "2026-12-07",
       "market_value": 89957.1865,
-      "weight_pct": 14.9186,
+      "weight_pct": 14.9187,
       "day_change_pct": 2.1557,
       "day_change_inr": 1898.3052,
       "contribution_pct": 0.3197,
@@ -436,7 +436,7 @@
       "price": 108.4,
       "price_date": "2026-12-07",
       "market_value": 66865.456,
-      "weight_pct": 11.089,
+      "weight_pct": 11.0891,
       "day_change_pct": 0.821,
       "day_change_inr": 544.4847,
       "contribution_pct": 0.0917,
@@ -461,7 +461,7 @@
       "price": 206.6551,
       "price_date": "2026-12-07",
       "market_value": 65269.7401,
-      "weight_pct": 10.8244,
+      "weight_pct": 10.8245,
       "day_change_pct": 0.452,
       "day_change_inr": 293.6671,
       "contribution_pct": 0.0495,
@@ -486,7 +486,7 @@
       "price": 122.8942,
       "price_date": "2026-12-07",
       "market_value": 61618.2916,
-      "weight_pct": 10.2188,
+      "weight_pct": 10.2189,
       "day_change_pct": 0.4909,
       "day_change_inr": 301.0364,
       "contribution_pct": 0.0507,
@@ -511,7 +511,7 @@
       "price": 233.531,
       "price_date": "2026-12-07",
       "market_value": 39009.2518,
-      "weight_pct": 6.4693,
+      "weight_pct": 6.4694,
       "day_change_pct": 0.8359,
       "day_change_inr": 323.3914,
       "contribution_pct": 0.0545,
@@ -611,7 +611,7 @@
       "price": 26.0751,
       "price_date": "2026-12-07",
       "market_value": 26487.0866,
-      "weight_pct": 4.3926,
+      "weight_pct": 4.3927,
       "day_change_pct": 5.3889,
       "day_change_inr": 1354.3661,
       "contribution_pct": 0.2281,
@@ -719,7 +719,7 @@
       "price": 57.113,
       "price_date": "2026-12-07",
       "market_value": 19941.0039,
-      "weight_pct": 3.307,
+      "weight_pct": 3.3071,
       "day_change_pct": 0.5475,
       "day_change_inr": 108.5857,
       "contribution_pct": 0.0183,
@@ -741,26 +741,26 @@
       "market_cap_bucket": null,
       "quantity": 161.0,
       "avg_cost": 78.68,
-      "price": 105.68,
+      "price": 105.64,
       "price_date": "2026-12-08",
-      "market_value": 17014.48,
-      "weight_pct": 2.8217,
-      "day_change_pct": -0.3489,
-      "day_change_inr": -59.5704,
-      "contribution_pct": -0.01,
+      "market_value": 17008.0399,
+      "weight_pct": 2.8207,
+      "day_change_pct": -0.4336,
+      "day_change_inr": -74.0599,
+      "contribution_pct": -0.0125,
       "high_52w": 148.14,
-      "low_52w": 99.9,
-      "gain_inr": 4347.0,
-      "gain_pct": 34.3162,
+      "low_52w": 99.88,
+      "gain_inr": 4340.5599,
+      "gain_pct": 34.2654,
       "xirr_pct": null,
       "attribution": {
         "market_pct": 0.027,
         "sector_pct": 0.0,
-        "stock_specific_pct": -0.376,
+        "stock_specific_pct": -0.461,
         "driver": "stock_specific",
         "sector_index": null,
         "sector_move_pct": null,
-        "beta": 0.5016
+        "beta": 0.5018
       },
       "significant_mover": false,
       "units_source": "groww"
@@ -810,7 +810,7 @@
       "price": 397.2,
       "price_date": "2026-12-08",
       "market_value": 7944.0002,
-      "weight_pct": 1.3174,
+      "weight_pct": 1.3175,
       "day_change_pct": -0.5633,
       "day_change_inr": -45.0,
       "contribution_pct": -0.0076,
@@ -1118,10 +1118,10 @@
   "risk": {
     "metrics": {
       "observations": 364,
-      "annual_return_pct": 13.64,
+      "annual_return_pct": 13.63,
       "annual_volatility_pct": 18.0,
       "sharpe": 0.4,
-      "sortino": 0.45,
+      "sortino": 0.44,
       "max_drawdown_pct": -19.82,
       "beta": 0.82
     },
@@ -1144,17 +1144,17 @@
     ]
   },
   "diversification": {
-    "total_value": 602987.4104,
+    "total_value": 602980.9703,
     "by_holding_type": [
       {
         "name": "Mutual funds",
         "value": 508285.8784,
-        "pct": 84.29
+        "pct": 84.3
       },
       {
         "name": "Direct stocks",
-        "value": 94701.5321,
-        "pct": 15.71
+        "value": 94695.0919,
+        "pct": 15.7
       }
     ],
     "by_asset_class": [
@@ -1165,7 +1165,7 @@
       },
       {
         "name": "Gold & Silver",
-        "value": 134061.2589,
+        "value": 134054.8187,
         "pct": 22.23
       },
       {
@@ -1276,7 +1276,7 @@
       },
       {
         "name": "Gold & Silver",
-        "value": 41249.681,
+        "value": 41243.2409,
         "pct": 6.84
       },
       {
@@ -1514,7 +1514,7 @@
     },
     {
       "date": "2026-12-08",
-      "value": 602987.4104,
+      "value": 602980.9703,
       "cost": 655740.86
     }
   ],
