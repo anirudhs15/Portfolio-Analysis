@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-08",
+  "market_wrap": {
+    "text": "The Nifty ended almost flat, up 14 points (0.05%) at 25,935, while the Sensex slipped 71 points (0.08%) to 84,407 after giving up an intraday gain of about 180 points, as traders waited for the US Fed's policy decision (8–9 December) after a weak Wall Street and AI-led selling in Asia. Realty, consumer durables and chemicals outperformed and Titan rose as gold prices fell, while media and private banks lagged; the Nifty Midcap 100 rose 0.8%.",
+    "source_name": "Business Standard market live blog (8 Dec close)",
+    "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+  },
+  "reasons": [
+    {
+      "match": ["VIKRAMSOLR"],
+      "theme": "Sharp rally, no news",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock rose as much as about 9% intraday to ₹156.25 with no announcement attached, continuing a run that began on 4 December, when it gained about 5% while most green-energy stocks fell after the RBI's rate hike; it is still well below its level at the start of the year.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "MarketsMojo (Vikram Solar intraday, 8 Dec)", "url": "https://www.marketsmojo.com/news/stocks-in-action/vikram-solar-ltd-hits-intraday-high-with-891-surge-on-8-dec-2026-4287821"},
+        {"name": "Saur Energy (green stocks, 4 Dec)", "url": "https://www.saurenergy.com/solar-energy-news/dec-4-indian-green-stocks-dip-despite-50-bps-repo-rate-hike-vikram-solar-bucks-the-trend-12866127"}
+      ]
+    },
+    {
+      "match": ["KRONOX"],
+      "theme": "Rebound, no news",
+      "driver": "Company / other",
+      "reason": "No company news found today. The move came on a day when small and midcaps outperformed (Nifty Midcap 100 +0.8%); the last company-specific event was the Indo Borax open offer, which closed on 2 December.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "Business Standard market live blog (8 Dec close)", "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"}
+      ]
+    },
+    {
+      "match": ["NETWEB"],
+      "theme": "Small gain, no news",
+      "driver": "Company / other",
+      "reason": "No company news found today. IT stocks recovered from a weak open (HCLTech was among the Nifty's top gainers at the close), which may have helped tech hardware names.",
+      "sentiment": "positive",
+      "sources": [
+        {"name": "Business Standard market live blog (8 Dec close)", "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"}
+      ]
+    },
+    {
+      "match": ["MANORAMA"],
+      "theme": "Continued drift, no news",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock has fallen about 8% over the past month despite record quarterly sales; a postal ballot on new MD and chairman appointments runs until 27 December.",
+      "sentiment": "negative",
+      "sources": [
+        {"name": "MarketsMojo (Manorama rating page, 8 Dec)", "url": "https://www.marketsmojo.com/news/stock-recommendation/manorama-industries-ltd-is-rated-buy-4287479"}
+      ]
+    }
+  ],
+  "news": []
+}
