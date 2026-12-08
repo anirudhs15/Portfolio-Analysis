@@ -1,35 +1,35 @@
 [
  {
   "as_of": "2026-12-08",
-  "mode": "close",
-  "generated_at": "2026-12-08T15:42:27+05:30",
-  "total_value": 594543.57,
-  "day_inr": 732.73,
-  "day_pct": 0.12,
+  "mode": "night",
+  "generated_at": "2026-12-08T22:04:46+05:30",
+  "total_value": 602980.97,
+  "day_inr": 9170.12,
+  "day_pct": 1.54,
   "nifty_pct": 0.05,
-  "vs_nifty_pct": 0.07,
+  "vs_nifty_pct": 1.49,
   "invested": 655740.86,
-  "gain_inr": -61289.21,
-  "gain_pct": -9.35,
+  "gain_inr": -52852.85,
+  "gain_pct": -8.06,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 594451.66,
+  "value_with_cost": 602888.01,
   "no_cost": [
    {
     "name": "CPSE ETF",
-    "value": 91.92
+    "value": 92.96
    }
   ],
   "holdings_count": 24,
   "stocks_count": 9,
   "funds_count": 15,
   "effective_holdings": 12.8,
-  "top5_pct": 53.7,
-  "volatility_pct": 17.86,
+  "top5_pct": 53.5,
+  "volatility_pct": 18.0,
   "beta": 0.82,
-  "max_drawdown_pct": -19.74,
-  "sharpe": 0.37,
-  "one_year_return_pct": 13.14,
-  "movers_count": 4,
+  "max_drawdown_pct": -19.82,
+  "sharpe": 0.4,
+  "one_year_return_pct": 13.63,
+  "movers_count": 9,
   "market_wrap": "The Nifty ended almost flat, up 14 points (0.05%) at 25,935, while the Sensex slipped 71 points (0.08%) to 84,407 after giving up an intraday gain of about 180 points, as traders waited for the US Fed's policy decision (8–9 December) after a weak Wall Street and AI-led selling in Asia. Realty, consumer durables and chemicals outperformed and Titan rose as gold prices fell, while media and private banks lagged; the Nifty Midcap 100 rose 0.8%.",
   "market_wrap_source": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
  }

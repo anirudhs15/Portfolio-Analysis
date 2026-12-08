@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-08",
+  "holding": "Silver and gold funds",
+  "headline": "Silver up over 7% in five sessions as the Fed meeting begins",
+  "summary": "MCX silver ended the day about 0.9% higher near ₹1.59 lakh/kg and gold 0.2% higher, after silver rebounded from 15-month lows in the past two weeks. Markets expect a 25 bps US rate hike, with the decision due late on 9 December US time (early 10 December in India); analysts expect volatility to stay high.",
+  "impact": "mixed",
+  "source_name": "Upstox (bullion, 8 Dec evening)",
+  "source_url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/",
+  "isins": "INF846K015J4,INF204KC1378,INF179KC1DU7,INF204KC1402,INF204KB17I5",
+  "scope": "holding"
+ },
+ {
   "date": "2026-12-07",
   "holding": "Market-wide (trading hours)",
   "headline": "New NSE/BSE trading hours start: cash trading to 3:30 pm, 10-minute closing auction",

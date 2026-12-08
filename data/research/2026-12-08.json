@@ -7,46 +7,242 @@
   },
   "reasons": [
     {
-      "match": ["VIKRAMSOLR"],
+      "match": [
+        "VIKRAMSOLR"
+      ],
       "theme": "Sharp rally, no news",
       "driver": "Company / other",
-      "reason": "No company news found today. The stock rose as much as about 9% intraday to ₹156.25 with no announcement attached, continuing a run that began on 4 December, when it gained about 5% while most green-energy stocks fell after the RBI's rate hike; it is still well below its level at the start of the year.",
+      "reason": "No company news found today. The stock closed about 12.5% higher at ₹163.80 on very heavy trading (about 6.6 crore shares, ₹1,070 crore turnover), extending a rally that began on 4 December; reports during the day found no company-specific trigger.",
       "sentiment": "positive",
       "sources": [
-        {"name": "MarketsMojo (Vikram Solar intraday, 8 Dec)", "url": "https://www.marketsmojo.com/news/stocks-in-action/vikram-solar-ltd-hits-intraday-high-with-891-surge-on-8-dec-2026-4287821"},
-        {"name": "Saur Energy (green stocks, 4 Dec)", "url": "https://www.saurenergy.com/solar-energy-news/dec-4-indian-green-stocks-dip-despite-50-bps-repo-rate-hike-vikram-solar-bucks-the-trend-12866127"}
+        {
+          "name": "HDFC Sky (most active stocks, 8 Dec close)",
+          "url": "https://hdfcsky.com/news/most-active-stocks-december-8-2026-at-3-30-pm"
+        },
+        {
+          "name": "Univest (Vikram Solar, 8 Dec)",
+          "url": "https://univest.in/blogs/why-vikram-solar-ltd-share-price-rise-today-2026"
+        }
       ]
     },
     {
-      "match": ["KRONOX"],
+      "match": [
+        "KRONOX"
+      ],
       "theme": "Rebound, no news",
       "driver": "Company / other",
       "reason": "No company news found today. The move came on a day when small and midcaps outperformed (Nifty Midcap 100 +0.8%); the last company-specific event was the Indo Borax open offer, which closed on 2 December.",
       "sentiment": "positive",
       "sources": [
-        {"name": "Business Standard market live blog (8 Dec close)", "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"}
+        {
+          "name": "Business Standard market live blog (8 Dec close)",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+        }
       ]
     },
     {
-      "match": ["NETWEB"],
+      "match": [
+        "NETWEB"
+      ],
       "theme": "Small gain, no news",
       "driver": "Company / other",
       "reason": "No company news found today. IT stocks recovered from a weak open (HCLTech was among the Nifty's top gainers at the close), which may have helped tech hardware names.",
       "sentiment": "positive",
       "sources": [
-        {"name": "Business Standard market live blog (8 Dec close)", "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"}
+        {
+          "name": "Business Standard market live blog (8 Dec close)",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+        }
       ]
     },
     {
-      "match": ["MANORAMA"],
+      "match": [
+        "MANORAMA"
+      ],
       "theme": "Continued drift, no news",
       "driver": "Company / other",
       "reason": "No company news found today. The stock has fallen about 8% over the past month despite record quarterly sales; a postal ballot on new MD and chairman appointments runs until 27 December.",
       "sentiment": "negative",
       "sources": [
-        {"name": "MarketsMojo (Manorama rating page, 8 Dec)", "url": "https://www.marketsmojo.com/news/stock-recommendation/manorama-industries-ltd-is-rated-buy-4287479"}
+        {
+          "name": "MarketsMojo (Manorama rating page, 8 Dec)",
+          "url": "https://www.marketsmojo.com/news/stock-recommendation/manorama-industries-ltd-is-rated-buy-4287479"
+        }
+      ]
+    },
+    {
+      "match": [
+        "150615"
+      ],
+      "theme": "Silver rebound (NAV of 7 Dec)",
+      "driver": "Commodity",
+      "reason": "This is the 7 December NAV; AMFI had not published today's NAVs by about 10 pm IST. It reflects silver's rebound on 7 December, part of a more than 7% rise over five sessions as US Treasury yields eased after weak US jobs data and investors bought after the mid-November low. Today Silver BeES slipped 0.6% while MCX silver ended about 0.9% higher, so the next NAV should be smaller.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Upstox (bullion, 8 Dec evening)",
+          "url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/"
+        },
+        {
+          "name": "Goodreturns (gold & silver live, 8 Dec)",
+          "url": "https://www.goodreturns.in/news/gold-silver-rates-today-8-12-2026-live-updates-spot-gold-steady-silver-jumps-1-as-fed-meet-begin-1552137.html"
+        }
+      ]
+    },
+    {
+      "match": [
+        "149760"
+      ],
+      "theme": "Silver rebound (NAV of 7 Dec)",
+      "driver": "Commodity",
+      "reason": "This is the 7 December NAV; AMFI had not published today's NAVs by about 10 pm IST. It reflects silver's rebound on 7 December, part of a more than 7% rise over five sessions as US Treasury yields eased after weak US jobs data and investors bought after the mid-November low. Today Silver BeES slipped 0.6% while MCX silver ended about 0.9% higher, so the next NAV should be smaller.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Upstox (bullion, 8 Dec evening)",
+          "url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/"
+        },
+        {
+          "name": "Goodreturns (gold & silver live, 8 Dec)",
+          "url": "https://www.goodreturns.in/news/gold-silver-rates-today-8-12-2026-live-updates-spot-gold-steady-silver-jumps-1-as-fed-meet-begin-1552137.html"
+        }
+      ]
+    },
+    {
+      "match": [
+        "150737"
+      ],
+      "theme": "Silver rebound (NAV of 7 Dec)",
+      "driver": "Commodity",
+      "reason": "This is the 7 December NAV; AMFI had not published today's NAVs by about 10 pm IST. It reflects silver's rebound on 7 December, part of a more than 7% rise over five sessions as US Treasury yields eased after weak US jobs data and investors bought after the mid-November low. Today Silver BeES slipped 0.6% while MCX silver ended about 0.9% higher, so the next NAV should be smaller.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "Upstox (bullion, 8 Dec evening)",
+          "url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/"
+        },
+        {
+          "name": "Goodreturns (gold & silver live, 8 Dec)",
+          "url": "https://www.goodreturns.in/news/gold-silver-rates-today-8-12-2026-live-updates-spot-gold-steady-silver-jumps-1-as-fed-meet-begin-1552137.html"
+        }
+      ]
+    },
+    {
+      "match": [
+        "120594"
+      ],
+      "theme": "IT rally (NAV of 7 Dec)",
+      "driver": "Sector",
+      "reason": "This is the 7 December NAV. The Nifty IT index jumped 4.6% that day to its highest since February, with all ten constituents up (Coforge, Tech Mahindra and HCLTech led), as investors rotated into Indian IT services after AI-linked stocks fell in the US and Asia; IT added another 0.6% today.",
+      "sentiment": "positive",
+      "sources": [
+        {
+          "name": "DSIJ (Nifty IT 10-month high, 7 Dec)",
+          "url": "https://insights.dsij.in/dsijarticledetail/nifty-it-surges-462-to-hit-a-nearly-10-month-high-why-are-investors-returning-to-it-stocks-60829"
+        }
       ]
     }
   ],
-  "news": []
+  "news": [
+    {
+      "date": "2026-12-08",
+      "holding": "Silver and gold funds",
+      "match": [
+        "SILVERBEES",
+        "GOLDBEES",
+        "150615",
+        "149760",
+        "150737"
+      ],
+      "headline": "Silver up over 7% in five sessions as the Fed meeting begins",
+      "summary": "MCX silver ended the day about 0.9% higher near ₹1.59 lakh/kg and gold 0.2% higher, after silver rebounded from 15-month lows in the past two weeks. Markets expect a 25 bps US rate hike, with the decision due late on 9 December US time (early 10 December in India); analysts expect volatility to stay high.",
+      "impact": "mixed",
+      "source_name": "Upstox (bullion, 8 Dec evening)",
+      "source_url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-09",
+      "event": "US Federal Reserve rate decision",
+      "detail": "The meeting runs 8–9 December and the decision comes late on 9 December US time (early 10 December in India). Markets broadly expect a quarter-point hike, which is largely priced in; the dot plot and Kevin Warsh's guidance are the main things to watch for silver and gold.",
+      "affects": "Silver and gold funds (about 30% of the portfolio)",
+      "source_name": "Goodreturns (gold & silver live, 8 Dec)",
+      "source_url": "https://www.goodreturns.in/news/gold-silver-rates-today-8-12-2026-live-updates-spot-gold-steady-silver-jumps-1-as-fed-meet-begin-1552137.html"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "India CPI inflation (November)",
+      "detail": "October inflation was 6.09%, above the RBI's tolerance band; the RBI raised the repo rate 50 bps to 6% on 4 December and said further moves depend on incoming data.",
+      "affects": "Bond fund, rate-sensitive holdings",
+      "source_name": "PIB (CPI October 2026 release)",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?lang=1&PRID=2335416&reg=3"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "US PCE inflation (November)",
+      "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
+      "affects": "Silver and gold funds",
+      "source_name": "StockAnalysis (US PCE, October 2026)",
+      "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+    },
+    {
+      "date": "2027-01-15",
+      "event": "December-quarter results season begins (approx.)",
+      "detail": "Companies usually report from mid-January to mid-February; results moved Manorama, Hindustan Copper and KRN this quarter.",
+      "affects": "All 9 stocks",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "date": "2027-02-05",
+      "event": "Next RBI decision after December",
+      "detail": "Meeting runs 3–5 February 2027. The repo rate is now 6% after the 4 December 50 bps hike; the RBI kept its calibrated-tightening stance and said the size and length of the cycle depend on data.",
+      "affects": "Bond fund, rate-sensitive holdings",
+      "source_name": "5paisa",
+      "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+    }
+  ],
+  "outlook": [
+    {
+      "theme": "Silver",
+      "view": "Silver has risen more than 7% over five sessions and about 5% so far in December, rebounding from 15-month lows in mid-November as US yields eased after weak jobs data, though it is still on course for its sharpest yearly fall since 2013. A 25 bps Fed hike is largely priced in.",
+      "watch": "The Fed decision and dot plot (early 10 December IST) and US CPI later this week.",
+      "tone": "cautious",
+      "source_name": "Upstox (bullion, 8 Dec evening)",
+      "source_url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/"
+    },
+    {
+      "theme": "Small & mid caps",
+      "view": "They have outperformed large caps this year but lagged the bank-led rally after the RBI hike on 4 December (Midcap 100 −0.47%, Smallcap 100 −0.29%), and tend to fall harder when rates rise or foreign investors sell.",
+      "watch": "Foreign investor flows and November CPI on 14 December.",
+      "tone": "mixed",
+      "source_name": "Business Standard market close",
+      "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+    },
+    {
+      "theme": "Technology",
+      "view": "IT stocks reversed their early-December losses on 7 December: Nifty IT jumped about 4.6% to a 10-month high as investors rotated into Indian IT during a sell-off in Asian AI-linked stocks. Analysts quoted by Business Today called the IT move a tactical opportunity after the recent upmove, while others urged selectivity on valuations.",
+      "watch": "Whether the rotation holds after the Fed decision; December-quarter results from January.",
+      "tone": "mixed",
+      "source_name": "Business Today closing bell (7 Dec)",
+      "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+    },
+    {
+      "theme": "Copper & metals",
+      "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
+      "watch": "Global copper prices and the dollar.",
+      "tone": "mixed",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+    },
+    {
+      "theme": "Interest rates",
+      "view": "The RBI raised the repo rate 50 bps to 6% on 4 December, its largest hike in over four years, as CPI crossed 6%; it kept a calibrated-tightening stance and raised its FY27 growth (7.5%) and inflation (5.3%) forecasts. The 10-year bond yield rose to about 7.35%.",
+      "watch": "November CPI on 14 December and the next RBI meeting in February.",
+      "tone": "cautious",
+      "source_name": "The Economic Times (RBI policy, 4 Dec)",
+      "source_url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-frontloads-rate-action-to-tame-inflation-raises-repo-by-50-bps/articleshow/136442542.cms"
+    }
+  ]
 }
