@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-09",
+  "market_wrap": {
+    "text": "Indian benchmarks ended almost flat after a volatile, range-bound session as investors waited for the US Fed's policy decision (a 25 bps hike is widely expected, due after Indian hours); gains in IT (+1.5%, led by HCLTech, Infosys, TCS) and PSU banks (+1.2%) offset losses in consumer durables and realty (-1.5% each) and smaller falls in auto, energy, FMCG and metals. Weak Asian markets and heavy foreign selling (₹10,230 crore on 8 December, largely one block deal) capped the upside; the Nifty Smallcap index rose 0.8% while midcaps slipped 0.3%.",
+    "source_name": "Moneycontrol market live blog (9 Dec close)",
+    "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html"
+  },
+  "reasons": [
+    {
+      "match": ["VIKRAMSOLR"],
+      "theme": "Gives back part of rally, no news",
+      "driver": "Company / other",
+      "reason": "No company news found today. The stock slipped about 4% from ₹165.96 after a roughly 15–18% rise over the past week (including Tuesday's 12.5% jump), trading between ₹158.62 and ₹164.68 on heavy volume, while IT and the broader smallcap index rose.",
+      "sentiment": "negative",
+      "sources": [
+        {"name": "Kotak Neo (Vikram Solar quote, 9 Dec)", "url": "https://www.kotakneo.com/stocks/vikram-solar-share-price/"},
+        {"name": "CNBC TV18 (Vikram Solar quote, 9 Dec)", "url": "https://www.cnbctv18.com/market/stocks/vikram-solar-ltd-share-price/KE97IO/"}
+      ]
+    },
+    {
+      "match": ["KRONOX"],
+      "theme": "Pullback after results-day jump",
+      "driver": "Company / other",
+      "reason": "The stock gave back part of Tuesday's 5.9% gain. Its Q2 FY27 standalone results, reported on 8 December, showed revenue up 5.1% to ₹26.83 crore but net profit down 3.6% to ₹6.44 crore year on year, and lower than the previous quarter.",
+      "sentiment": "negative",
+      "sources": [
+        {"name": "Arthneeti (Kronox Q2 FY27, 8 Dec)", "url": "https://www.arthneeti.com/news/kronox-lab-sciences-q2-fy27-net-profit-falls-359-yoy-to-644-crore"},
+        {"name": "Millions (Kronox quote, 8 Dec session)", "url": "https://millionshq.com/stocks/kronox-lab-sciences-ltd-share-price/"}
+      ]
+    },
+    {
+      "match": ["BLEL"],
+      "theme": "Continued drift, no news",
+      "driver": "Company / other",
+      "reason": "No company news found today. The only recent filing was a schedule of analyst/investor meetings (8 December); the stock has been consolidating sideways after falling about 12% over the past month, and metal stocks were weak today.",
+      "sentiment": "negative",
+      "sources": [
+        {"name": "MarketsMojo (BLEL technicals, 8 Dec)", "url": "https://www.marketsmojo.com/news/stocks-in-action/behari-lal-engineering-ltd-technical-momentum-shifts-to-sideways-amid-mixed-signals-4286999"},
+        {"name": "Trade Brains (NSE announcements)", "url": "https://portal.tradebrains.in/corporateactions/NSE-Announcements"}
+      ]
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-08",
+      "holding": "Kronox Lab Sciences",
+      "match": ["KRONOX"],
+      "headline": "Kronox Q2 FY27: revenue +5%, profit −3.6%; new owner plans 40–50% capacity add",
+      "summary": "Standalone revenue rose 5.1% to ₹26.83 crore and net profit fell 3.6% to ₹6.44 crore year on year. Parent Indo Borax says its newly acquired Axiom Chemicals site could add about 40–50% of Kronox's current capacity within three to six months (budget about ₹25 crore), as Kronox's three plants are sold out; a larger Dahej project (about ₹110 crore) would take 18–24 months once started.",
+      "impact": "mixed",
+      "source_name": "Arthneeti; Multibagg (Indo Borax concall)",
+      "source_url": "https://www.multibagg.ai/market-pulse/articles/indo-borax-targets-kronox-capacity-concall-cmxem9ik0000t2imqn7x6m4j1"
+    }
+  ]
+}

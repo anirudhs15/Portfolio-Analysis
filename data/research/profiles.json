@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-09",
   "note": "Per-holding background, refreshed when results or analyst views change. 'analyst' is the published view of brokerages, never our own call.",
   "stocks": {
     "NETWEB": {
@@ -249,7 +249,7 @@
     "KRONOX": {
       "about": "Makes high-purity speciality chemicals used in medicines, nutraceuticals and food.",
       "up": [
-        "Buying a ready plant at Dahej SEZ to add capacity, funded from its own cash.",
+        "New owner Indo Borax plans to add about 40–50% of current capacity via the Axiom site within 3–6 months (about ₹25 crore), with a larger Dahej project (about ₹110 crore) later; current plants are sold out.",
         "Indo Borax is taking a 64% controlling stake, which may bring scale."
       ],
       "down": [
@@ -257,7 +257,7 @@
         "The Indo Borax deal values promoter shares at roughly ₹103 each (₹246 crore for the stake), well below the market price.",
         "Very small company with little analyst coverage."
       ],
-      "near": "Completion of the Dahej plant purchase and the Indo Borax open offer for up to 25.8% more shares.",
+      "near": "Start-up of the Axiom site (3–6 months) and customer audits that pace the ramp-up; the Indo Borax open offer has closed.",
       "far": "Depends on how the new owner and extra capacity are used; neither has been spelled out.",
       "sources": [
         {
@@ -267,6 +267,10 @@
         {
           "name": "Indian Chemical News",
           "url": "https://www.indianchemicalnews.com/chemical/lite/indo-borax-to-acquire-6426-stake-in-kronox-lab-sciences-in-rs-246-crore-deal-31570"
+        },
+        {
+          "name": "Multibagg (Indo Borax concall, 8 Dec)",
+          "url": "https://www.multibagg.ai/market-pulse/articles/indo-borax-targets-kronox-capacity-concall-cmxem9ik0000t2imqn7x6m4j1"
         }
       ],
       "analyst": null

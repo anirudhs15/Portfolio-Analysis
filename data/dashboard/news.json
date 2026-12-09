@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-08",
+  "holding": "Kronox Lab Sciences",
+  "headline": "Kronox Q2 FY27: revenue +5%, profit −3.6%; new owner plans 40–50% capacity add",
+  "summary": "Standalone revenue rose 5.1% to ₹26.83 crore and net profit fell 3.6% to ₹6.44 crore year on year. Parent Indo Borax says its newly acquired Axiom Chemicals site could add about 40–50% of Kronox's current capacity within three to six months (budget about ₹25 crore), as Kronox's three plants are sold out; a larger Dahej project (about ₹110 crore) would take 18–24 months once started.",
+  "impact": "mixed",
+  "source_name": "Arthneeti; Multibagg (Indo Borax concall)",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/indo-borax-targets-kronox-capacity-concall-cmxem9ik0000t2imqn7x6m4j1",
+  "isins": "INE0ATZ01017",
+  "scope": "holding"
+ },
+ {
+  "date": "2026-12-08",
   "holding": "Silver and gold funds",
   "headline": "Silver up over 7% in five sessions as the Fed meeting begins",
   "summary": "MCX silver ended the day about 0.9% higher near ₹1.59 lakh/kg and gold 0.2% higher, after silver rebounded from 15-month lows in the past two weeks. Markets expect a 25 bps US rate hike, with the decision due late on 9 December US time (early 10 December in India); analysts expect volatility to stay high.",
@@ -9,16 +20,5 @@
   "source_url": "https://upstox.com/news/market-news/commodities/mcx-gold-and-silver-prices-gain-over-5-so-far-this-month-us-fed-meet-in-focus-next-what-s-powering-the-rally/article-204631/",
   "isins": "INF846K015J4,INF204KC1378,INF179KC1DU7,INF204KC1402,INF204KB17I5",
   "scope": "holding"
- },
- {
-  "date": "2026-12-07",
-  "holding": "Market-wide (trading hours)",
-  "headline": "New NSE/BSE trading hours start: cash trading to 3:30 pm, 10-minute closing auction",
-  "summary": "From 7 December all stocks trade until 3:30 pm, followed by a closing auction from 3:30 to 3:40 pm that sets official closing prices for F&O stocks, so closing prices can differ from the 3:30 pm last traded price.",
-  "impact": "neutral",
-  "source_name": "Moneycontrol (trading timings, 7 Dec)",
-  "source_url": "https://www.moneycontrol.com/news/business/markets/nse-bse-timings-change-from-today-new-closing-auction-rules-extended-trading-hours-what-investors-must-know-14097403.html",
-  "isins": "",
-  "scope": "market"
  }
 ]
