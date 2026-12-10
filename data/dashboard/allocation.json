@@ -2,86 +2,86 @@
  {
   "dimension": "Asset class",
   "name": "Equity",
-  "value": 418003.8,
-  "pct": 69.39
+  "value": 419455.67,
+  "pct": 69.56
  },
  {
   "dimension": "Asset class",
   "name": "Gold & Silver",
-  "value": 133217.41,
-  "pct": 22.11
+  "value": 132360.9,
+  "pct": 21.95
  },
  {
   "dimension": "Asset class",
   "name": "Debt",
-  "value": 29618.6,
-  "pct": 4.92
+  "value": 29610.06,
+  "pct": 4.91
  },
  {
   "dimension": "Asset class",
   "name": "Hybrid",
-  "value": 21556.2,
+  "value": 21565.42,
   "pct": 3.58
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Small",
-  "value": 145585.16,
-  "pct": 34.83
+  "value": 145668.96,
+  "pct": 34.73
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Mid",
-  "value": 107615.04,
-  "pct": 25.74
+  "value": 107851.81,
+  "pct": 25.71
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Thematic / other",
-  "value": 97979.29,
-  "pct": 23.44
+  "value": 99011.64,
+  "pct": 23.6
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Large",
-  "value": 66824.31,
-  "pct": 15.99
+  "value": 66923.25,
+  "pct": 15.95
  },
  {
   "dimension": "Category",
   "name": "Silver",
-  "value": 116239.97,
-  "pct": 19.3
+  "value": 115383.45,
+  "pct": 19.14
  },
  {
   "dimension": "Category",
   "name": "Small Cap",
-  "value": 107187.48,
+  "value": 107271.28,
   "pct": 17.79
  },
  {
   "dimension": "Category",
   "name": "Mid Cap",
-  "value": 101229.44,
-  "pct": 16.8
+  "value": 101466.21,
+  "pct": 16.83
  },
  {
   "dimension": "Category",
   "name": "Sector / thematic",
-  "value": 90115.38,
-  "pct": 14.96
+  "value": 91147.79,
+  "pct": 15.12
  },
  {
   "dimension": "Category",
   "name": "Large Cap",
-  "value": 66824.31,
-  "pct": 11.09
+  "value": 66923.25,
+  "pct": 11.1
  },
  {
   "dimension": "Category",
   "name": "Corporate Bond",
-  "value": 29618.6,
-  "pct": 4.92
+  "value": 29610.06,
+  "pct": 4.91
  },
  {
   "dimension": "Category",
@@ -92,7 +92,7 @@
  {
   "dimension": "Category",
   "name": "Arbitrage (hybrid)",
-  "value": 21556.2,
+  "value": 21565.42,
   "pct": 3.58
  },
  {
@@ -111,12 +111,12 @@
   "dimension": "Category",
   "name": "Consumer Defensive",
   "value": 5332.8,
-  "pct": 0.89
+  "pct": 0.88
  },
  {
   "dimension": "Category",
   "name": "Other ETFs",
-  "value": 91.91,
+  "value": 91.85,
   "pct": 0.02
  }
 ]

@@ -1,22 +1,114 @@
 {
  "date": "2026-12-10",
  "market_wrap": {
-  "text": "The Nifty fell about 0.9% to 25,719 a day after the US Federal Reserve unanimously raised rates by a quarter point to 4.00–4.25% and signalled more hikes in 2027; higher US rates tend to pull money away from emerging-market shares. IT stocks led the fall (Nifty IT -1.8%), giving back part of an 8% four-session rally, with metals (-1.6%) and FMCG (-0.5%) also lower; the broad Nifty 500 slipped about 0.8%. (A full close report was not yet available; index moves are from the day's closing data and the Fed context from a morning report.)",
-  "source_name": "The Week (Fed hike weighs on Indian shares, 10 Dec)",
-  "source_url": "https://www.theweek.in/news/biz-tech/2026/12/10/indian-shares-fall-fed-rate-hike.html"
+  "text": "The Nifty fell 0.9% to 25,719 after the US Federal Reserve raised rates by a quarter point to 4.00–4.25% and signalled two more hikes in 2027, which raised worries that higher US yields will pull foreign money out of emerging markets; a weaker rupee added to the pressure. IT (Nifty IT -1.8%) and metal stocks fell most as traders booked profits after IT's roughly 8.8% four-session rally, and the Sensex lost about 673 points.",
+  "source_name": "Multibagg (Nifty falls 0.8% after Fed hike, 10 Dec post-close)",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/nifty-fed-hike-market-fall-cmxhg4ew0002628mgrcm8559z"
  },
  "reasons": [
   {
-   "match": ["KRN"],
+   "match": [
+    "KRN"
+   ],
    "theme": "Slips with weak market, no news",
    "driver": "Company / other",
    "reason": "No company news found today. The stock opened higher at ₹1,039.70 and touched ₹1,063.75 before reversing to about ₹1,007 (-2.1%) as the broader market fell after the Fed hike; the only recent filing is an analyst/investor meeting intimation dated 8 December.",
    "sentiment": "negative",
    "sources": [
-    {"name": "Kotak Neo (KRN quote and filings, 10 Dec)", "url": "https://www.kotakneo.com/stocks/krn-heat-exchanger-and-refrigeration-share-price/"},
-    {"name": "Fyers (KRN quote and announcements)", "url": "https://fyers.in/stocks/krn-heat-exchanger-and-refrigeration-ltd?tabs=documents"}
+    {
+     "name": "Kotak Neo (KRN quote and filings, 10 Dec)",
+     "url": "https://www.kotakneo.com/stocks/krn-heat-exchanger-and-refrigeration-share-price/"
+    },
+    {
+     "name": "Fyers (KRN quote and announcements)",
+     "url": "https://fyers.in/stocks/krn-heat-exchanger-and-refrigeration-ltd?tabs=documents"
+    }
    ]
   }
  ],
- "news": []
+ "news": [],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "event": "India CPI inflation (November)",
+   "detail": "October inflation was 6.09%, above the RBI's tolerance band; the RBI raised the repo rate 50 bps to 6% on 4 December and said further moves depend on incoming data.",
+   "affects": "Bond fund, rate-sensitive holdings",
+   "source_name": "PIB (CPI October 2026 release)",
+   "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?lang=1&PRID=2335416&reg=3"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "US PCE inflation (November)",
+   "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
+   "affects": "Silver and gold funds",
+   "source_name": "StockAnalysis (US PCE, October 2026)",
+   "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+  },
+  {
+   "date": "2027-01-15",
+   "event": "December-quarter results season begins (approx.)",
+   "detail": "Companies usually report from mid-January to mid-February; results moved Manorama, Hindustan Copper and KRN this quarter.",
+   "affects": "All 9 stocks",
+   "source_name": "",
+   "source_url": ""
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Next US Federal Reserve decision",
+   "detail": "The Fed meets 26–27 January 2027 (decision early 28 January in India). After the 10 December hike to 4.00–4.25%, its projections point to two or more further hikes in 2027, which has weighed on silver and gold.",
+   "affects": "Silver and gold funds (about 22% of the portfolio), IT holdings",
+   "source_name": "Federal Reserve (FOMC calendar)",
+   "source_url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-02-05",
+   "event": "Next RBI decision after December",
+   "detail": "Meeting runs 3–5 February 2027. The repo rate is now 6% after the 4 December 50 bps hike; the RBI kept its calibrated-tightening stance and said the size and length of the cycle depend on data.",
+   "affects": "Bond fund, rate-sensitive holdings",
+   "source_name": "5paisa",
+   "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+  }
+ ],
+ "outlook": [
+  {
+   "theme": "Silver",
+   "view": "Silver eased after the Fed's 10 December hike to 4.00–4.25% and its signal of two or three more hikes in 2027, with a firmer dollar and higher Treasury yields: MCX March silver was down about 0.6% at ₹1,59,850/kg in the evening and COMEX silver near $45.8/oz. US November CPI came in line with expectations at 3.7% (core 2.9%). Silver ETFs still drew ₹9,278 crore of inflows in November.",
+   "watch": "US PCE inflation on 23 December and the Fed's next decision on 27 January.",
+   "tone": "cautious",
+   "source_name": "Upstox (gold & silver tracker, 10 Dec)",
+   "source_url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/"
+  },
+  {
+   "theme": "Small & mid caps",
+   "view": "They have outperformed large caps this year but lagged the bank-led rally after the RBI hike on 4 December (Midcap 100 −0.47%, Smallcap 100 −0.29%), and tend to fall harder when rates rise or foreign investors sell.",
+   "watch": "Foreign investor flows and November CPI on 14 December.",
+   "tone": "mixed",
+   "source_name": "Business Standard market close",
+   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+  },
+  {
+   "theme": "Technology",
+   "view": "IT stocks led the market lower on 10 December (Nifty IT -1.8%) as traders took profits after a roughly 8.8% four-session rally and the Fed's hike revived worries about US client spending and foreign outflows. The early-December rotation into Indian IT had lifted the index to a 10-month high on 7 December.",
+   "watch": "US data and the rupee; December-quarter results from mid-January.",
+   "tone": "mixed",
+   "source_name": "Multibagg (Nifty falls 0.8% after Fed hike, 10 Dec)",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/nifty-fed-hike-market-fall-cmxhg4ew0002628mgrcm8559z"
+  },
+  {
+   "theme": "Copper & metals",
+   "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
+   "watch": "Global copper prices and the dollar.",
+   "tone": "mixed",
+   "source_name": "Business Standard",
+   "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+  },
+  {
+   "theme": "Interest rates",
+   "view": "The RBI raised the repo rate 50 bps to 6% on 4 December, its largest hike in over four years, as CPI crossed 6%; it kept a calibrated-tightening stance and raised its FY27 growth (7.5%) and inflation (5.3%) forecasts. The 10-year bond yield rose to about 7.35%.",
+   "watch": "November CPI on 14 December and the next RBI meeting in February.",
+   "tone": "cautious",
+   "source_name": "The Economic Times (RBI policy, 4 Dec)",
+   "source_url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-frontloads-rate-action-to-tame-inflation-raises-repo-by-50-bps/articleshow/136442542.cms"
+  }
+ ]
 }

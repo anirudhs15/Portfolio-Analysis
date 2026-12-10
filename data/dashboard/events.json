@@ -1,21 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "event": "US Federal Reserve rate decision",
-  "detail": "The Fed's final decision of 2026 is due late on 9 December US time (early 10 December in India). Markets price about a 95% chance of a quarter-point hike, so its guidance on future moves matters more for silver and gold than the hike itself.",
-  "affects": "Silver and gold funds (about 30% of the portfolio)",
-  "source_name": "Aryan Age (gold & silver, 9 Dec)",
-  "source_url": "https://www.aryanage.com/article/52263/gold-and-silver-prices-fall-ahead-of-us-fed-decision"
- },
- {
-  "date": "2026-12-10",
-  "event": "US CPI inflation (November)",
-  "detail": "US consumer inflation data is scheduled for Thursday, right after the Fed decision; together they are expected to keep gold and silver volatile this week.",
-  "affects": "Silver and gold funds (about 30% of the portfolio)",
-  "source_name": "Aryan Age (gold & silver, 9 Dec)",
-  "source_url": "https://www.aryanage.com/article/52263/gold-and-silver-prices-fall-ahead-of-us-fed-decision"
- },
- {
   "date": "2026-12-14",
   "event": "India CPI inflation (November)",
   "detail": "October inflation was 6.09%, above the RBI's tolerance band; the RBI raised the repo rate 50 bps to 6% on 4 December and said further moves depend on incoming data.",
@@ -38,6 +22,14 @@
   "affects": "All 9 stocks",
   "source_name": "",
   "source_url": ""
+ },
+ {
+  "date": "2027-01-27",
+  "event": "Next US Federal Reserve decision",
+  "detail": "The Fed meets 26–27 January 2027 (decision early 28 January in India). After the 10 December hike to 4.00–4.25%, its projections point to two or more further hikes in 2027, which has weighed on silver and gold.",
+  "affects": "Silver and gold funds (about 22% of the portfolio), IT holdings",
+  "source_name": "Federal Reserve (FOMC calendar)",
+  "source_url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
  },
  {
   "date": "2027-02-05",

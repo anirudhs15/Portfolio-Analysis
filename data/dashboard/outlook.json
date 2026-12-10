@@ -1,11 +1,11 @@
 [
  {
   "theme": "Silver",
-  "view": "Silver slipped on 9 December ahead of the Fed decision: MCX March silver fell about 0.5% to ₹1,57,828/kg and spot silver about 1.1%, after a rebound of more than 7% over the previous five sessions from mid-November lows. A 25 bps Fed hike is about 95% priced in.",
-  "watch": "The Fed's guidance (early 10 December IST) and US CPI on 10 December.",
+  "view": "Silver eased after the Fed's 10 December hike to 4.00–4.25% and its signal of two or three more hikes in 2027, with a firmer dollar and higher Treasury yields: MCX March silver was down about 0.6% at ₹1,59,850/kg in the evening and COMEX silver near $45.8/oz. US November CPI came in line with expectations at 3.7% (core 2.9%). Silver ETFs still drew ₹9,278 crore of inflows in November.",
+  "watch": "US PCE inflation on 23 December and the Fed's next decision on 27 January.",
   "tone": "cautious",
-  "source_name": "Aryan Age (gold & silver, 9 Dec)",
-  "source_url": "https://www.aryanage.com/article/52263/gold-and-silver-prices-fall-ahead-of-us-fed-decision"
+  "source_name": "Upstox (gold & silver tracker, 10 Dec)",
+  "source_url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/"
  },
  {
   "theme": "Small & mid caps",
@@ -17,11 +17,11 @@
  },
  {
   "theme": "Technology",
-  "view": "IT stocks reversed their early-December losses on 7 December: Nifty IT jumped about 4.6% to a 10-month high as investors rotated into Indian IT during a sell-off in Asian AI-linked stocks. Analysts quoted by Business Today called the IT move a tactical opportunity after the recent upmove, while others urged selectivity on valuations.",
-  "watch": "Whether the rotation holds after the Fed decision; December-quarter results from January.",
+  "view": "IT stocks led the market lower on 10 December (Nifty IT -1.8%) as traders took profits after a roughly 8.8% four-session rally and the Fed's hike revived worries about US client spending and foreign outflows. The early-December rotation into Indian IT had lifted the index to a 10-month high on 7 December.",
+  "watch": "US data and the rupee; December-quarter results from mid-January.",
   "tone": "mixed",
-  "source_name": "Business Today closing bell (7 Dec)",
-  "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+  "source_name": "Multibagg (Nifty falls 0.8% after Fed hike, 10 Dec)",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/nifty-fed-hike-market-fall-cmxhg4ew0002628mgrcm8559z"
  },
  {
   "theme": "Copper & metals",
