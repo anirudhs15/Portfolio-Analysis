@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-10",
+ "market_wrap": {
+  "text": "The Nifty fell about 0.9% to 25,719 a day after the US Federal Reserve unanimously raised rates by a quarter point to 4.00–4.25% and signalled more hikes in 2027; higher US rates tend to pull money away from emerging-market shares. IT stocks led the fall (Nifty IT -1.8%), giving back part of an 8% four-session rally, with metals (-1.6%) and FMCG (-0.5%) also lower; the broad Nifty 500 slipped about 0.8%. (A full close report was not yet available; index moves are from the day's closing data and the Fed context from a morning report.)",
+  "source_name": "The Week (Fed hike weighs on Indian shares, 10 Dec)",
+  "source_url": "https://www.theweek.in/news/biz-tech/2026/12/10/indian-shares-fall-fed-rate-hike.html"
+ },
+ "reasons": [
+  {
+   "match": ["KRN"],
+   "theme": "Slips with weak market, no news",
+   "driver": "Company / other",
+   "reason": "No company news found today. The stock opened higher at ₹1,039.70 and touched ₹1,063.75 before reversing to about ₹1,007 (-2.1%) as the broader market fell after the Fed hike; the only recent filing is an analyst/investor meeting intimation dated 8 December.",
+   "sentiment": "negative",
+   "sources": [
+    {"name": "Kotak Neo (KRN quote and filings, 10 Dec)", "url": "https://www.kotakneo.com/stocks/krn-heat-exchanger-and-refrigeration-share-price/"},
+    {"name": "Fyers (KRN quote and announcements)", "url": "https://fyers.in/stocks/krn-heat-exchanger-and-refrigeration-ltd?tabs=documents"}
+   ]
+  }
+ ],
+ "news": []
+}

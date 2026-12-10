@@ -2,20 +2,20 @@
  {
   "dimension": "Asset class",
   "name": "Equity",
-  "value": 418390.87,
-  "pct": 69.41
+  "value": 418003.8,
+  "pct": 69.39
  },
  {
   "dimension": "Asset class",
   "name": "Gold & Silver",
-  "value": 133246.46,
-  "pct": 22.1
+  "value": 133217.41,
+  "pct": 22.11
  },
  {
   "dimension": "Asset class",
   "name": "Debt",
   "value": 29618.6,
-  "pct": 4.91
+  "pct": 4.92
  },
  {
   "dimension": "Asset class",
@@ -26,50 +26,50 @@
  {
   "dimension": "Market cap (equity only)",
   "name": "Small",
-  "value": 145850.23,
-  "pct": 34.86
+  "value": 145585.16,
+  "pct": 34.83
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Mid",
-  "value": 107671.04,
-  "pct": 25.73
+  "value": 107615.04,
+  "pct": 25.74
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Thematic / other",
-  "value": 98045.29,
-  "pct": 23.43
+  "value": 97979.29,
+  "pct": 23.44
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Large",
   "value": 66824.31,
-  "pct": 15.97
+  "pct": 15.99
  },
  {
   "dimension": "Category",
   "name": "Silver",
-  "value": 116249.69,
-  "pct": 19.28
+  "value": 116239.97,
+  "pct": 19.3
  },
  {
   "dimension": "Category",
   "name": "Small Cap",
   "value": 107187.48,
-  "pct": 17.78
+  "pct": 17.79
  },
  {
   "dimension": "Category",
   "name": "Mid Cap",
   "value": 101229.44,
-  "pct": 16.79
+  "pct": 16.8
  },
  {
   "dimension": "Category",
   "name": "Sector / thematic",
   "value": 90115.38,
-  "pct": 14.95
+  "pct": 14.96
  },
  {
   "dimension": "Category",
@@ -81,13 +81,13 @@
   "dimension": "Category",
   "name": "Corporate Bond",
   "value": 29618.6,
-  "pct": 4.91
+  "pct": 4.92
  },
  {
   "dimension": "Category",
   "name": "Technology",
-  "value": 26219.65,
-  "pct": 4.35
+  "value": 25905.2,
+  "pct": 4.3
  },
  {
   "dimension": "Category",
@@ -98,19 +98,19 @@
  {
   "dimension": "Category",
   "name": "Basic Materials",
-  "value": 21344.6,
+  "value": 21317.28,
   "pct": 3.54
  },
  {
   "dimension": "Category",
   "name": "Gold",
-  "value": 16996.77,
+  "value": 16977.45,
   "pct": 2.82
  },
  {
   "dimension": "Category",
   "name": "Consumer Defensive",
-  "value": 5378.1,
+  "value": 5332.8,
   "pct": 0.89
  },
  {

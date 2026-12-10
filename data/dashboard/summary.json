@@ -1,18 +1,18 @@
 [
  {
-  "as_of": "2026-12-09",
-  "mode": "night",
-  "generated_at": "2026-12-09T21:44:27+05:30",
-  "total_value": 602812.12,
-  "day_inr": -168.85,
-  "day_pct": -0.03,
-  "nifty_pct": 0.11,
-  "vs_nifty_pct": -0.14,
+  "as_of": "2026-12-10",
+  "mode": "close",
+  "generated_at": "2026-12-10T15:42:34+05:30",
+  "total_value": 602396.01,
+  "day_inr": -416.11,
+  "day_pct": -0.07,
+  "nifty_pct": -0.94,
+  "vs_nifty_pct": 0.87,
   "invested": 655740.86,
-  "gain_inr": -53020.65,
-  "gain_pct": -8.09,
+  "gain_inr": -53436.76,
+  "gain_pct": -8.15,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 602720.22,
+  "value_with_cost": 602304.11,
   "no_cost": [
    {
     "name": "CPSE ETF",
@@ -24,13 +24,13 @@
   "funds_count": 15,
   "effective_holdings": 12.7,
   "top5_pct": 53.7,
-  "volatility_pct": 17.95,
+  "volatility_pct": 17.97,
   "beta": 0.82,
-  "max_drawdown_pct": -19.8,
-  "sharpe": 0.3,
-  "one_year_return_pct": 11.92,
-  "movers_count": 3,
-  "market_wrap": "Indian benchmarks ended almost flat after a volatile, range-bound session as investors waited for the US Fed's policy decision (a 25 bps hike is widely expected, due after Indian hours); gains in IT (+1.5%, led by HCLTech, Infosys, TCS) and PSU banks (+1.2%) offset losses in consumer durables and realty (-1.5% each) and smaller falls in auto, energy, FMCG and metals. Weak Asian markets and heavy foreign selling (₹10,230 crore on 8 December, largely one block deal) capped the upside; the Nifty Smallcap index rose 0.8% while midcaps slipped 0.3%.",
-  "market_wrap_source": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-09-12-2026-alpha-liveblog-14099269.html"
+  "max_drawdown_pct": -19.82,
+  "sharpe": 0.28,
+  "one_year_return_pct": 11.46,
+  "movers_count": 1,
+  "market_wrap": "The Nifty fell about 0.9% to 25,719 a day after the US Federal Reserve unanimously raised rates by a quarter point to 4.00–4.25% and signalled more hikes in 2027; higher US rates tend to pull money away from emerging-market shares. IT stocks led the fall (Nifty IT -1.8%), giving back part of an 8% four-session rally, with metals (-1.6%) and FMCG (-0.5%) also lower; the broad Nifty 500 slipped about 0.8%. (A full close report was not yet available; index moves are from the day's closing data and the Fed context from a morning report.)",
+  "market_wrap_source": "https://www.theweek.in/news/biz-tech/2026/12/10/indian-shares-fall-fed-rate-hike.html"
  }
 ]
