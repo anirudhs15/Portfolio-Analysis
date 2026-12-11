@@ -1,165 +1,222 @@
 {
   "schema_version": 1,
   "run": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "mode": "night",
-    "generated_at": "2026-12-10T22:06:46+05:30",
+    "generated_at": "2026-12-11T21:44:19+05:30",
     "market_open_today": true,
     "mf_status": "ok"
   },
   "summary": {
-    "total_value": 602992.0441,
-    "day_change_inr": 179.9221,
-    "day_change_pct": 0.0298,
+    "total_value": 598926.5439,
+    "day_change_inr": -4061.0002,
+    "day_change_pct": -0.6735,
     "total_cost": 655740.86,
-    "total_gain_inr": -52840.6665,
-    "total_gain_pct": -8.0582,
-    "cost_coverage_pct": 99.9848,
+    "total_gain_inr": -56905.74,
+    "total_gain_pct": -8.6781,
+    "cost_coverage_pct": 99.9847,
     "benchmark": "^NSEI",
-    "benchmark_change_pct": -0.9394,
-    "vs_benchmark_pct": 0.9692,
+    "benchmark_change_pct": 0.7868,
+    "vs_benchmark_pct": -1.4602,
     "by_type": [
       {
         "type": "mf",
-        "value": 509454.1558,
-        "prev": 508858.1216,
-        "change_inr": 596.0342,
-        "change_pct": 0.1171
+        "value": 506196.7037,
+        "prev": 509454.1558,
+        "change_inr": -3257.4521,
+        "change_pct": -0.6394
       },
       {
         "type": "stock",
-        "value": 93537.8884,
-        "prev": 93954.0005,
-        "change_inr": -416.1121,
-        "change_pct": -0.4429
+        "value": 92729.8402,
+        "prev": 93533.3884,
+        "change_inr": -803.5482,
+        "change_pct": -0.8591
       }
     ]
   },
   "movers": {
     "gainers": [
       {
-        "isin": "INF109K01Z48",
-        "name": "ICICI Prudential Technology Fund",
-        "type": "mf",
-        "day_change_pct": 1.1457,
-        "day_change_inr": 1032.4116,
-        "contribution_pct": 0.1713,
-        "market_value": 91147.7903
-      },
-      {
-        "isin": "INF247L01445",
-        "name": "Motilal Oswal Midcap Fund",
-        "type": "mf",
-        "day_change_pct": 0.2391,
-        "day_change_inr": 148.4123,
-        "contribution_pct": 0.0246,
-        "market_value": 62223.2724
-      },
-      {
-        "isin": "INF204K01XI3",
-        "name": "Nippon India Large Cap Fund",
-        "type": "mf",
-        "day_change_pct": 0.1481,
-        "day_change_inr": 98.9411,
-        "contribution_pct": 0.0164,
-        "market_value": 66923.2539
-      },
-      {
-        "isin": "INE0ATZ01017",
-        "name": "Kronox Lab Sciences Limited",
+        "isin": "INE00VM01036",
+        "name": "Manorama Industries Limited",
         "type": "stock",
-        "day_change_pct": 1.3401,
-        "day_change_inr": 94.6802,
-        "contribution_pct": 0.0157,
-        "market_value": 7159.6802
+        "day_change_pct": 1.9368,
+        "day_change_inr": 103.2001,
+        "contribution_pct": 0.0171,
+        "market_value": 5431.5
       },
       {
-        "isin": "INF179K01XQ0",
-        "name": "HDFC Mid Cap Fund",
-        "type": "mf",
-        "day_change_pct": 0.2257,
-        "day_change_inr": 88.3647,
-        "contribution_pct": 0.0147,
-        "market_value": 39242.9421
-      }
-    ],
-    "losers": [
-      {
-        "isin": "INF846K015J4",
-        "name": "Axis Silver Fund of Fund",
-        "type": "mf",
-        "day_change_pct": -0.9639,
-        "day_change_inr": -318.9259,
-        "contribution_pct": -0.0529,
-        "market_value": 32768.1319
-      },
-      {
-        "isin": "INF204KC1378",
-        "name": "Nippon India Silver ETF FOF",
-        "type": "mf",
-        "day_change_pct": -0.9096,
-        "day_change_inr": -299.0798,
-        "contribution_pct": -0.0496,
-        "market_value": 32580.7906
-      },
-      {
-        "isin": "INF179KC1DU7",
-        "name": "HDFC Silver ETF Fund of Fund",
-        "type": "mf",
-        "day_change_pct": -0.908,
-        "day_change_inr": -238.5098,
-        "contribution_pct": -0.0396,
-        "market_value": 26029.3671
-      },
-      {
-        "isin": "INE0NT901020",
-        "name": "Netweb Technologies India Limited",
+        "isin": "INE1EEM01017",
+        "name": "Behari Lal Engineering Limited",
         "type": "stock",
-        "day_change_pct": -1.4283,
-        "day_change_inr": -127.2002,
-        "contribution_pct": -0.0211,
-        "market_value": 8778.7998
+        "day_change_pct": 1.0679,
+        "day_change_inr": 82.9999,
+        "contribution_pct": 0.0138,
+        "market_value": 7855.0
       },
       {
         "isin": "INE078V01014",
         "name": "Vikram Solar Limited",
         "type": "stock",
-        "day_change_pct": -1.5682,
-        "day_change_inr": -74.7002,
-        "contribution_pct": -0.0124,
-        "market_value": 4688.6998
+        "day_change_pct": 1.7404,
+        "day_change_inr": 81.6,
+        "contribution_pct": 0.0135,
+        "market_value": 4770.2998
+      },
+      {
+        "isin": "INE138Y01010",
+        "name": "KFin Technologies Limited",
+        "type": "stock",
+        "day_change_pct": 0.7246,
+        "day_change_inr": 35.5002,
+        "contribution_pct": 0.0059,
+        "market_value": 4934.5001
+      }
+    ],
+    "losers": [
+      {
+        "isin": "INF109K01Z48",
+        "name": "ICICI Prudential Technology Fund",
+        "type": "mf",
+        "day_change_pct": -1.393,
+        "day_change_inr": -1269.6997,
+        "contribution_pct": -0.2106,
+        "market_value": 89878.0905
+      },
+      {
+        "isin": "INF204KC1402",
+        "name": "Nippon India Silver ETF",
+        "type": "stock",
+        "day_change_pct": -2.6319,
+        "day_change_inr": -631.799,
+        "contribution_pct": -0.1048,
+        "market_value": 23373.3598
+      },
+      {
+        "isin": "INF247L01445",
+        "name": "Motilal Oswal Midcap Fund",
+        "type": "mf",
+        "day_change_pct": -0.8167,
+        "day_change_inr": -508.1618,
+        "contribution_pct": -0.0843,
+        "market_value": 61715.1106
+      },
+      {
+        "isin": "INF204K01XI3",
+        "name": "Nippon India Large Cap Fund",
+        "type": "mf",
+        "day_change_pct": -0.7576,
+        "day_change_inr": -507.0425,
+        "contribution_pct": -0.0841,
+        "market_value": 66416.2114
+      },
+      {
+        "isin": "INF179K01XQ0",
+        "name": "HDFC Mid Cap Fund",
+        "type": "mf",
+        "day_change_pct": -0.8994,
+        "day_change_inr": -352.9576,
+        "contribution_pct": -0.0585,
+        "market_value": 38889.9845
       }
     ],
     "to_explain": [
       {
-        "isin": "INE0Q3J01015",
-        "symbol": "KRN",
-        "name": "KRN Heat Exchanger and Refrigeration Limited",
+        "isin": "INF204KC1402",
+        "symbol": "SILVERBEES",
+        "name": "Nippon India Silver ETF",
+        "type": "stock",
+        "sector": "Gold & Silver",
+        "market_cap_bucket": null,
+        "quantity": 162.0,
+        "avg_cost": 284.82,
+        "price": 144.28,
+        "price_date": "2026-12-11",
+        "market_value": 23373.3598,
+        "weight_pct": 3.9025,
+        "day_change_pct": -2.6319,
+        "day_change_inr": -631.799,
+        "contribution_pct": -0.1048,
+        "high_52w": 360.0,
+        "low_52w": 137.6,
+        "gain_inr": -22767.4802,
+        "gain_pct": -49.3434,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": 0.835,
+          "sector_pct": 0.0,
+          "stock_specific_pct": -3.467,
+          "driver": "stock_specific",
+          "sector_index": null,
+          "sector_move_pct": null,
+          "beta": 1.0615
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      },
+      {
+        "isin": "INE0ATZ01017",
+        "symbol": "KRONOX",
+        "name": "Kronox Lab Sciences Limited",
+        "type": "stock",
+        "sector": "Basic Materials",
+        "market_cap_bucket": "Small",
+        "quantity": 36.0,
+        "avg_cost": 219.29,
+        "price": 193.51,
+        "price_date": "2026-12-11",
+        "market_value": 6966.3598,
+        "weight_pct": 1.1631,
+        "day_change_pct": -2.7001,
+        "day_change_inr": -193.3204,
+        "contribution_pct": -0.0321,
+        "high_52w": 227.74,
+        "low_52w": 96.0,
+        "gain_inr": -928.0802,
+        "gain_pct": -11.7561,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": 0.827,
+          "sector_pct": -0.323,
+          "stock_specific_pct": -3.204,
+          "driver": "stock_specific",
+          "sector_index": "^CNXMETAL",
+          "sector_move_pct": -0.8736,
+          "beta": 1.0516
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      },
+      {
+        "isin": "INE078V01014",
+        "symbol": "VIKRAMSOLR",
+        "name": "Vikram Solar Limited",
         "type": "stock",
         "sector": "Technology",
         "market_cap_bucket": "Small",
-        "quantity": 3.0,
-        "avg_cost": 1517.7,
-        "price": 1007.4,
-        "price_date": "2026-12-10",
-        "market_value": 3022.2001,
-        "weight_pct": 0.5012,
-        "day_change_pct": -2.0991,
-        "day_change_inr": -64.7999,
-        "contribution_pct": -0.0107,
-        "high_52w": 1687.0,
-        "low_52w": 589.8,
-        "gain_inr": -1530.8999,
-        "gain_pct": -33.6232,
+        "quantity": 30.0,
+        "avg_cost": 185.0,
+        "price": 159.01,
+        "price_date": "2026-12-11",
+        "market_value": 4770.2998,
+        "weight_pct": 0.7965,
+        "day_change_pct": 1.7404,
+        "day_change_inr": 81.6,
+        "contribution_pct": 0.0135,
+        "high_52w": 260.15,
+        "low_52w": 124.5,
+        "gain_inr": -779.7002,
+        "gain_pct": -14.0487,
         "xirr_pct": null,
         "attribution": {
-          "market_pct": -0.883,
+          "market_pct": 0.921,
           "sector_pct": -0.0,
-          "stock_specific_pct": -1.216,
-          "driver": "stock_specific",
+          "stock_specific_pct": 0.819,
+          "driver": "market",
           "sector_index": "^CNXIT",
-          "sector_move_pct": -1.8457,
-          "beta": 0.9397
+          "sector_move_pct": -0.8798,
+          "beta": 1.1708
         },
         "significant_mover": true,
         "units_source": "groww"
@@ -176,17 +233,17 @@
       "market_cap_bucket": null,
       "quantity": 416.295,
       "avg_cost": 208.9864,
-      "price": 218.95,
-      "price_date": "2026-12-09",
-      "market_value": 91147.7903,
-      "weight_pct": 15.1159,
-      "day_change_pct": 1.1457,
-      "day_change_inr": 1032.4116,
-      "contribution_pct": 0.1713,
+      "price": 215.9,
+      "price_date": "2026-12-10",
+      "market_value": 89878.0905,
+      "weight_pct": 15.0065,
+      "day_change_pct": -1.393,
+      "day_change_inr": -1269.6997,
+      "contribution_pct": -0.2106,
       "high_52w": 240.34,
       "low_52w": 180.05,
-      "gain_inr": 4147.7903,
-      "gain_pct": 4.7676,
+      "gain_inr": 2878.0905,
+      "gain_pct": 3.3082,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -201,17 +258,17 @@
       "market_cap_bucket": "Large",
       "quantity": 616.84,
       "avg_cost": 100.5123,
-      "price": 108.4937,
-      "price_date": "2026-12-09",
-      "market_value": 66923.2539,
-      "weight_pct": 11.0985,
-      "day_change_pct": 0.1481,
-      "day_change_inr": 98.9411,
-      "contribution_pct": 0.0164,
+      "price": 107.6717,
+      "price_date": "2026-12-10",
+      "market_value": 66416.2114,
+      "weight_pct": 11.0892,
+      "day_change_pct": -0.7576,
+      "day_change_inr": -507.0425,
+      "contribution_pct": -0.0841,
       "high_52w": 108.7914,
       "low_52w": 91.4539,
-      "gain_inr": 4923.2539,
-      "gain_pct": 7.9407,
+      "gain_inr": 4416.2114,
+      "gain_pct": 7.1229,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -226,17 +283,17 @@
       "market_cap_bucket": "Small",
       "quantity": 315.839,
       "avg_cost": 183.6379,
-      "price": 207.4953,
-      "price_date": "2026-12-09",
-      "market_value": 65535.1081,
-      "weight_pct": 10.8683,
-      "day_change_pct": 0.0039,
-      "day_change_inr": 2.5583,
-      "contribution_pct": 0.0004,
+      "price": 206.3912,
+      "price_date": "2026-12-10",
+      "market_value": 65186.3902,
+      "weight_pct": 10.8839,
+      "day_change_pct": -0.5321,
+      "day_change_inr": -348.7178,
+      "contribution_pct": -0.0578,
       "high_52w": 211.077,
       "low_52w": 165.176,
-      "gain_inr": 7535.1081,
-      "gain_pct": 12.9916,
+      "gain_inr": 7186.3902,
+      "gain_pct": 12.3903,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -251,17 +308,17 @@
       "market_cap_bucket": "Mid",
       "quantity": 501.393,
       "avg_cost": 117.6662,
-      "price": 124.1008,
-      "price_date": "2026-12-09",
-      "market_value": 62223.2724,
-      "weight_pct": 10.3191,
-      "day_change_pct": 0.2391,
-      "day_change_inr": 148.4123,
-      "contribution_pct": 0.0246,
+      "price": 123.0873,
+      "price_date": "2026-12-10",
+      "market_value": 61715.1106,
+      "weight_pct": 10.3043,
+      "day_change_pct": -0.8167,
+      "day_change_inr": -508.1618,
+      "contribution_pct": -0.0843,
       "high_52w": 124.1008,
       "low_52w": 92.9568,
-      "gain_inr": 3226.2724,
-      "gain_pct": 5.4685,
+      "gain_inr": 2718.1106,
+      "gain_pct": 4.6072,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -276,17 +333,17 @@
       "market_cap_bucket": "Mid",
       "quantity": 167.041,
       "avg_cost": 215.516,
-      "price": 234.93,
-      "price_date": "2026-12-09",
-      "market_value": 39242.9421,
-      "weight_pct": 6.508,
-      "day_change_pct": 0.2257,
-      "day_change_inr": 88.3647,
-      "contribution_pct": 0.0147,
+      "price": 232.817,
+      "price_date": "2026-12-10",
+      "market_value": 38889.9845,
+      "weight_pct": 6.4933,
+      "day_change_pct": -0.8994,
+      "day_change_inr": -352.9576,
+      "contribution_pct": -0.0585,
       "high_52w": 237.629,
       "low_52w": 198.616,
-      "gain_inr": 3242.9421,
-      "gain_pct": 9.0082,
+      "gain_inr": 2889.9845,
+      "gain_pct": 8.0277,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -301,17 +358,17 @@
       "market_cap_bucket": null,
       "quantity": 1227.11,
       "avg_cost": 40.7445,
-      "price": 26.7035,
-      "price_date": "2026-12-09",
-      "market_value": 32768.1319,
-      "weight_pct": 5.4343,
-      "day_change_pct": -0.9639,
-      "day_change_inr": -318.9259,
-      "contribution_pct": -0.0529,
+      "price": 26.6983,
+      "price_date": "2026-12-10",
+      "market_value": 32761.7509,
+      "weight_pct": 5.4701,
+      "day_change_pct": -0.0195,
+      "day_change_inr": -6.381,
+      "contribution_pct": -0.0011,
       "high_52w": 63.9029,
       "low_52w": 24.7513,
-      "gain_inr": -17229.8681,
-      "gain_pct": -34.4611,
+      "gain_inr": -17236.2491,
+      "gain_pct": -34.4739,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -326,17 +383,17 @@
       "market_cap_bucket": null,
       "quantity": 1380.156,
       "avg_cost": 36.2256,
-      "price": 23.6066,
-      "price_date": "2026-12-09",
-      "market_value": 32580.7906,
-      "weight_pct": 5.4032,
-      "day_change_pct": -0.9096,
-      "day_change_inr": -299.0798,
-      "contribution_pct": -0.0496,
+      "price": 23.5969,
+      "price_date": "2026-12-10",
+      "market_value": 32567.4031,
+      "weight_pct": 5.4376,
+      "day_change_pct": -0.0411,
+      "day_change_inr": -13.3875,
+      "contribution_pct": -0.0022,
       "high_52w": 56.4363,
       "low_52w": 22.0414,
-      "gain_inr": -17416.2094,
-      "gain_pct": -34.8345,
+      "gain_inr": -17429.5969,
+      "gain_pct": -34.8613,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -351,17 +408,17 @@
       "market_cap_bucket": null,
       "quantity": 438.132,
       "avg_cost": 63.9077,
-      "price": 67.5825,
-      "price_date": "2026-12-09",
-      "market_value": 29610.0559,
-      "weight_pct": 4.9105,
-      "day_change_pct": -0.0288,
-      "day_change_inr": -8.5436,
-      "contribution_pct": -0.0014,
+      "price": 67.5449,
+      "price_date": "2026-12-10",
+      "market_value": 29593.5821,
+      "weight_pct": 4.9411,
+      "day_change_pct": -0.0556,
+      "day_change_inr": -16.4738,
+      "contribution_pct": -0.0027,
       "high_52w": 67.602,
       "low_52w": 64.671,
-      "gain_inr": 1610.0559,
-      "gain_pct": 5.7502,
+      "gain_inr": 1593.5821,
+      "gain_pct": 5.6914,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -376,17 +433,17 @@
       "market_cap_bucket": null,
       "quantity": 1015.8,
       "avg_cost": 39.3759,
-      "price": 25.6245,
-      "price_date": "2026-12-09",
-      "market_value": 26029.3671,
-      "weight_pct": 4.3167,
-      "day_change_pct": -0.908,
-      "day_change_inr": -238.5098,
-      "contribution_pct": -0.0396,
+      "price": 25.6209,
+      "price_date": "2026-12-10",
+      "market_value": 26025.7102,
+      "weight_pct": 4.3454,
+      "day_change_pct": -0.014,
+      "day_change_inr": -3.6569,
+      "contribution_pct": -0.0006,
       "high_52w": 61.3938,
       "low_52w": 23.9837,
-      "gain_inr": -13968.6329,
-      "gain_pct": -34.9233,
+      "gain_inr": -13972.2898,
+      "gain_pct": -34.9325,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -401,28 +458,28 @@
       "market_cap_bucket": null,
       "quantity": 162.0,
       "avg_cost": 284.82,
-      "price": 148.18,
-      "price_date": "2026-12-10",
-      "market_value": 24005.1588,
-      "weight_pct": 3.981,
-      "day_change_pct": -0.0405,
-      "day_change_inr": -9.7221,
-      "contribution_pct": -0.0016,
+      "price": 144.28,
+      "price_date": "2026-12-11",
+      "market_value": 23373.3598,
+      "weight_pct": 3.9025,
+      "day_change_pct": -2.6319,
+      "day_change_inr": -631.799,
+      "contribution_pct": -0.1048,
       "high_52w": 360.0,
       "low_52w": 137.6,
-      "gain_inr": -22135.6812,
-      "gain_pct": -47.9742,
+      "gain_inr": -22767.4802,
+      "gain_pct": -49.3434,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -1.0,
+        "market_pct": 0.835,
         "sector_pct": 0.0,
-        "stock_specific_pct": 0.959,
-        "driver": "market",
+        "stock_specific_pct": -3.467,
+        "driver": "stock_specific",
         "sector_index": null,
         "sector_move_pct": null,
-        "beta": 1.0642
+        "beta": 1.0615
       },
-      "significant_mover": false,
+      "significant_mover": true,
       "units_source": "groww"
     },
     {
@@ -434,17 +491,17 @@
       "market_cap_bucket": "Small",
       "quantity": 369.063,
       "avg_cost": 54.1886,
-      "price": 58.94,
-      "price_date": "2026-12-09",
-      "market_value": 21752.5732,
-      "weight_pct": 3.6074,
-      "day_change_pct": 0.2893,
-      "day_change_inr": 62.7407,
-      "contribution_pct": 0.0104,
+      "price": 58.64,
+      "price_date": "2026-12-10",
+      "market_value": 21641.8543,
+      "weight_pct": 3.6134,
+      "day_change_pct": -0.509,
+      "day_change_inr": -110.7189,
+      "contribution_pct": -0.0184,
       "high_52w": 58.94,
       "low_52w": 40.9,
-      "gain_inr": 1753.5732,
-      "gain_pct": 8.7683,
+      "gain_inr": 1642.8543,
+      "gain_pct": 8.2147,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -459,17 +516,17 @@
       "market_cap_bucket": null,
       "quantity": 296.46,
       "avg_cost": 67.4627,
-      "price": 72.7431,
-      "price_date": "2026-12-09",
-      "market_value": 21565.4194,
-      "weight_pct": 3.5764,
-      "day_change_pct": 0.0428,
-      "day_change_inr": 9.2199,
-      "contribution_pct": 0.0015,
+      "price": 72.7252,
+      "price_date": "2026-12-10",
+      "market_value": 21560.1128,
+      "weight_pct": 3.5998,
+      "day_change_pct": -0.0246,
+      "day_change_inr": -5.3066,
+      "contribution_pct": -0.0009,
       "high_52w": 72.7438,
       "low_52w": 68.7559,
-      "gain_inr": 1565.4194,
-      "gain_pct": 7.8271,
+      "gain_inr": 1560.1128,
+      "gain_pct": 7.8006,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -484,17 +541,17 @@
       "market_cap_bucket": "Small",
       "quantity": 349.15,
       "avg_cost": 57.2791,
-      "price": 57.235,
-      "price_date": "2026-12-09",
-      "market_value": 19983.6002,
-      "weight_pct": 3.3141,
-      "day_change_pct": 0.0927,
-      "day_change_inr": 18.5049,
-      "contribution_pct": 0.0031,
+      "price": 56.907,
+      "price_date": "2026-12-10",
+      "market_value": 19869.079,
+      "weight_pct": 3.3174,
+      "day_change_pct": -0.5731,
+      "day_change_inr": -114.5212,
+      "contribution_pct": -0.019,
       "high_52w": 58.119,
       "low_52w": 44.631,
-      "gain_inr": -15.3998,
-      "gain_pct": -0.077,
+      "gain_inr": -129.921,
+      "gain_pct": -0.6496,
       "xirr_pct": null,
       "attribution": null,
       "significant_mover": false,
@@ -509,26 +566,26 @@
       "market_cap_bucket": null,
       "quantity": 161.0,
       "avg_cost": 78.68,
-      "price": 105.45,
-      "price_date": "2026-12-10",
-      "market_value": 16977.4495,
-      "weight_pct": 2.8155,
-      "day_change_pct": -0.1137,
-      "day_change_inr": -19.3204,
-      "contribution_pct": -0.0032,
+      "price": 104.37,
+      "price_date": "2026-12-11",
+      "market_value": 16803.5704,
+      "weight_pct": 2.8056,
+      "day_change_pct": -1.0242,
+      "day_change_inr": -173.8791,
+      "contribution_pct": -0.0288,
       "high_52w": 148.14,
       "low_52w": 99.88,
-      "gain_inr": 4309.9695,
-      "gain_pct": 34.0239,
+      "gain_inr": 4136.0904,
+      "gain_pct": 32.6512,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -0.47,
+        "market_pct": 0.393,
         "sector_pct": 0.0,
-        "stock_specific_pct": 0.356,
-        "driver": "market",
+        "stock_specific_pct": -1.417,
+        "driver": "stock_specific",
         "sector_index": null,
         "sector_move_pct": null,
-        "beta": 0.5004
+        "beta": 0.4995
       },
       "significant_mover": false,
       "units_source": "groww"
@@ -542,26 +599,26 @@
       "market_cap_bucket": "Small",
       "quantity": 2.0,
       "avg_cost": 5613.7,
-      "price": 4389.3999,
-      "price_date": "2026-12-10",
-      "market_value": 8778.7998,
-      "weight_pct": 1.4559,
-      "day_change_pct": -1.4283,
-      "day_change_inr": -127.2002,
-      "contribution_pct": -0.0211,
+      "price": 4372.1001,
+      "price_date": "2026-12-11",
+      "market_value": 8744.2002,
+      "weight_pct": 1.46,
+      "day_change_pct": -0.3941,
+      "day_change_inr": -34.5996,
+      "contribution_pct": -0.0057,
       "high_52w": 5813.0,
       "low_52w": 2920.0,
-      "gain_inr": -2448.6002,
-      "gain_pct": -21.8091,
+      "gain_inr": -2483.1998,
+      "gain_pct": -22.1173,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -0.688,
+        "market_pct": 0.58,
         "sector_pct": -0.0,
-        "stock_specific_pct": -0.74,
+        "stock_specific_pct": -0.974,
         "driver": "stock_specific",
         "sector_index": "^CNXIT",
-        "sector_move_pct": -1.8457,
-        "beta": 0.7326
+        "sector_move_pct": -0.8798,
+        "beta": 0.7371
       },
       "significant_mover": false,
       "units_source": "groww"
@@ -575,26 +632,26 @@
       "market_cap_bucket": null,
       "quantity": 20.0,
       "avg_cost": 522.9,
-      "price": 388.6,
-      "price_date": "2026-12-10",
-      "market_value": 7772.0001,
-      "weight_pct": 1.2889,
-      "day_change_pct": -0.842,
-      "day_change_inr": -65.9998,
-      "contribution_pct": -0.0109,
+      "price": 392.75,
+      "price_date": "2026-12-11",
+      "market_value": 7855.0,
+      "weight_pct": 1.3115,
+      "day_change_pct": 1.0679,
+      "day_change_inr": 82.9999,
+      "contribution_pct": 0.0138,
       "high_52w": 548.0,
       "low_52w": 366.0,
-      "gain_inr": -2685.9999,
-      "gain_pct": -25.6837,
+      "gain_inr": -2603.0,
+      "gain_pct": -24.89,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -0.211,
-        "sector_pct": -0.579,
-        "stock_specific_pct": -0.052,
-        "driver": "sector",
+        "market_pct": 0.181,
+        "sector_pct": -1.334,
+        "stock_specific_pct": 2.221,
+        "driver": "stock_specific",
         "sector_index": "^CNXMETAL",
-        "sector_move_pct": -1.6221,
-        "beta": 0.2246
+        "sector_move_pct": -0.8736,
+        "beta": 0.23
       },
       "significant_mover": false,
       "units_source": "groww"
@@ -608,28 +665,28 @@
       "market_cap_bucket": "Small",
       "quantity": 36.0,
       "avg_cost": 219.29,
-      "price": 198.88,
-      "price_date": "2026-12-10",
-      "market_value": 7159.6802,
-      "weight_pct": 1.1874,
-      "day_change_pct": 1.3401,
-      "day_change_inr": 94.6802,
-      "contribution_pct": 0.0157,
+      "price": 193.51,
+      "price_date": "2026-12-11",
+      "market_value": 6966.3598,
+      "weight_pct": 1.1631,
+      "day_change_pct": -2.7001,
+      "day_change_inr": -193.3204,
+      "contribution_pct": -0.0321,
       "high_52w": 227.74,
       "low_52w": 96.0,
-      "gain_inr": -734.7598,
-      "gain_pct": -9.3073,
+      "gain_inr": -928.0802,
+      "gain_pct": -11.7561,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -0.996,
-        "sector_pct": -0.144,
-        "stock_specific_pct": 2.48,
+        "market_pct": 0.827,
+        "sector_pct": -0.323,
+        "stock_specific_pct": -3.204,
         "driver": "stock_specific",
         "sector_index": "^CNXMETAL",
-        "sector_move_pct": -1.6221,
-        "beta": 1.0604
+        "sector_move_pct": -0.8736,
+        "beta": 1.0516
       },
-      "significant_mover": false,
+      "significant_mover": true,
       "units_source": "groww"
     },
     {
@@ -641,26 +698,26 @@
       "market_cap_bucket": "Mid",
       "quantity": 16.0,
       "avg_cost": 620.6,
-      "price": 399.1,
-      "price_date": "2026-12-10",
-      "market_value": 6385.6001,
-      "weight_pct": 1.059,
-      "day_change_pct": -0.8693,
-      "day_change_inr": -56.0,
-      "contribution_pct": -0.0093,
+      "price": 397.55,
+      "price_date": "2026-12-11",
+      "market_value": 6360.7998,
+      "weight_pct": 1.062,
+      "day_change_pct": -0.3884,
+      "day_change_inr": -24.8003,
+      "contribution_pct": -0.0041,
       "high_52w": 760.05,
-      "low_52w": 336.25,
-      "gain_inr": -3543.9999,
-      "gain_pct": -35.6913,
+      "low_52w": 342.0,
+      "gain_inr": -3568.8002,
+      "gain_pct": -35.941,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -1.17,
-        "sector_pct": -0.711,
-        "stock_specific_pct": 1.011,
-        "driver": "market",
+        "market_pct": 0.974,
+        "sector_pct": -1.639,
+        "stock_specific_pct": 0.277,
+        "driver": "sector",
         "sector_index": "^CNXMETAL",
-        "sector_move_pct": -1.6221,
-        "beta": 1.2452
+        "sector_move_pct": -0.8736,
+        "beta": 1.238
       },
       "significant_mover": false,
       "units_source": "groww"
@@ -674,26 +731,26 @@
       "market_cap_bucket": "Small",
       "quantity": 3.0,
       "avg_cost": 1953.0,
-      "price": 1777.6,
-      "price_date": "2026-12-10",
-      "market_value": 5332.7999,
-      "weight_pct": 0.8844,
-      "day_change_pct": -0.8423,
-      "day_change_inr": -45.2999,
-      "contribution_pct": -0.0075,
+      "price": 1810.5,
+      "price_date": "2026-12-11",
+      "market_value": 5431.5,
+      "weight_pct": 0.9069,
+      "day_change_pct": 1.9368,
+      "day_change_inr": 103.2001,
+      "contribution_pct": 0.0171,
       "high_52w": 2161.0,
       "low_52w": 1060.6,
-      "gain_inr": -526.2001,
-      "gain_pct": -8.9811,
+      "gain_inr": -427.5,
+      "gain_pct": -7.2965,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -1.241,
-        "sector_pct": 0.0,
-        "stock_specific_pct": 0.399,
+        "market_pct": 1.037,
+        "sector_pct": -0.0,
+        "stock_specific_pct": 0.9,
         "driver": "market",
         "sector_index": "^CNXFMCG",
-        "sector_move_pct": -0.4617,
-        "beta": 1.3214
+        "sector_move_pct": 0.2364,
+        "beta": 1.3184
       },
       "significant_mover": false,
       "units_source": "groww"
@@ -707,26 +764,26 @@
       "market_cap_bucket": "Small",
       "quantity": 5.0,
       "avg_cost": 976.55,
-      "price": 979.8,
-      "price_date": "2026-12-10",
-      "market_value": 4898.9999,
-      "weight_pct": 0.8124,
-      "day_change_pct": 0.3893,
-      "day_change_inr": 18.9999,
-      "contribution_pct": 0.0032,
+      "price": 986.9,
+      "price_date": "2026-12-11",
+      "market_value": 4934.5001,
+      "weight_pct": 0.8239,
+      "day_change_pct": 0.7246,
+      "day_change_inr": 35.5002,
+      "contribution_pct": 0.0059,
       "high_52w": 1115.8,
       "low_52w": 784.0,
-      "gain_inr": 16.2499,
-      "gain_pct": 0.3328,
+      "gain_inr": 51.7501,
+      "gain_pct": 1.0599,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -1.113,
-        "sector_pct": -0.182,
-        "stock_specific_pct": 1.684,
-        "driver": "stock_specific",
+        "market_pct": 0.927,
+        "sector_pct": -0.228,
+        "stock_specific_pct": 0.026,
+        "driver": "market",
         "sector_index": "^CNXIT",
-        "sector_move_pct": -1.8457,
-        "beta": 1.1851
+        "sector_move_pct": -0.8798,
+        "beta": 1.1783
       },
       "significant_mover": false,
       "units_source": "groww"
@@ -740,28 +797,28 @@
       "market_cap_bucket": "Small",
       "quantity": 30.0,
       "avg_cost": 185.0,
-      "price": 156.29,
-      "price_date": "2026-12-10",
-      "market_value": 4688.6998,
-      "weight_pct": 0.7776,
-      "day_change_pct": -1.5682,
-      "day_change_inr": -74.7002,
-      "contribution_pct": -0.0124,
+      "price": 159.01,
+      "price_date": "2026-12-11",
+      "market_value": 4770.2998,
+      "weight_pct": 0.7965,
+      "day_change_pct": 1.7404,
+      "day_change_inr": 81.6,
+      "contribution_pct": 0.0135,
       "high_52w": 260.15,
       "low_52w": 124.5,
-      "gain_inr": -861.3002,
-      "gain_pct": -15.5189,
+      "gain_inr": -779.7002,
+      "gain_pct": -14.0487,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -1.099,
+        "market_pct": 0.921,
         "sector_pct": -0.0,
-        "stock_specific_pct": -0.47,
+        "stock_specific_pct": 0.819,
         "driver": "market",
         "sector_index": "^CNXIT",
-        "sector_move_pct": -1.8457,
-        "beta": 1.1696
+        "sector_move_pct": -0.8798,
+        "beta": 1.1708
       },
-      "significant_mover": false,
+      "significant_mover": true,
       "units_source": "groww"
     },
     {
@@ -773,26 +830,26 @@
       "market_cap_bucket": "Small",
       "quantity": 15.0,
       "avg_cost": 439.35,
-      "price": 301.1,
-      "price_date": "2026-12-10",
-      "market_value": 4516.5001,
-      "weight_pct": 0.749,
-      "day_change_pct": -1.4564,
-      "day_change_inr": -66.7497,
-      "contribution_pct": -0.0111,
+      "price": 298.7,
+      "price_date": "2026-12-11",
+      "market_value": 4480.5002,
+      "weight_pct": 0.7481,
+      "day_change_pct": -0.7971,
+      "day_change_inr": -35.9999,
+      "contribution_pct": -0.006,
       "high_52w": 519.9,
       "low_52w": 271.55,
-      "gain_inr": -2073.7499,
-      "gain_pct": -31.4669,
+      "gain_inr": -2109.7498,
+      "gain_pct": -32.0132,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -1.0,
-        "sector_pct": -0.293,
-        "stock_specific_pct": -0.163,
-        "driver": "market",
+        "market_pct": 0.837,
+        "sector_pct": -0.368,
+        "stock_specific_pct": -1.266,
+        "driver": "stock_specific",
         "sector_index": "^CNXIT",
-        "sector_move_pct": -1.8457,
-        "beta": 1.0648
+        "sector_move_pct": -0.8798,
+        "beta": 1.0637
       },
       "significant_mover": false,
       "units_source": "groww"
@@ -806,28 +863,28 @@
       "market_cap_bucket": "Small",
       "quantity": 3.0,
       "avg_cost": 1517.7,
-      "price": 1007.4,
-      "price_date": "2026-12-10",
-      "market_value": 3022.2001,
-      "weight_pct": 0.5012,
-      "day_change_pct": -2.0991,
-      "day_change_inr": -64.7999,
-      "contribution_pct": -0.0107,
+      "price": 1003.25,
+      "price_date": "2026-12-11",
+      "market_value": 3009.75,
+      "weight_pct": 0.5025,
+      "day_change_pct": -0.412,
+      "day_change_inr": -12.4501,
+      "contribution_pct": -0.0021,
       "high_52w": 1687.0,
       "low_52w": 589.8,
-      "gain_inr": -1530.8999,
-      "gain_pct": -33.6232,
+      "gain_inr": -1543.35,
+      "gain_pct": -33.8967,
       "xirr_pct": null,
       "attribution": {
-        "market_pct": -0.883,
+        "market_pct": 0.746,
         "sector_pct": -0.0,
-        "stock_specific_pct": -1.216,
+        "stock_specific_pct": -1.158,
         "driver": "stock_specific",
         "sector_index": "^CNXIT",
-        "sector_move_pct": -1.8457,
-        "beta": 0.9397
+        "sector_move_pct": -0.8798,
+        "beta": 0.9484
       },
-      "significant_mover": true,
+      "significant_mover": false,
       "units_source": "groww"
     },
     {
@@ -839,13 +896,13 @@
       "market_cap_bucket": null,
       "quantity": 1.0,
       "avg_cost": null,
-      "price": 91.8506,
-      "price_date": "2026-12-09",
-      "market_value": 91.8506,
-      "weight_pct": 0.0152,
-      "day_change_pct": -0.0656,
-      "day_change_inr": -0.0603,
-      "contribution_pct": -0.0,
+      "price": 91.4239,
+      "price_date": "2026-12-10",
+      "market_value": 91.4239,
+      "weight_pct": 0.0153,
+      "day_change_pct": -0.4646,
+      "day_change_inr": -0.4267,
+      "contribution_pct": -0.0001,
       "high_52w": 108.8702,
       "low_52w": 85.9057,
       "gain_inr": null,
@@ -858,316 +915,316 @@
   ],
   "indices": {
     "^CNXFMCG": {
-      "close": 49034.3516,
-      "day_change_pct": -0.4617,
-      "date": "2026-12-10"
+      "close": 49150.25,
+      "day_change_pct": 0.2364,
+      "date": "2026-12-11"
     },
     "^CNXIT": {
-      "close": 34495.1016,
-      "day_change_pct": -1.8457,
-      "date": "2026-12-10"
+      "close": 34191.6016,
+      "day_change_pct": -0.8798,
+      "date": "2026-12-11"
     },
     "^CNXMETAL": {
-      "close": 11744.8496,
-      "day_change_pct": -1.6221,
-      "date": "2026-12-10"
+      "close": 11642.25,
+      "day_change_pct": -0.8736,
+      "date": "2026-12-11"
     },
     "^CRSLDX": {
-      "close": 24111.9004,
-      "day_change_pct": -0.8057,
-      "date": "2026-12-10"
+      "close": 24227.25,
+      "day_change_pct": 0.4784,
+      "date": "2026-12-11"
     },
     "^NSEI": {
-      "close": 25719.4492,
-      "day_change_pct": -0.9394,
-      "date": "2026-12-10"
+      "close": 25921.8008,
+      "day_change_pct": 0.7868,
+      "date": "2026-12-11"
     }
   },
   "risk": {
     "metrics": {
       "observations": 364,
-      "annual_return_pct": 11.94,
-      "annual_volatility_pct": 17.91,
-      "sharpe": 0.3,
-      "sortino": 0.34,
-      "max_drawdown_pct": -19.81,
+      "annual_return_pct": 11.34,
+      "annual_volatility_pct": 17.9,
+      "sharpe": 0.27,
+      "sortino": 0.3,
+      "max_drawdown_pct": -19.73,
       "beta": 0.82
     },
     "scenarios": [
       {
         "nifty_move_pct": -5,
         "portfolio_move_pct": -4.06,
-        "impact_inr": -24499
+        "impact_inr": -24295
       },
       {
         "nifty_move_pct": -10,
-        "portfolio_move_pct": -8.13,
-        "impact_inr": -48998
+        "portfolio_move_pct": -8.11,
+        "impact_inr": -48590
       },
       {
         "nifty_move_pct": -20,
-        "portfolio_move_pct": -16.25,
-        "impact_inr": -97997
+        "portfolio_move_pct": -16.23,
+        "impact_inr": -97180
       }
     ]
   },
   "diversification": {
-    "total_value": 602992.0441,
+    "total_value": 598926.5439,
     "by_holding_type": [
       {
         "name": "Mutual funds",
-        "value": 509454.1558,
-        "pct": 84.49
+        "value": 506196.7037,
+        "pct": 84.52
       },
       {
         "name": "Direct stocks",
-        "value": 93537.8884,
-        "pct": 15.51
+        "value": 92729.8402,
+        "pct": 15.48
       }
     ],
     "by_asset_class": [
       {
         "name": "Equity",
-        "value": 419455.6709,
-        "pct": 69.56
+        "value": 416241.0545,
+        "pct": 69.5
       },
       {
         "name": "Gold & Silver",
-        "value": 132360.8979,
-        "pct": 21.95
+        "value": 131531.7945,
+        "pct": 21.96
       },
       {
         "name": "Debt",
-        "value": 29610.0559,
-        "pct": 4.91
+        "value": 29593.5821,
+        "pct": 4.94
       },
       {
         "name": "Hybrid",
-        "value": 21565.4194,
-        "pct": 3.58
+        "value": 21560.1128,
+        "pct": 3.6
       }
     ],
     "by_market_cap": [
       {
         "name": "Small",
-        "value": 145668.9613,
-        "pct": 34.73
+        "value": 145034.4337,
+        "pct": 34.84
       },
       {
         "name": "Mid",
-        "value": 107851.8146,
-        "pct": 25.71
+        "value": 106965.8949,
+        "pct": 25.7
       },
       {
         "name": "Unclassified",
-        "value": 99011.641,
-        "pct": 23.6
+        "value": 97824.5144,
+        "pct": 23.5
       },
       {
         "name": "Large",
-        "value": 66923.2539,
-        "pct": 15.95
+        "value": 66416.2114,
+        "pct": 15.96
       }
     ],
     "by_fund_category": [
       {
         "name": "Equity Scheme - Mid Cap Fund",
-        "value": 101466.2145,
-        "pct": 16.83
+        "value": 100605.0951,
+        "pct": 16.8
       },
       {
         "name": "Equity Scheme - Sectoral/ Thematic",
-        "value": 91147.7903,
-        "pct": 15.12
+        "value": 89878.0905,
+        "pct": 15.01
       },
       {
         "name": "Equity Scheme - Small Cap Fund",
-        "value": 85518.7083,
-        "pct": 14.18
+        "value": 85055.4693,
+        "pct": 14.2
       },
       {
         "name": "Other Scheme - FoF Domestic",
-        "value": 80175.5772,
-        "pct": 13.3
+        "value": 80153.2261,
+        "pct": 13.38
       },
       {
         "name": "Equity Scheme - Large Cap Fund",
-        "value": 66923.2539,
-        "pct": 11.1
+        "value": 66416.2114,
+        "pct": 11.09
       },
       {
         "name": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
-        "value": 32768.1319,
-        "pct": 5.43
+        "value": 32761.7509,
+        "pct": 5.47
       },
       {
         "name": "Debt Scheme - Corporate Bond Fund",
-        "value": 29610.0559,
-        "pct": 4.91
+        "value": 29593.5821,
+        "pct": 4.94
       },
       {
         "name": "Equity Schemes - Small Cap Fund",
-        "value": 21752.5732,
+        "value": 21641.8543,
         "pct": 3.61
       },
       {
         "name": "Other Scheme - Other  ETFs",
-        "value": 91.8506,
+        "value": 91.4239,
         "pct": 0.02
       }
     ],
     "by_sector": [
       {
         "name": "Equity Scheme - Mid Cap Fund",
-        "value": 101466.2145,
-        "pct": 16.83
+        "value": 100605.0951,
+        "pct": 16.8
       },
       {
         "name": "Equity Scheme - Sectoral/ Thematic",
-        "value": 91147.7903,
-        "pct": 15.12
+        "value": 89878.0905,
+        "pct": 15.01
       },
       {
         "name": "Equity Scheme - Small Cap Fund",
-        "value": 85518.7083,
-        "pct": 14.18
+        "value": 85055.4693,
+        "pct": 14.2
       },
       {
         "name": "Other Scheme - FoF Domestic",
-        "value": 80175.5772,
-        "pct": 13.3
+        "value": 80153.2261,
+        "pct": 13.38
       },
       {
         "name": "Equity Scheme - Large Cap Fund",
-        "value": 66923.2539,
-        "pct": 11.1
+        "value": 66416.2114,
+        "pct": 11.09
       },
       {
         "name": "Gold & Silver",
-        "value": 40982.6083,
-        "pct": 6.8
+        "value": 40176.9302,
+        "pct": 6.71
       },
       {
         "name": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
-        "value": 32768.1319,
-        "pct": 5.43
+        "value": 32761.7509,
+        "pct": 5.47
       },
       {
         "name": "Debt Scheme - Corporate Bond Fund",
-        "value": 29610.0559,
-        "pct": 4.91
+        "value": 29593.5821,
+        "pct": 4.94
       },
       {
         "name": "Technology",
-        "value": 25905.1997,
-        "pct": 4.3
+        "value": 25939.2503,
+        "pct": 4.33
       },
       {
         "name": "Equity Schemes - Small Cap Fund",
-        "value": 21752.5732,
+        "value": 21641.8543,
         "pct": 3.61
       },
       {
         "name": "Basic Materials",
-        "value": 21317.2804,
+        "value": 21182.1596,
         "pct": 3.54
       },
       {
         "name": "Consumer Defensive",
-        "value": 5332.7999,
-        "pct": 0.88
+        "value": 5431.5,
+        "pct": 0.91
       },
       {
         "name": "Other Scheme - Other  ETFs",
-        "value": 91.8506,
+        "value": 91.4239,
         "pct": 0.02
       }
     ],
     "top_exposures": [
       {
         "name": "ICICI Prudential Technology Fund",
-        "pct": 15.12,
-        "value": 91147.7903,
+        "pct": 15.01,
+        "value": 89878.0905,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "Nippon India Large Cap Fund",
-        "pct": 11.1,
-        "value": 66923.2539,
+        "pct": 11.09,
+        "value": 66416.2114,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "Nippon India Small Cap Fund",
-        "pct": 10.87,
-        "value": 65535.1081,
+        "pct": 10.88,
+        "value": 65186.3902,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "Motilal Oswal Midcap Fund",
-        "pct": 10.32,
-        "value": 62223.2724,
+        "pct": 10.3,
+        "value": 61715.1106,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "HDFC Mid Cap Fund",
-        "pct": 6.51,
-        "value": 39242.9421,
+        "pct": 6.49,
+        "value": 38889.9845,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "Axis Silver Fund of Fund",
-        "pct": 5.43,
-        "value": 32768.1319,
+        "pct": 5.47,
+        "value": 32761.7509,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "Nippon India Silver ETF FOF",
-        "pct": 5.4,
-        "value": 32580.7906,
+        "pct": 5.44,
+        "value": 32567.4031,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "Nippon India Corporate Bond Fund",
-        "pct": 4.91,
-        "value": 29610.0559,
+        "pct": 4.94,
+        "value": 29593.5821,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "HDFC Silver ETF Fund of Fund",
-        "pct": 4.32,
-        "value": 26029.3671,
+        "pct": 4.35,
+        "value": 26025.7102,
         "via": [
           "fund (no breakdown yet)"
         ]
       },
       {
         "name": "Nippon India Silver ETF",
-        "pct": 3.98,
-        "value": 24005.1588,
+        "pct": 3.9,
+        "value": 23373.3598,
         "via": [
           "direct"
         ]
       }
     ],
     "effective_holdings": 12.7,
-    "hhi": 0.079,
-    "top5_pct": 53.9,
+    "hhi": 0.0787,
+    "top5_pct": 53.8,
     "fund_overlap": [],
     "flags": [
       "Top 5 positions make up 54% of the portfolio."
@@ -1293,6 +1350,11 @@
     {
       "date": "2026-12-10",
       "value": 602992.0441,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-11",
+      "value": 598926.5439,
       "cost": 655740.86
     }
   ],
