@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "event": "India CPI inflation (November)",
-  "detail": "October inflation was 6.09%, above the RBI's tolerance band; the RBI raised the repo rate 50 bps to 6% on 4 December and said further moves depend on incoming data.",
-  "affects": "Bond fund, rate-sensitive holdings",
-  "source_name": "PIB (CPI October 2026 release)",
-  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?lang=1&PRID=2335416&reg=3"
- },
- {
   "date": "2026-12-23",
   "event": "US PCE inflation (November)",
   "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",

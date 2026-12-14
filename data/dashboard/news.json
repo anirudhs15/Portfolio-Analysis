@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-14",
+  "holding": "Bond fund and rate-sensitive holdings",
+  "headline": "November CPI inflation rises to 6.17%, highest since October 2024",
+  "summary": "Provisional MoSPI data released after market hours show retail inflation at 6.17% in November (October 6.09%), the 13th straight monthly rise, with food inflation at 9.04%. It stays above the RBI's 2–6% tolerance band after the 4 December 50 bp repo hike to 6%.",
+  "impact": "negative",
+  "source_name": "Oneindia (CPI November 2026, 14 Dec)",
+  "source_url": "https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html",
+  "isins": "INF204K01C15,INF109K01W82",
+  "scope": "holding"
+ },
+ {
   "date": "2026-12-08",
   "holding": "Kronox Lab Sciences",
   "headline": "Kronox Q2 FY27: revenue +5%, profit −3.6%; new owner plans 40–50% capacity add",

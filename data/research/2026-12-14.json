@@ -1,66 +1,124 @@
 {
  "date": "2026-12-14",
  "market_wrap": {
-  "text": "A close report was not yet published at run time, so this is from the day's own numbers: the Nifty ended almost flat (+0.04% to about 25,932) after an early move above 26,000 faded. Investors were cautious ahead of India's November CPI data due after the session, with oil edging up; Nifty IT (-0.74%) and FMCG (-0.71%) lagged while Nifty Metal rose 0.3%.",
-  "source_name": "",
-  "source_url": ""
+  "text": "The Nifty ended flat, up 9.7 points (+0.04%) at 25,931.50, while the Sensex slipped 2.6 points to 84,602.55, as traders stayed cautious ahead of November retail inflation data due after the close. Profit booking and foreign selling hit PSU banks (Nifty PSU Bank −2.6%), IT, FMCG and autos, while Sun Pharma led gainers; mid and small caps were almost unchanged. After market hours, CPI inflation came in at 6.17% for November, up from 6.09% and above the RBI's 6% ceiling for a second month.",
+  "source_name": "Kotak Neo (Closing Bell, 14 Dec); Upstox (Market Wrap, 14 Dec)",
+  "source_url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
  },
  "reasons": [
   {
-   "match": ["SILVERBEES", "GOLDBEES"],
+   "match": [
+    "150615",
+    "149760",
+    "150737"
+   ],
+   "theme": "Silver funds: Friday's NAV reflects the post-Fed slide",
+   "driver": "Commodity",
+   "reason": "These fund-of-funds still show the 11 December NAV (today's AMFI NAVs were not out by 10 pm IST), so the 2.6–2.7% fall is Friday's: MCX March silver fell about 1.6% to ₹1,53,701/kg that day, extending a week-long slide of roughly 7% after the Fed's 10 December hike and signal of two more increases in 2027. Silver fell again on Monday (MCX −1.6% to about ₹1,51,200/kg), so tomorrow's NAVs are likely to show a further decline.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Eastern Herald (silver price, 12 Dec)",
+     "url": "https://easternherald.com/market/silver-price-today-december-12-2026/"
+    },
+    {
+     "name": "Kotak Neo (Closing Bell, 14 Dec)",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
+    }
+   ]
+  },
+  {
+   "match": [
+    "SILVERBEES",
+    "GOLDBEES"
+   ],
    "theme": "Bullion slides on hawkish Fed",
    "driver": "Commodity",
    "reason": "Gold and silver extended last week's fall as the US Fed's 25 bp hike and signal of further increases next year, with the dollar holding above 105, kept bullion under pressure; by mid-afternoon MCX silver was down about 1.5% near ₹1,51,400/kg and MCX gold down about 0.9% near ₹1,26,600/10g. SILVERBEES fell 1.9% and GOLDBEES 1.1%.",
    "sentiment": "negative",
    "sources": [
-    {"name": "Upstox (gold & silver tracker, 14 Dec)", "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-14-mcx-gold-silver-prices-in-focus-ahead-of-india-s-cpi-inflation-data-comex-gold-silver-jewellery-stocks-today/article-204965/"},
-    {"name": "Business Today (gold, silver under pressure, 14 Dec)", "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-prices-under-pressure-feds-hawkish-signals-keep-investors-cautious-key-levels-to-watch-573030-2026-12-14"}
+    {
+     "name": "Upstox (gold & silver tracker, 14 Dec)",
+     "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-14-mcx-gold-silver-prices-in-focus-ahead-of-india-s-cpi-inflation-data-comex-gold-silver-jewellery-stocks-today/article-204965/"
+    },
+    {
+     "name": "Business Today (gold, silver under pressure, 14 Dec)",
+     "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-prices-under-pressure-feds-hawkish-signals-keep-investors-cautious-key-levels-to-watch-573030-2026-12-14"
+    }
    ]
   },
   {
-   "match": ["KFINTECH"],
+   "match": [
+    "KFINTECH"
+   ],
    "theme": "Gains against a weak IT sector, no news",
    "driver": "Company / other",
    "reason": "No company news found today: there was no new filing or report explaining the 2.9% rise, which came even as Nifty IT (its comparison sector) fell 0.7%. The stock had rallied in late November after its Q2 results and remains below its 52-week high of ₹1,115.80.",
    "sentiment": "positive",
    "sources": [
-    {"name": "MarketsMojo (KFin weekly rally, 28 Nov)", "url": "https://www.marketsmojo.com/news/stocks-in-action/kfin-technologies-gains-576-3-key-factors-driving-the-weeks-rally-4277292"}
+    {
+     "name": "MarketsMojo (KFin weekly rally, 28 Nov)",
+     "url": "https://www.marketsmojo.com/news/stocks-in-action/kfin-technologies-gains-576-3-key-factors-driving-the-weeks-rally-4277292"
+    }
    ]
   },
   {
-   "match": ["KRN"],
+   "match": [
+    "KRN"
+   ],
    "theme": "Rebounds, no news",
    "driver": "Company / other",
    "reason": "No company news found today: the latest items are an investor meet filing around 9 Dec and Q2 results on 29 Oct. Small caps were slightly firmer through the morning, but the 2.3% gain is mostly stock-specific.",
    "sentiment": "positive",
    "sources": [
-    {"name": "Fyers (KRN filings and news)", "url": "https://fyers.in/stocks/krn-heat-exchanger-and-refrigeration-ltd?tabs=documents"},
-    {"name": "Business Standard (market live, 14 Dec)", "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"}
+    {
+     "name": "Fyers (KRN filings and news)",
+     "url": "https://fyers.in/stocks/krn-heat-exchanger-and-refrigeration-ltd?tabs=documents"
+    },
+    {
+     "name": "Business Standard (market live, 14 Dec)",
+     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"
+    }
    ]
   },
   {
-   "match": ["MANORAMA"],
+   "match": [
+    "MANORAMA"
+   ],
    "theme": "Slips with FMCG, no news",
    "driver": "Company / other",
    "reason": "No company news found today: the latest filings date from its Q2 results and QIP in mid-November. The 2% fall came on a day Nifty FMCG lost 0.7%.",
    "sentiment": "negative",
    "sources": [
-    {"name": "Fyers (Manorama filings and news)", "url": "https://fyers.in/stocks/manorama-industries-ltd?tabs=documents"},
-    {"name": "Trendlyne (Manorama news)", "url": "https://trendlyne.com/latest-news/only-news/110310/MANORAMA/manorama-industries-ltd"}
+    {
+     "name": "Fyers (Manorama filings and news)",
+     "url": "https://fyers.in/stocks/manorama-industries-ltd?tabs=documents"
+    },
+    {
+     "name": "Trendlyne (Manorama news)",
+     "url": "https://trendlyne.com/latest-news/only-news/110310/MANORAMA/manorama-industries-ltd"
+    }
    ]
   },
   {
-   "match": ["HINDCOPPER"],
+   "match": [
+    "HINDCOPPER"
+   ],
    "theme": "Lags metals, no news",
    "driver": "Company / other",
    "reason": "No company news found today: the 1.1% fall came even as Nifty Metal rose 0.3%. The stock has been weak with copper prices off their September record and trades about 48% below its 52-week high.",
    "sentiment": "negative",
    "sources": [
-    {"name": "Kotak Neo (Hindustan Copper, 3 Dec)", "url": "https://www.kotakneo.com/news/stocks/hindustan-copper-share-price-recovers-after-three-session-losses-remains-46-percent-below-52-week-high/"}
+    {
+     "name": "Kotak Neo (Hindustan Copper, 3 Dec)",
+     "url": "https://www.kotakneo.com/news/stocks/hindustan-copper-share-price-recovers-after-three-session-losses-remains-46-percent-below-52-week-high/"
+    }
    ]
   },
   {
-   "match": ["BLEL"],
+   "match": [
+    "BLEL"
+   ],
    "theme": "Edges up, no news",
    "driver": "Company / other",
    "reason": "No company news found today; the 1.4% rise is small and came alongside a 0.3% gain in Nifty Metal. The stock remains near the lower end of its 52-week range (₹366–548).",
@@ -68,5 +126,95 @@
    "sources": []
   }
  ],
- "news": []
+ "news": [
+  {
+   "date": "2026-12-14",
+   "holding": "Bond fund and rate-sensitive holdings",
+   "match": [
+    "118814",
+    "120313"
+   ],
+   "headline": "November CPI inflation rises to 6.17%, highest since October 2024",
+   "summary": "Provisional MoSPI data released after market hours show retail inflation at 6.17% in November (October 6.09%), the 13th straight monthly rise, with food inflation at 9.04%. It stays above the RBI's 2–6% tolerance band after the 4 December 50 bp repo hike to 6%.",
+   "impact": "negative",
+   "source_name": "Oneindia (CPI November 2026, 14 Dec)",
+   "source_url": "https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html"
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-23",
+   "event": "US PCE inflation (November)",
+   "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
+   "affects": "Silver and gold funds",
+   "source_name": "StockAnalysis (US PCE, October 2026)",
+   "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+  },
+  {
+   "date": "2027-01-15",
+   "event": "December-quarter results season begins (approx.)",
+   "detail": "Companies usually report from mid-January to mid-February; results moved Manorama, Hindustan Copper and KRN this quarter.",
+   "affects": "All 9 stocks",
+   "source_name": "",
+   "source_url": ""
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Next US Federal Reserve decision",
+   "detail": "The Fed meets 26–27 January 2027 (decision early 28 January in India). After the 10 December hike to 4.00–4.25%, its projections point to two or more further hikes in 2027, which has weighed on silver and gold.",
+   "affects": "Silver and gold funds (about 22% of the portfolio), IT holdings",
+   "source_name": "Federal Reserve (FOMC calendar)",
+   "source_url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-02-05",
+   "event": "Next RBI decision after December",
+   "detail": "Meeting runs 3–5 February 2027. The repo rate is now 6% after the 4 December 50 bps hike; the RBI kept its calibrated-tightening stance and said the size and length of the cycle depend on data.",
+   "affects": "Bond fund, rate-sensitive holdings",
+   "source_name": "5paisa",
+   "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+  }
+ ],
+ "outlook": [
+  {
+   "theme": "Silver",
+   "view": "Silver has kept falling since the Fed's 10 December hike to 4.00–4.25% and its signal of two more hikes in 2027: MCX March silver lost about 1.6% on 11 December to ₹1,53,701/kg (roughly −7% on the week) and another 1.6% on 14 December to about ₹1,51,200/kg, with a firm dollar and rate-hike worries cited; MCX gold fell 0.9% to about ₹1,26,500/10g.",
+   "watch": "US PCE inflation on 23 December and the Fed's next decision on 27 January.",
+   "tone": "cautious",
+   "source_name": "Kotak Neo (Closing Bell, 14 Dec); Eastern Herald (12 Dec)",
+   "source_url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
+  },
+  {
+   "theme": "Small & mid caps",
+   "view": "They have outperformed large caps this year but lagged the bank-led rally after the RBI hike on 4 December (Midcap 100 −0.47%, Smallcap 100 −0.29%), and tend to fall harder when rates rise or foreign investors sell.",
+   "watch": "Foreign investor flows and the RBI's response to inflation above 6%.",
+   "tone": "mixed",
+   "source_name": "Business Standard market close",
+   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+  },
+  {
+   "theme": "Technology",
+   "view": "IT stocks led the market lower on 10 December (Nifty IT -1.8%) as traders took profits after a roughly 8.8% four-session rally and the Fed's hike revived worries about US client spending and foreign outflows. The early-December rotation into Indian IT had lifted the index to a 10-month high on 7 December.",
+   "watch": "US data and the rupee; December-quarter results from mid-January.",
+   "tone": "mixed",
+   "source_name": "Multibagg (Nifty falls 0.8% after Fed hike, 10 Dec)",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/nifty-fed-hike-market-fall-cmxhg4ew0002628mgrcm8559z"
+  },
+  {
+   "theme": "Copper & metals",
+   "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
+   "watch": "Global copper prices and the dollar.",
+   "tone": "mixed",
+   "source_name": "Business Standard",
+   "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+  },
+  {
+   "theme": "Interest rates",
+   "view": "The RBI raised the repo rate 50 bps to 6% on 4 December, its largest hike in over four years, and kept a calibrated-tightening stance. November CPI, released 14 December, rose further to 6.17% (food 9.04%), the 13th straight monthly rise and still above the 6% upper limit.",
+   "watch": "December CPI in mid-January and the RBI decision on 5 February.",
+   "tone": "cautious",
+   "source_name": "Oneindia (CPI November 2026, 14 Dec)",
+   "source_url": "https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html"
+  }
+ ]
 }

@@ -1,17 +1,17 @@
 [
  {
   "nifty_move_pct": -5,
-  "portfolio_move_pct": -4.05,
-  "impact_inr": -24267
+  "portfolio_move_pct": -4.04,
+  "impact_inr": -24095
  },
  {
   "nifty_move_pct": -10,
-  "portfolio_move_pct": -8.11,
-  "impact_inr": -48534
+  "portfolio_move_pct": -8.07,
+  "impact_inr": -48190
  },
  {
   "nifty_move_pct": -20,
-  "portfolio_move_pct": -16.22,
-  "impact_inr": -97067
+  "portfolio_move_pct": -16.15,
+  "impact_inr": -96379
  }
 ]
