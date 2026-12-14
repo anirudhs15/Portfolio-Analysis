@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-14",
+ "market_wrap": {
+  "text": "A close report was not yet published at run time, so this is from the day's own numbers: the Nifty ended almost flat (+0.04% to about 25,932) after an early move above 26,000 faded. Investors were cautious ahead of India's November CPI data due after the session, with oil edging up; Nifty IT (-0.74%) and FMCG (-0.71%) lagged while Nifty Metal rose 0.3%.",
+  "source_name": "",
+  "source_url": ""
+ },
+ "reasons": [
+  {
+   "match": ["SILVERBEES", "GOLDBEES"],
+   "theme": "Bullion slides on hawkish Fed",
+   "driver": "Commodity",
+   "reason": "Gold and silver extended last week's fall as the US Fed's 25 bp hike and signal of further increases next year, with the dollar holding above 105, kept bullion under pressure; by mid-afternoon MCX silver was down about 1.5% near ₹1,51,400/kg and MCX gold down about 0.9% near ₹1,26,600/10g. SILVERBEES fell 1.9% and GOLDBEES 1.1%.",
+   "sentiment": "negative",
+   "sources": [
+    {"name": "Upstox (gold & silver tracker, 14 Dec)", "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-14-mcx-gold-silver-prices-in-focus-ahead-of-india-s-cpi-inflation-data-comex-gold-silver-jewellery-stocks-today/article-204965/"},
+    {"name": "Business Today (gold, silver under pressure, 14 Dec)", "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-prices-under-pressure-feds-hawkish-signals-keep-investors-cautious-key-levels-to-watch-573030-2026-12-14"}
+   ]
+  },
+  {
+   "match": ["KFINTECH"],
+   "theme": "Gains against a weak IT sector, no news",
+   "driver": "Company / other",
+   "reason": "No company news found today: there was no new filing or report explaining the 2.9% rise, which came even as Nifty IT (its comparison sector) fell 0.7%. The stock had rallied in late November after its Q2 results and remains below its 52-week high of ₹1,115.80.",
+   "sentiment": "positive",
+   "sources": [
+    {"name": "MarketsMojo (KFin weekly rally, 28 Nov)", "url": "https://www.marketsmojo.com/news/stocks-in-action/kfin-technologies-gains-576-3-key-factors-driving-the-weeks-rally-4277292"}
+   ]
+  },
+  {
+   "match": ["KRN"],
+   "theme": "Rebounds, no news",
+   "driver": "Company / other",
+   "reason": "No company news found today: the latest items are an investor meet filing around 9 Dec and Q2 results on 29 Oct. Small caps were slightly firmer through the morning, but the 2.3% gain is mostly stock-specific.",
+   "sentiment": "positive",
+   "sources": [
+    {"name": "Fyers (KRN filings and news)", "url": "https://fyers.in/stocks/krn-heat-exchanger-and-refrigeration-ltd?tabs=documents"},
+    {"name": "Business Standard (market live, 14 Dec)", "url": "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html"}
+   ]
+  },
+  {
+   "match": ["MANORAMA"],
+   "theme": "Slips with FMCG, no news",
+   "driver": "Company / other",
+   "reason": "No company news found today: the latest filings date from its Q2 results and QIP in mid-November. The 2% fall came on a day Nifty FMCG lost 0.7%.",
+   "sentiment": "negative",
+   "sources": [
+    {"name": "Fyers (Manorama filings and news)", "url": "https://fyers.in/stocks/manorama-industries-ltd?tabs=documents"},
+    {"name": "Trendlyne (Manorama news)", "url": "https://trendlyne.com/latest-news/only-news/110310/MANORAMA/manorama-industries-ltd"}
+   ]
+  },
+  {
+   "match": ["HINDCOPPER"],
+   "theme": "Lags metals, no news",
+   "driver": "Company / other",
+   "reason": "No company news found today: the 1.1% fall came even as Nifty Metal rose 0.3%. The stock has been weak with copper prices off their September record and trades about 48% below its 52-week high.",
+   "sentiment": "negative",
+   "sources": [
+    {"name": "Kotak Neo (Hindustan Copper, 3 Dec)", "url": "https://www.kotakneo.com/news/stocks/hindustan-copper-share-price-recovers-after-three-session-losses-remains-46-percent-below-52-week-high/"}
+   ]
+  },
+  {
+   "match": ["BLEL"],
+   "theme": "Edges up, no news",
+   "driver": "Company / other",
+   "reason": "No company news found today; the 1.4% rise is small and came alongside a 0.3% gain in Nifty Metal. The stock remains near the lower end of its 52-week range (₹366–548).",
+   "sentiment": "positive",
+   "sources": []
+  }
+ ],
+ "news": []
+}

@@ -2,31 +2,31 @@
  {
   "symbol": "^CNXFMCG",
   "name": "Nifty FMCG",
-  "close": 49150.25,
-  "day_pct": 0.24
+  "close": 48800.55,
+  "day_pct": -0.71
  },
  {
   "symbol": "^CNXIT",
   "name": "Nifty IT",
-  "close": 34191.6,
-  "day_pct": -0.88
+  "close": 33937.5,
+  "day_pct": -0.74
  },
  {
   "symbol": "^CNXMETAL",
   "name": "Nifty Metal",
-  "close": 11642.25,
-  "day_pct": -0.87
+  "close": 11676.6,
+  "day_pct": 0.29
  },
  {
   "symbol": "^CRSLDX",
   "name": "Nifty 500",
-  "close": 24227.25,
-  "day_pct": 0.48
+  "close": 24223.1,
+  "day_pct": -0.02
  },
  {
   "symbol": "^NSEI",
   "name": "Nifty 50",
-  "close": 25921.8,
-  "day_pct": 0.79
+  "close": 25931.5,
+  "day_pct": 0.04
  }
 ]

@@ -1,5 +1,5 @@
 [
  {
-  "item": "All sources loaded normally."
+  "item": "Groww holdings fetch failed, using last known holdings: Could not get a Groww access token: Authorisation failed. Your API token does not have the required permissions."
  }
 ]
