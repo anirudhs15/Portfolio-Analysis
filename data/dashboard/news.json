@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-15",
+  "holding": "Hindustan Copper",
+  "headline": "Copper falls to its lowest in a year",
+  "summary": "LME copper touched $11,490.50 a tonne on 15 December, more than 20% below its September record of $14,694, on a tech sell-off, expected US rate hikes and a strong dollar. Lower copper prices reduce what Hindustan Copper earns.",
+  "impact": "negative",
+  "source_name": "The National (copper, 15 Dec)",
+  "source_url": "https://www.thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh/",
+  "isins": "INE531E01026",
+  "scope": "holding"
+ },
+ {
+  "date": "2026-12-15",
+  "holding": "Market-wide",
+  "headline": "India and US announce interim trade agreement",
+  "summary": "The deal proposes a 17% US tariff on eligible Indian goods and exempts over 1,850 product categories from additional tariffs. Pharma, auto parts, textiles and engineering are among likely gainers; the final text is yet to be signed.",
+  "impact": "positive",
+  "source_name": "Mint (India-US trade deal, 15 Dec)",
+  "source_url": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-30-stocks-in-focus-as-15-sectors-eye-export-gains-from-lower-tariffs-who-benefits-experts-weigh-in-11797325598132.html",
+  "isins": "INF204K01XI3,INF204K01K15,INF247L01445,INF179K01XQ0,INF205K013T3,INF194KB1AL4",
+  "scope": "holding"
+ },
+ {
+  "date": "2026-12-14",
+  "holding": "Happiest Minds Technologies",
+  "headline": "ITC Infotech completes purchase of first 11% stake in Happiest Minds",
+  "summary": "The promoter group sold 1.675 crore shares (11%) to ITC Infotech on 14 December, the first of two tranches under the August agreement. The second tranche and the planned merger into ITC Infotech are still to come.",
+  "impact": "positive",
+  "source_name": "Happiest Minds BSE filing (14 Dec)",
+  "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0c174999-26b2-4f7c-bff8-f0061a923766.pdf",
+  "isins": "INE419U01012",
+  "scope": "holding"
+ },
+ {
   "date": "2026-12-14",
   "holding": "Bond fund and rate-sensitive holdings",
   "headline": "November CPI inflation rises to 6.17%, highest since October 2024",
@@ -8,17 +41,6 @@
   "source_name": "Oneindia (CPI November 2026, 14 Dec)",
   "source_url": "https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html",
   "isins": "INF204K01C15,INF109K01W82",
-  "scope": "holding"
- },
- {
-  "date": "2026-12-08",
-  "holding": "Kronox Lab Sciences",
-  "headline": "Kronox Q2 FY27: revenue +5%, profit −3.6%; new owner plans 40–50% capacity add",
-  "summary": "Standalone revenue rose 5.1% to ₹26.83 crore and net profit fell 3.6% to ₹6.44 crore year on year. Parent Indo Borax says its newly acquired Axiom Chemicals site could add about 40–50% of Kronox's current capacity within three to six months (budget about ₹25 crore), as Kronox's three plants are sold out; a larger Dahej project (about ₹110 crore) would take 18–24 months once started.",
-  "impact": "mixed",
-  "source_name": "Arthneeti; Multibagg (Indo Borax concall)",
-  "source_url": "https://www.multibagg.ai/market-pulse/articles/indo-borax-targets-kronox-capacity-concall-cmxem9ik0000t2imqn7x6m4j1",
-  "isins": "INE0ATZ01017",
   "scope": "holding"
  }
 ]

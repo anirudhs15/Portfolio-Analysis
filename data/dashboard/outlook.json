@@ -1,11 +1,11 @@
 [
  {
   "theme": "Silver",
-  "view": "Silver has kept falling since the Fed's 10 December hike to 4.00–4.25% and its signal of two more hikes in 2027: MCX March silver lost about 1.6% on 11 December to ₹1,53,701/kg (roughly −7% on the week) and another 1.6% on 14 December to about ₹1,51,200/kg, with a firm dollar and rate-hike worries cited; MCX gold fell 0.9% to about ₹1,26,500/10g.",
+  "view": "Silver has fallen about 65% from January's record as the Fed raised rates to 4.00–4.25% and signalled more hikes, the dollar strengthened and solar makers used less of the metal. International silver fell about 4% on 14 December, then recovered part of it on 15 December (MCX March silver up about 1.5% at ₹1,50,586/kg).",
   "watch": "US PCE inflation on 23 December and the Fed's next decision on 27 January.",
   "tone": "cautious",
-  "source_name": "Kotak Neo (Closing Bell, 14 Dec); Eastern Herald (12 Dec)",
-  "source_url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
+  "source_name": "DSIJ (silver, 15 Dec); Kotak Neo (Closing Bell, 15 Dec)",
+  "source_url": "https://insights.dsij.in/dsijarticledetail/silver-price-today-silver-trades-below-rs-15-lakh-per-kg-60988"
  },
  {
   "theme": "Small & mid caps",
@@ -25,11 +25,11 @@
  },
  {
   "theme": "Copper & metals",
-  "view": "Record copper prices drove Hindustan Copper's profit surge, but copper has since slipped to a five-month low on a strong dollar and weak China data, dragging metal stocks.",
-  "watch": "Global copper prices and the dollar.",
-  "tone": "mixed",
-  "source_name": "Business Standard",
-  "source_url": "https://www.business-standard.com/markets/news/hindustan-copper-shares-fall-3-as-copper-prices-hit-5-month-low-126111800284_1.html"
+  "view": "Copper hit a one-year low on 15 December (LME $11,490.50 a tonne), more than 20% below September's record, on US rate-hike fears, a strong dollar, rising Chinese stocks and a tech sell-off. That removes much of the price support behind Hindustan Copper's September-quarter profit surge.",
+  "watch": "Global copper prices, the dollar and planned output cuts by Chinese smelters.",
+  "tone": "cautious",
+  "source_name": "The National (copper, 15 Dec); Mining.com (14 Dec)",
+  "source_url": "https://www.thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh/"
  },
  {
   "theme": "Interest rates",

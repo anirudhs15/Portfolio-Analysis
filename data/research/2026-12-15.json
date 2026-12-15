@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-15",
+ "market_wrap": {
+  "text": "The Nifty slipped 0.12% to 25,900.60 and the Sensex 0.17% to 84,459.91, as profit booking, a stronger dollar (index near 106) and weak Asian markets outweighed news that India and the US had concluded an interim trade deal. Pharma and auto stocks gained while capital market, media, oil & gas and bank shares fell; midcaps were flat (+0.01%) and smallcaps slipped 0.05%.",
+  "source_name": "Upstox (markets wrap, 15 Dec); Kotak Neo (Closing Bell, 15 Dec)",
+  "source_url": "https://upstox.com/news/market-news/stocks/markets-wrap-dec-15-nifty-50-sensex-end-flat-despite-buying-cues-in-pharma-auto-stocks-after-us-india-interim-trade-deal/article-205078/"
+ },
+ "reasons": [
+  {
+   "match": [
+    "VIKRAMSOLR"
+   ],
+   "theme": "Jumps against a weak solar pack, no news",
+   "driver": "Company / other",
+   "reason": "No company news found today that explains the 4.6% rise. Most solar peers fell (Waaree −1.2%, Premier −1.1%), and the India-US trade deal does not ease US barriers on Indian solar exports, so the move looks specific to this stock.",
+   "sentiment": "positive",
+   "sources": [
+    {
+     "name": "Saur Energy (green stocks, 15 Dec)",
+     "url": "https://www.saurenergy.com/solar-energy-news/indian-green-stocks-dec-15-trade-deal-fails-to-enthuse-markets-but-christmas-beckons-12911556"
+    }
+   ]
+  },
+  {
+   "match": [
+    "KFINTECH"
+   ],
+   "theme": "Gives back Monday's tax-hope rally",
+   "driver": "Sector",
+   "reason": "No company news found today. Capital market stocks fell as a group (Nifty Capital Markets −1.8%), a day after they rallied on reports the Budget may scrap long-term capital gains tax; the 3.1% fall reverses KFin's 2.9% gain on Monday.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Upstox (markets wrap, 15 Dec)",
+     "url": "https://upstox.com/news/market-news/stocks/markets-wrap-dec-15-nifty-50-sensex-end-flat-despite-buying-cues-in-pharma-auto-stocks-after-us-india-interim-trade-deal/article-205078/"
+    },
+    {
+     "name": "Business Standard (capital market stocks, 15 Dec)",
+     "url": "https://www.business-standard.com/markets/news/angel-one-motilal-oswal-kfin-technologies-rally-up-to-50-in-dec-quarter-what-charts-say-126121500269_1.html"
+    },
+    {
+     "name": "Business Today (14 Dec)",
+     "url": "https://www.businesstoday.in/markets/stocks/story/union-budget-buzz-angel-one-bse-cams-cdsl-shares-rise-up-to-7-heres-what-triggered-the-rally-573162-2026-12-14"
+    }
+   ]
+  },
+  {
+   "match": [
+    "HINDCOPPER"
+   ],
+   "theme": "Copper at a one-year low",
+   "driver": "Commodity",
+   "reason": "LME copper touched $11,490.50 a tonne on Tuesday, its lowest in a year and more than 20% below September's record, on a tech sell-off, US rate-hike fears and a strong dollar. No company news was found; the 2.8% fall was much steeper than Nifty Metal's 0.3%.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "The National (copper, 15 Dec)",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh/"
+    }
+   ]
+  },
+  {
+   "match": [
+    "BLEL"
+   ],
+   "theme": "Small slip, no news",
+   "driver": "Company / other",
+   "reason": "No price-moving company news found today: the only filing, made after the close, re-submitted an earlier investor-meeting notice that had not shown on the BSE site. The 1.1% fall is small for this newly listed stock.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "ScanX (BLEL filing, 15 Dec)",
+     "url": "https://scanx.trade/stock-market-news/companies/behari-lal-engineering-resubmits-analyst-meeting-intimation-bse/58881315"
+    }
+   ]
+  },
+  {
+   "match": [
+    "150615",
+    "149760",
+    "150737"
+   ],
+   "theme": "Silver funds: Monday's NAV catches the drop",
+   "driver": "Commodity",
+   "reason": "These fund-of-funds show the 14 December NAV (today's AMFI NAVs were not out when this was updated), so the 1.8–1.9% fall is Monday's, when international silver dropped about 4% on rising US rates and a strong dollar. Silver recovered part of that today: MCX March silver was up about 1.5% at ₹1,50,586/kg in the afternoon.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "DSIJ (silver, 15 Dec)",
+     "url": "https://insights.dsij.in/dsijarticledetail/silver-price-today-silver-trades-below-rs-15-lakh-per-kg-60988"
+    },
+    {
+     "name": "Kotak Neo (Closing Bell, 15 Dec)",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/"
+    }
+   ]
+  },
+  {
+   "match": [
+    "SILVERBEES"
+   ],
+   "theme": "Silver steadies after Monday's slide",
+   "driver": "Commodity",
+   "reason": "MCX silver was up about 1.5% at ₹1,50,586/kg in the afternoon, recovering part of Monday's drop. The ETF still closed 0.6% lower, probably because some of Monday's fall came after the stock market had shut.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Kotak Neo (Closing Bell, 15 Dec)",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/"
+    },
+    {
+     "name": "DSIJ (silver, 15 Dec)",
+     "url": "https://insights.dsij.in/dsijarticledetail/silver-price-today-silver-trades-below-rs-15-lakh-per-kg-60988"
+    }
+   ]
+  },
+  {
+   "match": [
+    "GOLDBEES"
+   ],
+   "theme": "Gold edges up",
+   "driver": "Commodity",
+   "reason": "MCX February gold was up about 0.7% at ₹1,26,619/10g in the afternoon as bullion recovered part of Monday's near-2% fall.",
+   "sentiment": "positive",
+   "sources": [
+    {
+     "name": "Kotak Neo (Closing Bell, 15 Dec)",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/"
+    },
+    {
+     "name": "The National (copper, 15 Dec)",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh/"
+    }
+   ]
+  },
+  {
+   "match": [
+    "HAPPSTMNDS"
+   ],
+   "theme": "ITC Infotech now owns 11%",
+   "driver": "Company news",
+   "reason": "ITC Infotech completed its purchase of a first 11% stake from the promoter group on Monday evening. The stock slipped 0.9% on a day when Nifty IT fell 0.2%; no other trigger was found.",
+   "sentiment": "neutral",
+   "sources": [
+    {
+     "name": "Happiest Minds BSE filing (14 Dec)",
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0c174999-26b2-4f7c-bff8-f0061a923766.pdf"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-14",
+   "holding": "Happiest Minds Technologies",
+   "match": [
+    "HAPPSTMNDS"
+   ],
+   "headline": "ITC Infotech completes purchase of first 11% stake in Happiest Minds",
+   "summary": "The promoter group sold 1.675 crore shares (11%) to ITC Infotech on 14 December, the first of two tranches under the August agreement. The second tranche and the planned merger into ITC Infotech are still to come.",
+   "impact": "positive",
+   "source_name": "Happiest Minds BSE filing (14 Dec)",
+   "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0c174999-26b2-4f7c-bff8-f0061a923766.pdf"
+  },
+  {
+   "date": "2026-12-15",
+   "holding": "Hindustan Copper",
+   "match": [
+    "HINDCOPPER"
+   ],
+   "headline": "Copper falls to its lowest in a year",
+   "summary": "LME copper touched $11,490.50 a tonne on 15 December, more than 20% below its September record of $14,694, on a tech sell-off, expected US rate hikes and a strong dollar. Lower copper prices reduce what Hindustan Copper earns.",
+   "impact": "negative",
+   "source_name": "The National (copper, 15 Dec)",
+   "source_url": "https://www.thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh/"
+  },
+  {
+   "date": "2026-12-15",
+   "holding": "Market-wide",
+   "match": [
+    "118632",
+    "118989",
+    "118778",
+    "127042",
+    "145137",
+    "147946"
+   ],
+   "headline": "India and US announce interim trade agreement",
+   "summary": "The deal proposes a 17% US tariff on eligible Indian goods and exempts over 1,850 product categories from additional tariffs. Pharma, auto parts, textiles and engineering are among likely gainers; the final text is yet to be signed.",
+   "impact": "positive",
+   "source_name": "Mint (India-US trade deal, 15 Dec)",
+   "source_url": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-30-stocks-in-focus-as-15-sectors-eye-export-gains-from-lower-tariffs-who-benefits-experts-weigh-in-11797325598132.html"
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-23",
+   "event": "US PCE inflation (November)",
+   "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
+   "affects": "Silver and gold funds",
+   "source_name": "StockAnalysis (US PCE, October 2026)",
+   "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+  },
+  {
+   "date": "2027-01-15",
+   "event": "December-quarter results season begins (approx.)",
+   "detail": "Companies usually report from mid-January to mid-February; results moved Manorama, Hindustan Copper and KRN this quarter.",
+   "affects": "All 9 stocks",
+   "source_name": "",
+   "source_url": ""
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Next US Federal Reserve decision",
+   "detail": "The Fed meets 26–27 January 2027 (decision early 28 January in India). After the 10 December hike to 4.00–4.25%, its projections point to two or more further hikes in 2027, which has weighed on silver and gold.",
+   "affects": "Silver and gold funds (about 22% of the portfolio), IT holdings",
+   "source_name": "Federal Reserve (FOMC calendar)",
+   "source_url": "https://federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-02-01",
+   "event": "Union Budget 2027-28 (expected)",
+   "detail": "Expected at 11 am on 1 February; the official schedule is yet to be announced. Reports that long-term capital gains tax on equities could be scrapped have moved capital market stocks, but nothing is confirmed.",
+   "affects": "KFin Technologies, equity funds and stocks",
+   "source_name": "Economic Times (10 Dec)",
+   "source_url": "https://economictimes.indiatimes.com/news/budget-faqs/union-budget-2027-28-date-and-time-when-will-the-finance-minister-present-the-budget-key-details-to-know/articleshow/136633052.cms"
+  },
+  {
+   "date": "2027-02-05",
+   "event": "Next RBI decision after December",
+   "detail": "Meeting runs 3–5 February 2027. The repo rate is now 6% after the 4 December 50 bps hike; the RBI kept its calibrated-tightening stance and said the size and length of the cycle depend on data.",
+   "affects": "Bond fund, rate-sensitive holdings",
+   "source_name": "5paisa",
+   "source_url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"
+  }
+ ],
+ "outlook": [
+  {
+   "theme": "Silver",
+   "view": "Silver has fallen about 65% from January's record as the Fed raised rates to 4.00–4.25% and signalled more hikes, the dollar strengthened and solar makers used less of the metal. International silver fell about 4% on 14 December, then recovered part of it on 15 December (MCX March silver up about 1.5% at ₹1,50,586/kg).",
+   "watch": "US PCE inflation on 23 December and the Fed's next decision on 27 January.",
+   "tone": "cautious",
+   "source_name": "DSIJ (silver, 15 Dec); Kotak Neo (Closing Bell, 15 Dec)",
+   "source_url": "https://insights.dsij.in/dsijarticledetail/silver-price-today-silver-trades-below-rs-15-lakh-per-kg-60988"
+  },
+  {
+   "theme": "Small & mid caps",
+   "view": "They have outperformed large caps this year but lagged the bank-led rally after the RBI hike on 4 December (Midcap 100 −0.47%, Smallcap 100 −0.29%), and tend to fall harder when rates rise or foreign investors sell.",
+   "watch": "Foreign investor flows and the RBI's response to inflation above 6%.",
+   "tone": "mixed",
+   "source_name": "Business Standard market close",
+   "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
+  },
+  {
+   "theme": "Technology",
+   "view": "IT stocks led the market lower on 10 December (Nifty IT -1.8%) as traders took profits after a roughly 8.8% four-session rally and the Fed's hike revived worries about US client spending and foreign outflows. The early-December rotation into Indian IT had lifted the index to a 10-month high on 7 December.",
+   "watch": "US data and the rupee; December-quarter results from mid-January.",
+   "tone": "mixed",
+   "source_name": "Multibagg (Nifty falls 0.8% after Fed hike, 10 Dec)",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/nifty-fed-hike-market-fall-cmxhg4ew0002628mgrcm8559z"
+  },
+  {
+   "theme": "Copper & metals",
+   "view": "Copper hit a one-year low on 15 December (LME $11,490.50 a tonne), more than 20% below September's record, on US rate-hike fears, a strong dollar, rising Chinese stocks and a tech sell-off. That removes much of the price support behind Hindustan Copper's September-quarter profit surge.",
+   "watch": "Global copper prices, the dollar and planned output cuts by Chinese smelters.",
+   "tone": "cautious",
+   "source_name": "The National (copper, 15 Dec); Mining.com (14 Dec)",
+   "source_url": "https://www.thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh/"
+  },
+  {
+   "theme": "Interest rates",
+   "view": "The RBI raised the repo rate 50 bps to 6% on 4 December, its largest hike in over four years, and kept a calibrated-tightening stance. November CPI, released 14 December, rose further to 6.17% (food 9.04%), the 13th straight monthly rise and still above the 6% upper limit.",
+   "watch": "December CPI in mid-January and the RBI decision on 5 February.",
+   "tone": "cautious",
+   "source_name": "Oneindia (CPI November 2026, 14 Dec)",
+   "source_url": "https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html"
+  }
+ ]
+}
