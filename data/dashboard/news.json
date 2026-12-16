@@ -14,11 +14,22 @@
   "date": "2026-12-16",
   "holding": "Silver and gold funds",
   "headline": "Gold and silver fall as the dollar firms and US hike bets grow",
-  "summary": "US core producer prices rose 0.4% in November against 0.2% expected, and markets put about an 83% chance on another Fed hike in January. MCX silver fell about 2.3% and gold about 1.2% by mid-afternoon.",
+  "summary": "US core producer prices rose 0.4% in November against 0.2% expected, and markets put over an 80% chance on another Fed hike in January. MCX silver was down about 2% and gold about 1.2% during the day.",
   "impact": "negative",
   "source_name": "Moneycontrol (gold and silver, 16 Dec)",
   "source_url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14104932.html",
   "isins": "INF846K015J4,INF204KC1378,INF179KC1DU7,INF204KC1402,INF204KB17I5",
+  "scope": "holding"
+ },
+ {
+  "date": "2026-12-16",
+  "holding": "Market-wide",
+  "headline": "Foreign investors were net buyers even as the market fell",
+  "summary": "Provisional exchange data shows foreign investors bought a net ₹1,984 crore of Indian shares on 16 December, while domestic institutions sold a net ₹426 crore.",
+  "impact": "positive",
+  "source_name": "Market Dekho (FII/DII data, 16 Dec)",
+  "source_url": "https://market-dekho.com/fii-dii-data",
+  "isins": "INF204K01XI3,INF204K01K15,INF247L01445,INF179K01XQ0,INF205K013T3,INF194KB1AL4",
   "scope": "holding"
  },
  {

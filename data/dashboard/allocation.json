@@ -2,85 +2,85 @@
  {
   "dimension": "Asset class",
   "name": "Equity",
-  "value": 415758.43,
-  "pct": 70.08
+  "value": 415556.65,
+  "pct": 70.13
  },
  {
   "dimension": "Asset class",
   "name": "Gold & Silver",
-  "value": 126252.44,
-  "pct": 21.28
+  "value": 125768.31,
+  "pct": 21.22
  },
  {
   "dimension": "Asset class",
   "name": "Debt",
-  "value": 29641.25,
+  "value": 29652.38,
   "pct": 5.0
  },
  {
   "dimension": "Asset class",
   "name": "Hybrid",
-  "value": 21609.35,
+  "value": 21598.53,
   "pct": 3.64
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Small",
-  "value": 144958.88,
-  "pct": 34.87
+  "value": 144874.3,
+  "pct": 34.86
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Mid",
-  "value": 106553.53,
+  "value": 106494.25,
   "pct": 25.63
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Thematic / other",
-  "value": 97325.23,
+  "value": 97274.85,
   "pct": 23.41
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Large",
-  "value": 66920.79,
+  "value": 66913.26,
   "pct": 16.1
  },
  {
   "dimension": "Category",
   "name": "Silver",
-  "value": 109772.49,
-  "pct": 18.5
+  "value": 109288.35,
+  "pct": 18.44
  },
  {
   "dimension": "Category",
   "name": "Small Cap",
-  "value": 106898.67,
-  "pct": 18.02
+  "value": 106814.08,
+  "pct": 18.03
  },
  {
   "dimension": "Category",
   "name": "Mid Cap",
-  "value": 100535.13,
-  "pct": 16.95
+  "value": 100475.85,
+  "pct": 16.96
  },
  {
   "dimension": "Category",
   "name": "Sector / thematic",
-  "value": 89470.12,
-  "pct": 15.08
+  "value": 89420.17,
+  "pct": 15.09
  },
  {
   "dimension": "Category",
   "name": "Large Cap",
-  "value": 66920.79,
-  "pct": 11.28
+  "value": 66913.26,
+  "pct": 11.29
  },
  {
   "dimension": "Category",
   "name": "Corporate Bond",
-  "value": 29641.25,
+  "value": 29652.38,
   "pct": 5.0
  },
  {
@@ -92,7 +92,7 @@
  {
   "dimension": "Category",
   "name": "Arbitrage (hybrid)",
-  "value": 21609.35,
+  "value": 21598.53,
   "pct": 3.64
  },
  {
@@ -116,7 +116,7 @@
  {
   "dimension": "Category",
   "name": "Other ETFs",
-  "value": 92.11,
+  "value": 91.68,
   "pct": 0.02
  }
 ]

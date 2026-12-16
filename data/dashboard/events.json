@@ -1,11 +1,27 @@
 [
  {
+  "date": "2026-12-18",
+  "event": "RBI policy meeting minutes",
+  "detail": "Minutes of the meeting that ended 4 December, when the RBI raised the repo rate 50 bps to 6%. They may show how members see further hikes.",
+  "affects": "Bond fund, rate-sensitive holdings",
+  "source_name": "Paterson Capital (week ahead, 13 Dec)",
+  "source_url": "https://patersoncapital.com/nine-ipos-rbi-minutes-and-inflation-data-to-drive-markets/"
+ },
+ {
   "date": "2026-12-23",
   "event": "US PCE inflation (November)",
   "detail": "Next reading of the Fed's preferred gauge, due after the December Fed meeting.",
   "affects": "Silver and gold funds",
   "source_name": "StockAnalysis (US PCE, October 2026)",
   "source_url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+ },
+ {
+  "date": "2027-01-12",
+  "event": "India CPI inflation (December)",
+  "detail": "Due at 4 pm. November's reading was 6.17%, above the RBI's 6% upper limit, and this is the last one before the February rate decision.",
+  "affects": "Bond fund, equity funds and stocks",
+  "source_name": "India Inflation (release calendar)",
+  "source_url": "https://indiainflation.com/release-calendar"
  },
  {
   "date": "2027-01-15",
