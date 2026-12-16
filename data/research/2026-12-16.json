@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-16",
+ "market_wrap": {
+  "text": "The Nifty fell 0.96% to 25,652.20 and the Sensex 1.10% to 83,530.66, as weak global markets, fears of more US rate hikes and high domestic inflation hit bank and IT stocks. PSU banks (−3.4%) and IT (−2.7%) fell most and FMCG was the only sector to gain; midcaps and smallcaps lost about 0.7% each.",
+  "source_name": "Moneycontrol (Closing Bell, 16 Dec); NDTV Profit (why markets fell, 16 Dec)",
+  "source_url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-16-12-2026-alpha-liveblog-14104840.html"
+ },
+ "reasons": [
+  {
+   "match": [
+    "KRONOX"
+   ],
+   "theme": "Falls much more than the market, no fresh news",
+   "driver": "Company / other",
+   "reason": "No company news found today that explains the 4.3% fall, which was far steeper than the market's. The latest filing is from Monday: the NSE asked the company to clarify its September-quarter results under its disclosure rules, and no reply was found; a link to today's fall is not confirmed.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "BazaarWatch (NSE notice on Kronox, 14 Dec)",
+     "url": "https://bazaarwatch.com/announcement/381147/kronox-lab-sciences-limited-clarification-financial-results"
+    }
+   ]
+  },
+  {
+   "match": [
+    "MANORAMA"
+   ],
+   "theme": "Slips with the market",
+   "driver": "Market",
+   "reason": "No price-moving company news found today; the only recent filing is a routine notice of an investor plant visit on 18 December. The 1.5% fall is roughly what the weak market would explain.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "ScanX (Manorama plant visit, 15 Dec)",
+     "url": "https://scanx.trade/stock-market-news/companies/manorama-industries-schedules-investor-plant-visit-december-18/58888274"
+    },
+    {
+     "name": "Moneycontrol (Closing Bell, 16 Dec)",
+     "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-16-12-2026-alpha-liveblog-14104840.html"
+    }
+   ]
+  },
+  {
+   "match": [
+    "VIKRAMSOLR"
+   ],
+   "theme": "Gives back part of Tuesday's jump",
+   "driver": "Market",
+   "reason": "No company news found today. The 2.0% fall came in a weak market and gives back part of Tuesday's 4.6% rise, which also had no clear trigger.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Saur Energy (green stocks, 15 Dec)",
+     "url": "https://www.saurenergy.com/solar-energy-news/indian-green-stocks-dec-15-trade-deal-fails-to-enthuse-markets-but-christmas-beckons-12911556"
+    },
+    {
+     "name": "Moneycontrol (Closing Bell, 16 Dec)",
+     "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-16-12-2026-alpha-liveblog-14104840.html"
+    }
+   ]
+  },
+  {
+   "match": [
+    "SILVERBEES"
+   ],
+   "theme": "Silver gives back Tuesday's gains",
+   "driver": "Commodity",
+   "reason": "MCX March silver was down about 2.3% at ₹1,48,700/kg in the afternoon as the dollar firmed and firm US core producer prices kept bets on more Fed hikes alive.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Moneycontrol (gold and silver, 16 Dec)",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14104932.html"
+    }
+   ]
+  },
+  {
+   "match": [
+    "GOLDBEES"
+   ],
+   "theme": "Gold falls on a stronger dollar",
+   "driver": "Commodity",
+   "reason": "MCX February gold was down about 1.2% at ₹1,25,575/10g in the afternoon, pressured by a dollar index near a 21-month high and expectations of another US rate hike in January.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Moneycontrol (gold and silver, 16 Dec)",
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14104932.html"
+    }
+   ]
+  },
+  {
+   "match": [
+    "HINDCOPPER"
+   ],
+   "theme": "Falls even as copper bounces",
+   "driver": "Company / other",
+   "reason": "No company news found today. LME copper was up 1.2% at $11,744 a tonne in the morning after Tuesday's one-year-low close, so the 1.6% fall did not follow the metal and came in a weak market.",
+   "sentiment": "negative",
+   "sources": [
+    {
+     "name": "Moneycontrol/Bloomberg (copper, 16 Dec)",
+     "url": "https://www.moneycontrol.com/news/business/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports-14105028.html"
+    },
+    {
+     "name": "Moneycontrol (Closing Bell, 16 Dec)",
+     "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-16-12-2026-alpha-liveblog-14104840.html"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-16",
+   "holding": "Hindustan Copper",
+   "match": [
+    "HINDCOPPER"
+   ],
+   "headline": "Copper bounces from its one-year low on China supply worries",
+   "summary": "LME copper rose 1.2% to $11,744 a tonne on Wednesday morning after Tuesday's close of $11,601.50, the lowest since December 2025. Shipping delays to China and a temporary Congo export curb on 45 producers helped, while AI-spending and US rate worries remain.",
+   "impact": "positive",
+   "source_name": "Moneycontrol/Bloomberg (copper, 16 Dec)",
+   "source_url": "https://www.moneycontrol.com/news/business/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports-14105028.html"
+  },
+  {
+   "date": "2026-12-14",
+   "holding": "Kronox Lab Sciences",
+   "match": [
+    "KRONOX"
+   ],
+   "headline": "NSE asks Kronox to clarify its September-quarter results",
+   "summary": "The exchange sought a clarification on 14 December about the results filing under SEBI's Regulation 33. The notice does not spell out the issue, and the company's response was awaited.",
+   "impact": "neutral",
+   "source_name": "BazaarWatch (NSE notice on Kronox, 14 Dec)",
+   "source_url": "https://bazaarwatch.com/announcement/381147/kronox-lab-sciences-limited-clarification-financial-results"
+  },
+  {
+   "date": "2026-12-16",
+   "holding": "Silver and gold funds",
+   "match": [
+    "SILVERBEES",
+    "GOLDBEES",
+    "150615",
+    "149760",
+    "150737"
+   ],
+   "headline": "Gold and silver fall as the dollar firms and US hike bets grow",
+   "summary": "US core producer prices rose 0.4% in November against 0.2% expected, and markets put about an 83% chance on another Fed hike in January. MCX silver fell about 2.3% and gold about 1.2% by mid-afternoon.",
+   "impact": "negative",
+   "source_name": "Moneycontrol (gold and silver, 16 Dec)",
+   "source_url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14104932.html"
+  }
+ ]
+}

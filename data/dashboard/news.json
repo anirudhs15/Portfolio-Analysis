@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-16",
+  "holding": "Hindustan Copper",
+  "headline": "Copper bounces from its one-year low on China supply worries",
+  "summary": "LME copper rose 1.2% to $11,744 a tonne on Wednesday morning after Tuesday's close of $11,601.50, the lowest since December 2025. Shipping delays to China and a temporary Congo export curb on 45 producers helped, while AI-spending and US rate worries remain.",
+  "impact": "positive",
+  "source_name": "Moneycontrol/Bloomberg (copper, 16 Dec)",
+  "source_url": "https://www.moneycontrol.com/news/business/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports-14105028.html",
+  "isins": "INE531E01026",
+  "scope": "holding"
+ },
+ {
+  "date": "2026-12-16",
+  "holding": "Silver and gold funds",
+  "headline": "Gold and silver fall as the dollar firms and US hike bets grow",
+  "summary": "US core producer prices rose 0.4% in November against 0.2% expected, and markets put about an 83% chance on another Fed hike in January. MCX silver fell about 2.3% and gold about 1.2% by mid-afternoon.",
+  "impact": "negative",
+  "source_name": "Moneycontrol (gold and silver, 16 Dec)",
+  "source_url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14104932.html",
+  "isins": "INF846K015J4,INF204KC1378,INF179KC1DU7,INF204KC1402,INF204KB17I5",
+  "scope": "holding"
+ },
+ {
   "date": "2026-12-15",
   "holding": "Hindustan Copper",
   "headline": "Copper falls to its lowest in a year",
@@ -23,6 +45,17 @@
  },
  {
   "date": "2026-12-14",
+  "holding": "Kronox Lab Sciences",
+  "headline": "NSE asks Kronox to clarify its September-quarter results",
+  "summary": "The exchange sought a clarification on 14 December about the results filing under SEBI's Regulation 33. The notice does not spell out the issue, and the company's response was awaited.",
+  "impact": "neutral",
+  "source_name": "BazaarWatch (NSE notice on Kronox, 14 Dec)",
+  "source_url": "https://bazaarwatch.com/announcement/381147/kronox-lab-sciences-limited-clarification-financial-results",
+  "isins": "INE0ATZ01017",
+  "scope": "holding"
+ },
+ {
+  "date": "2026-12-14",
   "holding": "Happiest Minds Technologies",
   "headline": "ITC Infotech completes purchase of first 11% stake in Happiest Minds",
   "summary": "The promoter group sold 1.675 crore shares (11%) to ITC Infotech on 14 December, the first of two tranches under the August agreement. The second tranche and the planned merger into ITC Infotech are still to come.",
@@ -30,17 +63,6 @@
   "source_name": "Happiest Minds BSE filing (14 Dec)",
   "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0c174999-26b2-4f7c-bff8-f0061a923766.pdf",
   "isins": "INE419U01012",
-  "scope": "holding"
- },
- {
-  "date": "2026-12-14",
-  "holding": "Bond fund and rate-sensitive holdings",
-  "headline": "November CPI inflation rises to 6.17%, highest since October 2024",
-  "summary": "Provisional MoSPI data released after market hours show retail inflation at 6.17% in November (October 6.09%), the 13th straight monthly rise, with food inflation at 9.04%. It stays above the RBI's 2–6% tolerance band after the 4 December 50 bp repo hike to 6%.",
-  "impact": "negative",
-  "source_name": "Oneindia (CPI November 2026, 14 Dec)",
-  "source_url": "https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html",
-  "isins": "INF204K01C15,INF109K01W82",
   "scope": "holding"
  }
 ]

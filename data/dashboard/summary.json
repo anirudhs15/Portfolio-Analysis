@@ -1,18 +1,18 @@
 [
  {
-  "as_of": "2026-12-15",
-  "mode": "night",
-  "generated_at": "2026-12-15T22:06:09+05:30",
-  "total_value": 594430.21,
-  "day_inr": -2410.04,
-  "day_pct": -0.4,
-  "nifty_pct": -0.12,
-  "vs_nifty_pct": -0.28,
+  "as_of": "2026-12-16",
+  "mode": "close",
+  "generated_at": "2026-12-16T15:42:31+05:30",
+  "total_value": 593261.48,
+  "day_inr": -1168.73,
+  "day_pct": -0.2,
+  "nifty_pct": -0.9,
+  "vs_nifty_pct": 0.71,
   "invested": 655740.86,
-  "gain_inr": -61402.76,
-  "gain_pct": -9.36,
+  "gain_inr": -62571.49,
+  "gain_pct": -9.54,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 594338.1,
+  "value_with_cost": 593169.37,
   "no_cost": [
    {
     "name": "CPSE ETF",
@@ -23,14 +23,14 @@
   "stocks_count": 9,
   "funds_count": 15,
   "effective_holdings": 12.6,
-  "top5_pct": 54.2,
-  "volatility_pct": 17.66,
+  "top5_pct": 54.3,
+  "volatility_pct": 17.68,
   "beta": 0.82,
-  "max_drawdown_pct": -19.52,
-  "sharpe": 0.24,
-  "one_year_return_pct": 10.69,
-  "movers_count": 4,
-  "market_wrap": "The Nifty slipped 0.12% to 25,900.60 and the Sensex 0.17% to 84,459.91, as profit booking, a stronger dollar (index near 106) and weak Asian markets outweighed news that India and the US had concluded an interim trade deal. Pharma and auto stocks gained while capital market, media, oil & gas and bank shares fell; midcaps were flat (+0.01%) and smallcaps slipped 0.05%.",
-  "market_wrap_source": "https://upstox.com/news/market-news/stocks/markets-wrap-dec-15-nifty-50-sensex-end-flat-despite-buying-cues-in-pharma-auto-stocks-after-us-india-interim-trade-deal/article-205078/"
+  "max_drawdown_pct": -19.5,
+  "sharpe": 0.19,
+  "one_year_return_pct": 9.81,
+  "movers_count": 3,
+  "market_wrap": "The Nifty fell 0.96% to 25,652.20 and the Sensex 1.10% to 83,530.66, as weak global markets, fears of more US rate hikes and high domestic inflation hit bank and IT stocks. PSU banks (−3.4%) and IT (−2.7%) fell most and FMCG was the only sector to gain; midcaps and smallcaps lost about 0.7% each.",
+  "market_wrap_source": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-16-12-2026-alpha-liveblog-14104840.html"
  }
 ]
