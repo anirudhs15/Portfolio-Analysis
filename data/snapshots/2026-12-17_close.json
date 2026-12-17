@@ -1,0 +1,1533 @@
+{
+  "schema_version": 1,
+  "run": {
+    "date": "2026-12-17",
+    "mode": "close",
+    "generated_at": "2026-12-17T15:42:54+05:30",
+    "market_open_today": true,
+    "mf_status": "ok"
+  },
+  "summary": {
+    "total_value": 593222.1056,
+    "day_change_inr": 646.2287,
+    "day_change_pct": 0.1091,
+    "total_cost": 655740.86,
+    "total_gain_inr": -62610.4371,
+    "total_gain_pct": -9.548,
+    "cost_coverage_pct": 99.9845,
+    "benchmark": "^NSEI",
+    "benchmark_change_pct": -0.0251,
+    "vs_benchmark_pct": 0.1342,
+    "by_type": [
+      {
+        "type": "mf",
+        "value": 501754.1265,
+        "prev": 501754.1265,
+        "change_inr": 0.0,
+        "change_pct": 0.0
+      },
+      {
+        "type": "stock",
+        "value": 91467.9791,
+        "prev": 90821.7504,
+        "change_inr": 646.2287,
+        "change_pct": 0.7115
+      }
+    ]
+  },
+  "movers": {
+    "gainers": [
+      {
+        "isin": "INF204KC1402",
+        "name": "Nippon India Silver ETF",
+        "type": "stock",
+        "day_change_pct": 2.5488,
+        "day_change_inr": 573.4789,
+        "contribution_pct": 0.0968,
+        "market_value": 23073.6588
+      },
+      {
+        "isin": "INE531E01026",
+        "name": "Hindustan Copper Limited",
+        "type": "stock",
+        "day_change_pct": 1.9008,
+        "day_change_inr": 114.3999,
+        "contribution_pct": 0.0193,
+        "market_value": 6132.7998
+      },
+      {
+        "isin": "INF204KB17I5",
+        "name": "Nippon India ETF Gold BeES",
+        "type": "stock",
+        "day_change_pct": 0.6643,
+        "day_change_inr": 109.48,
+        "contribution_pct": 0.0185,
+        "market_value": 16589.4401
+      },
+      {
+        "isin": "INE0Q3J01015",
+        "name": "KRN Heat Exchanger and Refrigeration Limited",
+        "type": "stock",
+        "day_change_pct": 2.9236,
+        "day_change_inr": 91.9501,
+        "contribution_pct": 0.0155,
+        "market_value": 3237.0
+      },
+      {
+        "isin": "INE0ATZ01017",
+        "name": "Kronox Lab Sciences Limited",
+        "type": "stock",
+        "day_change_pct": 1.3343,
+        "day_change_inr": 88.92,
+        "contribution_pct": 0.015,
+        "market_value": 6752.8801
+      }
+    ],
+    "losers": [
+      {
+        "isin": "INE1EEM01017",
+        "name": "Behari Lal Engineering Limited",
+        "type": "stock",
+        "day_change_pct": -2.4604,
+        "day_change_inr": -190.9998,
+        "contribution_pct": -0.0322,
+        "market_value": 7572.0001
+      },
+      {
+        "isin": "INE419U01012",
+        "name": "Happiest Minds Technologies Limited",
+        "type": "stock",
+        "day_change_pct": -2.0163,
+        "day_change_inr": -89.2502,
+        "contribution_pct": -0.0151,
+        "market_value": 4337.2499
+      },
+      {
+        "isin": "INE00VM01036",
+        "name": "Manorama Industries Limited",
+        "type": "stock",
+        "day_change_pct": -1.426,
+        "day_change_inr": -74.7001,
+        "contribution_pct": -0.0126,
+        "market_value": 5163.5999
+      },
+      {
+        "isin": "INE078V01014",
+        "name": "Vikram Solar Limited",
+        "type": "stock",
+        "day_change_pct": -1.1999,
+        "day_change_inr": -58.8002,
+        "contribution_pct": -0.0099,
+        "market_value": 4841.7
+      }
+    ],
+    "to_explain": [
+      {
+        "isin": "INF204KC1402",
+        "symbol": "SILVERBEES",
+        "name": "Nippon India Silver ETF",
+        "type": "stock",
+        "sector": "Gold & Silver",
+        "market_cap_bucket": null,
+        "quantity": 162.0,
+        "avg_cost": 284.82,
+        "price": 142.43,
+        "price_date": "2026-12-17",
+        "market_value": 23073.6588,
+        "weight_pct": 3.8895,
+        "day_change_pct": 2.5488,
+        "day_change_inr": 573.4789,
+        "contribution_pct": 0.0968,
+        "high_52w": 360.0,
+        "low_52w": 137.6,
+        "gain_inr": -23067.1812,
+        "gain_pct": -49.993,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": -0.027,
+          "sector_pct": 0.0,
+          "stock_specific_pct": 2.575,
+          "driver": "stock_specific",
+          "sector_index": null,
+          "sector_move_pct": null,
+          "beta": 1.0576
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      },
+      {
+        "isin": "INE1EEM01017",
+        "symbol": "BLEL",
+        "name": "Behari Lal Engineering Limited",
+        "type": "stock",
+        "sector": "Basic Materials",
+        "market_cap_bucket": null,
+        "quantity": 20.0,
+        "avg_cost": 522.9,
+        "price": 378.6,
+        "price_date": "2026-12-17",
+        "market_value": 7572.0001,
+        "weight_pct": 1.2764,
+        "day_change_pct": -2.4604,
+        "day_change_inr": -190.9998,
+        "contribution_pct": -0.0322,
+        "high_52w": 548.0,
+        "low_52w": 366.0,
+        "gain_inr": -2885.9999,
+        "gain_pct": -27.5961,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": -0.006,
+          "sector_pct": -0.355,
+          "stock_specific_pct": -2.099,
+          "driver": "stock_specific",
+          "sector_index": "^CNXMETAL",
+          "sector_move_pct": -0.4821,
+          "beta": 0.2586
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      },
+      {
+        "isin": "INE0ATZ01017",
+        "symbol": "KRONOX",
+        "name": "Kronox Lab Sciences Limited",
+        "type": "stock",
+        "sector": "Basic Materials",
+        "market_cap_bucket": "Small",
+        "quantity": 36.0,
+        "avg_cost": 219.29,
+        "price": 187.58,
+        "price_date": "2026-12-17",
+        "market_value": 6752.8801,
+        "weight_pct": 1.1383,
+        "day_change_pct": 1.3343,
+        "day_change_inr": 88.92,
+        "contribution_pct": 0.015,
+        "high_52w": 227.74,
+        "low_52w": 96.0,
+        "gain_inr": -1141.5599,
+        "gain_pct": -14.4603,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": -0.026,
+          "sector_pct": -0.089,
+          "stock_specific_pct": 1.45,
+          "driver": "stock_specific",
+          "sector_index": "^CNXMETAL",
+          "sector_move_pct": -0.4821,
+          "beta": 1.0507
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      },
+      {
+        "isin": "INE531E01026",
+        "symbol": "HINDCOPPER",
+        "name": "Hindustan Copper Limited",
+        "type": "stock",
+        "sector": "Basic Materials",
+        "market_cap_bucket": "Mid",
+        "quantity": 16.0,
+        "avg_cost": 620.6,
+        "price": 383.3,
+        "price_date": "2026-12-17",
+        "market_value": 6132.7998,
+        "weight_pct": 1.0338,
+        "day_change_pct": 1.9008,
+        "day_change_inr": 114.3999,
+        "contribution_pct": 0.0193,
+        "high_52w": 760.05,
+        "low_52w": 351.5,
+        "gain_inr": -3796.8002,
+        "gain_pct": -38.2372,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": -0.031,
+          "sector_pct": -0.458,
+          "stock_specific_pct": 2.39,
+          "driver": "stock_specific",
+          "sector_index": "^CNXMETAL",
+          "sector_move_pct": -0.4821,
+          "beta": 1.2286
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      },
+      {
+        "isin": "INE00VM01036",
+        "symbol": "MANORAMA",
+        "name": "Manorama Industries Limited",
+        "type": "stock",
+        "sector": "Consumer Defensive",
+        "market_cap_bucket": "Small",
+        "quantity": 3.0,
+        "avg_cost": 1953.0,
+        "price": 1721.2,
+        "price_date": "2026-12-17",
+        "market_value": 5163.5999,
+        "weight_pct": 0.8704,
+        "day_change_pct": -1.426,
+        "day_change_inr": -74.7001,
+        "contribution_pct": -0.0126,
+        "high_52w": 2161.0,
+        "low_52w": 1060.6,
+        "gain_inr": -695.4001,
+        "gain_pct": -11.8689,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": -0.033,
+          "sector_pct": 0.0,
+          "stock_specific_pct": -1.393,
+          "driver": "stock_specific",
+          "sector_index": "^CNXFMCG",
+          "sector_move_pct": 0.3505,
+          "beta": 1.3281
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      },
+      {
+        "isin": "INE419U01012",
+        "symbol": "HAPPSTMNDS",
+        "name": "Happiest Minds Technologies Limited",
+        "type": "stock",
+        "sector": "Technology",
+        "market_cap_bucket": "Small",
+        "quantity": 15.0,
+        "avg_cost": 439.35,
+        "price": 289.15,
+        "price_date": "2026-12-17",
+        "market_value": 4337.2499,
+        "weight_pct": 0.7311,
+        "day_change_pct": -2.0163,
+        "day_change_inr": -89.2502,
+        "contribution_pct": -0.0151,
+        "high_52w": 501.85,
+        "low_52w": 271.55,
+        "gain_inr": -2253.0001,
+        "gain_pct": -34.1869,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": -0.027,
+          "sector_pct": -0.525,
+          "stock_specific_pct": -1.465,
+          "driver": "stock_specific",
+          "sector_index": "^CNXIT",
+          "sector_move_pct": -2.0986,
+          "beta": 1.0554
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      },
+      {
+        "isin": "INE0Q3J01015",
+        "symbol": "KRN",
+        "name": "KRN Heat Exchanger and Refrigeration Limited",
+        "type": "stock",
+        "sector": "Technology",
+        "market_cap_bucket": "Small",
+        "quantity": 3.0,
+        "avg_cost": 1517.7,
+        "price": 1079.0,
+        "price_date": "2026-12-17",
+        "market_value": 3237.0,
+        "weight_pct": 0.5457,
+        "day_change_pct": 2.9236,
+        "day_change_inr": 91.9501,
+        "contribution_pct": 0.0155,
+        "high_52w": 1687.0,
+        "low_52w": 589.8,
+        "gain_inr": -1316.1,
+        "gain_pct": -28.9056,
+        "xirr_pct": null,
+        "attribution": {
+          "market_pct": -0.023,
+          "sector_pct": -0.0,
+          "stock_specific_pct": 2.947,
+          "driver": "stock_specific",
+          "sector_index": "^CNXIT",
+          "sector_move_pct": -2.0986,
+          "beta": 0.9261
+        },
+        "significant_mover": true,
+        "units_source": "groww"
+      }
+    ]
+  },
+  "holdings": [
+    {
+      "isin": "INF109K01Z48",
+      "symbol": "120594",
+      "name": "ICICI Prudential Technology Fund",
+      "type": "mf",
+      "sector": "Equity Scheme - Sectoral/ Thematic",
+      "market_cap_bucket": null,
+      "quantity": 416.295,
+      "avg_cost": 208.9864,
+      "price": 214.8,
+      "price_date": "2026-12-15",
+      "market_value": 89420.166,
+      "weight_pct": 15.0736,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 240.34,
+      "low_52w": 180.05,
+      "gain_inr": 2420.166,
+      "gain_pct": 2.7818,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF204K01XI3",
+      "symbol": "118632",
+      "name": "Nippon India Large Cap Fund",
+      "type": "mf",
+      "sector": "Equity Scheme - Large Cap Fund",
+      "market_cap_bucket": "Large",
+      "quantity": 616.84,
+      "avg_cost": 100.5123,
+      "price": 108.4775,
+      "price_date": "2026-12-15",
+      "market_value": 66913.2611,
+      "weight_pct": 11.2796,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 108.7914,
+      "low_52w": 91.4539,
+      "gain_inr": 4913.2611,
+      "gain_pct": 7.9246,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF204K01K15",
+      "symbol": "118778",
+      "name": "Nippon India Small Cap Fund",
+      "type": "mf",
+      "sector": "Equity Scheme - Small Cap Fund",
+      "market_cap_bucket": "Small",
+      "quantity": 315.839,
+      "avg_cost": 183.6379,
+      "price": 206.1989,
+      "price_date": "2026-12-15",
+      "market_value": 65125.6544,
+      "weight_pct": 10.9783,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 211.077,
+      "low_52w": 165.176,
+      "gain_inr": 7125.6544,
+      "gain_pct": 12.2856,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF247L01445",
+      "symbol": "127042",
+      "name": "Motilal Oswal Midcap Fund",
+      "type": "mf",
+      "sector": "Equity Scheme - Mid Cap Fund",
+      "market_cap_bucket": "Mid",
+      "quantity": 501.393,
+      "avg_cost": 117.6662,
+      "price": 122.1992,
+      "price_date": "2026-12-15",
+      "market_value": 61269.8235,
+      "weight_pct": 10.3283,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 124.1008,
+      "low_52w": 92.9568,
+      "gain_inr": 2272.8235,
+      "gain_pct": 3.8524,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF179K01XQ0",
+      "symbol": "118989",
+      "name": "HDFC Mid Cap Fund",
+      "type": "mf",
+      "sector": "Equity Scheme - Mid Cap Fund",
+      "market_cap_bucket": "Mid",
+      "quantity": 167.041,
+      "avg_cost": 215.516,
+      "price": 234.709,
+      "price_date": "2026-12-15",
+      "market_value": 39206.0261,
+      "weight_pct": 6.609,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 237.629,
+      "low_52w": 198.616,
+      "gain_inr": 3206.0261,
+      "gain_pct": 8.9056,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF846K015J4",
+      "symbol": "150615",
+      "name": "Axis Silver Fund of Fund",
+      "type": "mf",
+      "sector": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
+      "market_cap_bucket": null,
+      "quantity": 1227.11,
+      "avg_cost": 40.7445,
+      "price": 25.3785,
+      "price_date": "2026-12-15",
+      "market_value": 31142.2111,
+      "weight_pct": 5.2497,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 63.9029,
+      "low_52w": 24.7513,
+      "gain_inr": -18855.7889,
+      "gain_pct": -37.7131,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF204KC1378",
+      "symbol": "149760",
+      "name": "Nippon India Silver ETF FOF",
+      "type": "mf",
+      "sector": "Other Scheme - FoF Domestic",
+      "market_cap_bucket": null,
+      "quantity": 1380.156,
+      "avg_cost": 36.2256,
+      "price": 22.3908,
+      "price_date": "2026-12-15",
+      "market_value": 30902.797,
+      "weight_pct": 5.2093,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 56.4363,
+      "low_52w": 22.0414,
+      "gain_inr": -19094.203,
+      "gain_pct": -38.1907,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF204K01C15",
+      "symbol": "118814",
+      "name": "Nippon India Corporate Bond Fund",
+      "type": "mf",
+      "sector": "Debt Scheme - Corporate Bond Fund",
+      "market_cap_bucket": null,
+      "quantity": 438.132,
+      "avg_cost": 63.9077,
+      "price": 67.6791,
+      "price_date": "2026-12-15",
+      "market_value": 29652.3794,
+      "weight_pct": 4.9985,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 67.6791,
+      "low_52w": 64.671,
+      "gain_inr": 1652.3794,
+      "gain_pct": 5.9014,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF179KC1DU7",
+      "symbol": "150737",
+      "name": "HDFC Silver ETF Fund of Fund",
+      "type": "mf",
+      "sector": "Other Scheme - FoF Domestic",
+      "market_cap_bucket": null,
+      "quantity": 1015.8,
+      "avg_cost": 39.3759,
+      "price": 24.3583,
+      "price_date": "2026-12-15",
+      "market_value": 24743.1611,
+      "weight_pct": 4.171,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 61.3938,
+      "low_52w": 23.9837,
+      "gain_inr": -15254.8389,
+      "gain_pct": -38.139,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF204KC1402",
+      "symbol": "SILVERBEES",
+      "name": "Nippon India Silver ETF",
+      "type": "stock",
+      "sector": "Gold & Silver",
+      "market_cap_bucket": null,
+      "quantity": 162.0,
+      "avg_cost": 284.82,
+      "price": 142.43,
+      "price_date": "2026-12-17",
+      "market_value": 23073.6588,
+      "weight_pct": 3.8895,
+      "day_change_pct": 2.5488,
+      "day_change_inr": 573.4789,
+      "contribution_pct": 0.0968,
+      "high_52w": 360.0,
+      "low_52w": 137.6,
+      "gain_inr": -23067.1812,
+      "gain_pct": -49.993,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.027,
+        "sector_pct": 0.0,
+        "stock_specific_pct": 2.575,
+        "driver": "stock_specific",
+        "sector_index": null,
+        "sector_move_pct": null,
+        "beta": 1.0576
+      },
+      "significant_mover": true,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INF205K013T3",
+      "symbol": "145137",
+      "name": "Invesco India Small Cap Fund",
+      "type": "mf",
+      "sector": "Equity Schemes - Small Cap Fund",
+      "market_cap_bucket": "Small",
+      "quantity": 369.063,
+      "avg_cost": 54.1886,
+      "price": 59.19,
+      "price_date": "2026-12-15",
+      "market_value": 21844.839,
+      "weight_pct": 3.6824,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 59.24,
+      "low_52w": 40.9,
+      "gain_inr": 1845.839,
+      "gain_pct": 9.2297,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF109K01W82",
+      "symbol": "120313",
+      "name": "ICICI Prudential Income plus Arbitrage Omni FOF",
+      "type": "mf",
+      "sector": "Other Scheme - FoF Domestic",
+      "market_cap_bucket": null,
+      "quantity": 296.46,
+      "avg_cost": 67.4627,
+      "price": 72.8548,
+      "price_date": "2026-12-15",
+      "market_value": 21598.534,
+      "weight_pct": 3.6409,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 72.8913,
+      "low_52w": 68.7592,
+      "gain_inr": 1598.534,
+      "gain_pct": 7.9927,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF194KB1AL4",
+      "symbol": "147946",
+      "name": "BANDHAN Small Cap Fund",
+      "type": "mf",
+      "sector": "Equity Scheme - Small Cap Fund",
+      "market_cap_bucket": "Small",
+      "quantity": 349.15,
+      "avg_cost": 57.2791,
+      "price": 56.834,
+      "price_date": "2026-12-15",
+      "market_value": 19843.5911,
+      "weight_pct": 3.3451,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 58.119,
+      "low_52w": 44.631,
+      "gain_inr": -155.4089,
+      "gain_pct": -0.7771,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    },
+    {
+      "isin": "INF204KB17I5",
+      "symbol": "GOLDBEES",
+      "name": "Nippon India ETF Gold BeES",
+      "type": "stock",
+      "sector": "Gold & Silver",
+      "market_cap_bucket": null,
+      "quantity": 161.0,
+      "avg_cost": 78.68,
+      "price": 103.04,
+      "price_date": "2026-12-17",
+      "market_value": 16589.4401,
+      "weight_pct": 2.7965,
+      "day_change_pct": 0.6643,
+      "day_change_inr": 109.48,
+      "contribution_pct": 0.0185,
+      "high_52w": 148.14,
+      "low_52w": 99.88,
+      "gain_inr": 3921.9601,
+      "gain_pct": 30.9609,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.012,
+        "sector_pct": 0.0,
+        "stock_specific_pct": 0.677,
+        "driver": "stock_specific",
+        "sector_index": null,
+        "sector_move_pct": null,
+        "beta": 0.4956
+      },
+      "significant_mover": false,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE0NT901020",
+      "symbol": "NETWEB",
+      "name": "Netweb Technologies India Limited",
+      "type": "stock",
+      "sector": "Technology",
+      "market_cap_bucket": "Small",
+      "quantity": 2.0,
+      "avg_cost": 5613.7,
+      "price": 4395.2002,
+      "price_date": "2026-12-17",
+      "market_value": 8790.4004,
+      "weight_pct": 1.4818,
+      "day_change_pct": 0.5606,
+      "day_change_inr": 49.0,
+      "contribution_pct": 0.0083,
+      "high_52w": 5813.0,
+      "low_52w": 3006.1001,
+      "gain_inr": -2436.9996,
+      "gain_pct": -21.7058,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.019,
+        "sector_pct": -0.0,
+        "stock_specific_pct": 0.579,
+        "driver": "stock_specific",
+        "sector_index": "^CNXIT",
+        "sector_move_pct": -2.0986,
+        "beta": 0.7462
+      },
+      "significant_mover": false,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE1EEM01017",
+      "symbol": "BLEL",
+      "name": "Behari Lal Engineering Limited",
+      "type": "stock",
+      "sector": "Basic Materials",
+      "market_cap_bucket": null,
+      "quantity": 20.0,
+      "avg_cost": 522.9,
+      "price": 378.6,
+      "price_date": "2026-12-17",
+      "market_value": 7572.0001,
+      "weight_pct": 1.2764,
+      "day_change_pct": -2.4604,
+      "day_change_inr": -190.9998,
+      "contribution_pct": -0.0322,
+      "high_52w": 548.0,
+      "low_52w": 366.0,
+      "gain_inr": -2885.9999,
+      "gain_pct": -27.5961,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.006,
+        "sector_pct": -0.355,
+        "stock_specific_pct": -2.099,
+        "driver": "stock_specific",
+        "sector_index": "^CNXMETAL",
+        "sector_move_pct": -0.4821,
+        "beta": 0.2586
+      },
+      "significant_mover": true,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE0ATZ01017",
+      "symbol": "KRONOX",
+      "name": "Kronox Lab Sciences Limited",
+      "type": "stock",
+      "sector": "Basic Materials",
+      "market_cap_bucket": "Small",
+      "quantity": 36.0,
+      "avg_cost": 219.29,
+      "price": 187.58,
+      "price_date": "2026-12-17",
+      "market_value": 6752.8801,
+      "weight_pct": 1.1383,
+      "day_change_pct": 1.3343,
+      "day_change_inr": 88.92,
+      "contribution_pct": 0.015,
+      "high_52w": 227.74,
+      "low_52w": 96.0,
+      "gain_inr": -1141.5599,
+      "gain_pct": -14.4603,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.026,
+        "sector_pct": -0.089,
+        "stock_specific_pct": 1.45,
+        "driver": "stock_specific",
+        "sector_index": "^CNXMETAL",
+        "sector_move_pct": -0.4821,
+        "beta": 1.0507
+      },
+      "significant_mover": true,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE531E01026",
+      "symbol": "HINDCOPPER",
+      "name": "Hindustan Copper Limited",
+      "type": "stock",
+      "sector": "Basic Materials",
+      "market_cap_bucket": "Mid",
+      "quantity": 16.0,
+      "avg_cost": 620.6,
+      "price": 383.3,
+      "price_date": "2026-12-17",
+      "market_value": 6132.7998,
+      "weight_pct": 1.0338,
+      "day_change_pct": 1.9008,
+      "day_change_inr": 114.3999,
+      "contribution_pct": 0.0193,
+      "high_52w": 760.05,
+      "low_52w": 351.5,
+      "gain_inr": -3796.8002,
+      "gain_pct": -38.2372,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.031,
+        "sector_pct": -0.458,
+        "stock_specific_pct": 2.39,
+        "driver": "stock_specific",
+        "sector_index": "^CNXMETAL",
+        "sector_move_pct": -0.4821,
+        "beta": 1.2286
+      },
+      "significant_mover": true,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE00VM01036",
+      "symbol": "MANORAMA",
+      "name": "Manorama Industries Limited",
+      "type": "stock",
+      "sector": "Consumer Defensive",
+      "market_cap_bucket": "Small",
+      "quantity": 3.0,
+      "avg_cost": 1953.0,
+      "price": 1721.2,
+      "price_date": "2026-12-17",
+      "market_value": 5163.5999,
+      "weight_pct": 0.8704,
+      "day_change_pct": -1.426,
+      "day_change_inr": -74.7001,
+      "contribution_pct": -0.0126,
+      "high_52w": 2161.0,
+      "low_52w": 1060.6,
+      "gain_inr": -695.4001,
+      "gain_pct": -11.8689,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.033,
+        "sector_pct": 0.0,
+        "stock_specific_pct": -1.393,
+        "driver": "stock_specific",
+        "sector_index": "^CNXFMCG",
+        "sector_move_pct": 0.3505,
+        "beta": 1.3281
+      },
+      "significant_mover": true,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE138Y01010",
+      "symbol": "KFINTECH",
+      "name": "KFin Technologies Limited",
+      "type": "stock",
+      "sector": "Technology",
+      "market_cap_bucket": "Small",
+      "quantity": 5.0,
+      "avg_cost": 976.55,
+      "price": 995.45,
+      "price_date": "2026-12-17",
+      "market_value": 4977.2501,
+      "weight_pct": 0.839,
+      "day_change_pct": 0.6624,
+      "day_change_inr": 32.7499,
+      "contribution_pct": 0.0055,
+      "high_52w": 1115.8,
+      "low_52w": 784.0,
+      "gain_inr": 94.5001,
+      "gain_pct": 1.9354,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.029,
+        "sector_pct": -0.308,
+        "stock_specific_pct": 1.0,
+        "driver": "stock_specific",
+        "sector_index": "^CNXIT",
+        "sector_move_pct": -2.0986,
+        "beta": 1.1716
+      },
+      "significant_mover": false,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE078V01014",
+      "symbol": "VIKRAMSOLR",
+      "name": "Vikram Solar Limited",
+      "type": "stock",
+      "sector": "Technology",
+      "market_cap_bucket": "Small",
+      "quantity": 30.0,
+      "avg_cost": 185.0,
+      "price": 161.39,
+      "price_date": "2026-12-17",
+      "market_value": 4841.7,
+      "weight_pct": 0.8162,
+      "day_change_pct": -1.1999,
+      "day_change_inr": -58.8002,
+      "contribution_pct": -0.0099,
+      "high_52w": 254.75,
+      "low_52w": 124.5,
+      "gain_inr": -708.3,
+      "gain_pct": -12.7622,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.029,
+        "sector_pct": -0.0,
+        "stock_specific_pct": -1.17,
+        "driver": "stock_specific",
+        "sector_index": "^CNXIT",
+        "sector_move_pct": -2.0986,
+        "beta": 1.1717
+      },
+      "significant_mover": false,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE419U01012",
+      "symbol": "HAPPSTMNDS",
+      "name": "Happiest Minds Technologies Limited",
+      "type": "stock",
+      "sector": "Technology",
+      "market_cap_bucket": "Small",
+      "quantity": 15.0,
+      "avg_cost": 439.35,
+      "price": 289.15,
+      "price_date": "2026-12-17",
+      "market_value": 4337.2499,
+      "weight_pct": 0.7311,
+      "day_change_pct": -2.0163,
+      "day_change_inr": -89.2502,
+      "contribution_pct": -0.0151,
+      "high_52w": 501.85,
+      "low_52w": 271.55,
+      "gain_inr": -2253.0001,
+      "gain_pct": -34.1869,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.027,
+        "sector_pct": -0.525,
+        "stock_specific_pct": -1.465,
+        "driver": "stock_specific",
+        "sector_index": "^CNXIT",
+        "sector_move_pct": -2.0986,
+        "beta": 1.0554
+      },
+      "significant_mover": true,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INE0Q3J01015",
+      "symbol": "KRN",
+      "name": "KRN Heat Exchanger and Refrigeration Limited",
+      "type": "stock",
+      "sector": "Technology",
+      "market_cap_bucket": "Small",
+      "quantity": 3.0,
+      "avg_cost": 1517.7,
+      "price": 1079.0,
+      "price_date": "2026-12-17",
+      "market_value": 3237.0,
+      "weight_pct": 0.5457,
+      "day_change_pct": 2.9236,
+      "day_change_inr": 91.9501,
+      "contribution_pct": 0.0155,
+      "high_52w": 1687.0,
+      "low_52w": 589.8,
+      "gain_inr": -1316.1,
+      "gain_pct": -28.9056,
+      "xirr_pct": null,
+      "attribution": {
+        "market_pct": -0.023,
+        "sector_pct": -0.0,
+        "stock_specific_pct": 2.947,
+        "driver": "stock_specific",
+        "sector_index": "^CNXIT",
+        "sector_move_pct": -2.0986,
+        "beta": 0.9261
+      },
+      "significant_mover": true,
+      "units_source": "groww"
+    },
+    {
+      "isin": "INF457M01133",
+      "symbol": "140107",
+      "name": "CPSE ETF",
+      "type": "mf",
+      "sector": "Other Scheme - Other  ETFs",
+      "market_cap_bucket": null,
+      "quantity": 1.0,
+      "avg_cost": null,
+      "price": 91.6827,
+      "price_date": "2026-12-15",
+      "market_value": 91.6827,
+      "weight_pct": 0.0155,
+      "day_change_pct": 0.0,
+      "day_change_inr": 0.0,
+      "contribution_pct": 0.0,
+      "high_52w": 108.8702,
+      "low_52w": 85.9057,
+      "gain_inr": null,
+      "gain_pct": null,
+      "xirr_pct": null,
+      "attribution": null,
+      "significant_mover": false,
+      "units_source": "cas"
+    }
+  ],
+  "indices": {
+    "^CNXFMCG": {
+      "close": 48883.0508,
+      "day_change_pct": 0.3505,
+      "date": "2026-12-17"
+    },
+    "^CNXIT": {
+      "close": 32258.3008,
+      "day_change_pct": -2.0986,
+      "date": "2026-12-17"
+    },
+    "^CNXMETAL": {
+      "close": 11590.8496,
+      "day_change_pct": -0.4821,
+      "date": "2026-12-17"
+    },
+    "^CRSLDX": {
+      "close": 24029.5996,
+      "day_change_pct": 0.1175,
+      "date": "2026-12-17"
+    },
+    "^NSEI": {
+      "close": 25660.25,
+      "day_change_pct": -0.0251,
+      "date": "2026-12-17"
+    }
+  },
+  "risk": {
+    "metrics": {
+      "observations": 364,
+      "annual_return_pct": 10.45,
+      "annual_volatility_pct": 17.73,
+      "sharpe": 0.22,
+      "sortino": 0.25,
+      "max_drawdown_pct": -19.57,
+      "beta": 0.82
+    },
+    "scenarios": [
+      {
+        "nifty_move_pct": -5,
+        "portfolio_move_pct": -4.04,
+        "impact_inr": -23950
+      },
+      {
+        "nifty_move_pct": -10,
+        "portfolio_move_pct": -8.07,
+        "impact_inr": -47899
+      },
+      {
+        "nifty_move_pct": -20,
+        "portfolio_move_pct": -16.15,
+        "impact_inr": -95799
+      }
+    ]
+  },
+  "diversification": {
+    "total_value": 593222.1056,
+    "by_holding_type": [
+      {
+        "name": "Mutual funds",
+        "value": 501754.1265,
+        "pct": 84.58
+      },
+      {
+        "name": "Direct stocks",
+        "value": 91467.9791,
+        "pct": 15.42
+      }
+    ],
+    "by_asset_class": [
+      {
+        "name": "Equity",
+        "value": 415519.924,
+        "pct": 70.04
+      },
+      {
+        "name": "Gold & Silver",
+        "value": 126451.2682,
+        "pct": 21.32
+      },
+      {
+        "name": "Debt",
+        "value": 29652.3794,
+        "pct": 5.0
+      },
+      {
+        "name": "Hybrid",
+        "value": 21598.534,
+        "pct": 3.64
+      }
+    ],
+    "by_market_cap": [
+      {
+        "name": "Small",
+        "value": 144914.1647,
+        "pct": 34.88
+      },
+      {
+        "name": "Mid",
+        "value": 106608.6494,
+        "pct": 25.66
+      },
+      {
+        "name": "Unclassified",
+        "value": 97083.8488,
+        "pct": 23.36
+      },
+      {
+        "name": "Large",
+        "value": 66913.2611,
+        "pct": 16.1
+      }
+    ],
+    "by_fund_category": [
+      {
+        "name": "Equity Scheme - Mid Cap Fund",
+        "value": 100475.8496,
+        "pct": 16.94
+      },
+      {
+        "name": "Equity Scheme - Sectoral/ Thematic",
+        "value": 89420.166,
+        "pct": 15.07
+      },
+      {
+        "name": "Equity Scheme - Small Cap Fund",
+        "value": 84969.2455,
+        "pct": 14.32
+      },
+      {
+        "name": "Other Scheme - FoF Domestic",
+        "value": 77244.4921,
+        "pct": 13.02
+      },
+      {
+        "name": "Equity Scheme - Large Cap Fund",
+        "value": 66913.2611,
+        "pct": 11.28
+      },
+      {
+        "name": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
+        "value": 31142.2111,
+        "pct": 5.25
+      },
+      {
+        "name": "Debt Scheme - Corporate Bond Fund",
+        "value": 29652.3794,
+        "pct": 5.0
+      },
+      {
+        "name": "Equity Schemes - Small Cap Fund",
+        "value": 21844.839,
+        "pct": 3.68
+      },
+      {
+        "name": "Other Scheme - Other  ETFs",
+        "value": 91.6827,
+        "pct": 0.02
+      }
+    ],
+    "by_sector": [
+      {
+        "name": "Equity Scheme - Mid Cap Fund",
+        "value": 100475.8496,
+        "pct": 16.94
+      },
+      {
+        "name": "Equity Scheme - Sectoral/ Thematic",
+        "value": 89420.166,
+        "pct": 15.07
+      },
+      {
+        "name": "Equity Scheme - Small Cap Fund",
+        "value": 84969.2455,
+        "pct": 14.32
+      },
+      {
+        "name": "Other Scheme - FoF Domestic",
+        "value": 77244.4921,
+        "pct": 13.02
+      },
+      {
+        "name": "Equity Scheme - Large Cap Fund",
+        "value": 66913.2611,
+        "pct": 11.28
+      },
+      {
+        "name": "Gold & Silver",
+        "value": 39663.099,
+        "pct": 6.69
+      },
+      {
+        "name": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
+        "value": 31142.2111,
+        "pct": 5.25
+      },
+      {
+        "name": "Debt Scheme - Corporate Bond Fund",
+        "value": 29652.3794,
+        "pct": 5.0
+      },
+      {
+        "name": "Technology",
+        "value": 26183.6003,
+        "pct": 4.41
+      },
+      {
+        "name": "Equity Schemes - Small Cap Fund",
+        "value": 21844.839,
+        "pct": 3.68
+      },
+      {
+        "name": "Basic Materials",
+        "value": 20457.68,
+        "pct": 3.45
+      },
+      {
+        "name": "Consumer Defensive",
+        "value": 5163.5999,
+        "pct": 0.87
+      },
+      {
+        "name": "Other Scheme - Other  ETFs",
+        "value": 91.6827,
+        "pct": 0.02
+      }
+    ],
+    "top_exposures": [
+      {
+        "name": "ICICI Prudential Technology Fund",
+        "pct": 15.07,
+        "value": 89420.166,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "Nippon India Large Cap Fund",
+        "pct": 11.28,
+        "value": 66913.2611,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "Nippon India Small Cap Fund",
+        "pct": 10.98,
+        "value": 65125.6544,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "Motilal Oswal Midcap Fund",
+        "pct": 10.33,
+        "value": 61269.8235,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "HDFC Mid Cap Fund",
+        "pct": 6.61,
+        "value": 39206.0261,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "Axis Silver Fund of Fund",
+        "pct": 5.25,
+        "value": 31142.2111,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "Nippon India Silver ETF FOF",
+        "pct": 5.21,
+        "value": 30902.797,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "Nippon India Corporate Bond Fund",
+        "pct": 5.0,
+        "value": 29652.3794,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "HDFC Silver ETF Fund of Fund",
+        "pct": 4.17,
+        "value": 24743.1611,
+        "via": [
+          "fund (no breakdown yet)"
+        ]
+      },
+      {
+        "name": "Nippon India Silver ETF",
+        "pct": 3.89,
+        "value": 23073.6588,
+        "via": [
+          "direct"
+        ]
+      }
+    ],
+    "effective_holdings": 12.6,
+    "hhi": 0.0793,
+    "top5_pct": 54.3,
+    "fund_overlap": [],
+    "flags": [
+      "Top 5 positions make up 54% of the portfolio."
+    ],
+    "suggestions": [],
+    "funds_without_breakdown": [
+      "ICICI Prudential Technology Fund",
+      "Nippon India Large Cap Fund",
+      "Nippon India Small Cap Fund",
+      "Motilal Oswal Midcap Fund",
+      "HDFC Mid Cap Fund",
+      "Axis Silver Fund of Fund",
+      "Nippon India Silver ETF FOF",
+      "Nippon India Corporate Bond Fund",
+      "HDFC Silver ETF Fund of Fund",
+      "Invesco India Small Cap Fund",
+      "ICICI Prudential Income plus Arbitrage Omni FOF",
+      "BANDHAN Small Cap Fund",
+      "CPSE ETF"
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-11-12",
+      "value": 615135.6049,
+      "cost": 416752.86
+    },
+    {
+      "date": "2026-11-13",
+      "value": 614185.9968,
+      "cost": 416752.86
+    },
+    {
+      "date": "2026-11-14",
+      "value": 611623.4887,
+      "cost": 416752.86
+    },
+    {
+      "date": "2026-11-17",
+      "value": 602411.8152,
+      "cost": 416752.86
+    },
+    {
+      "date": "2026-11-18",
+      "value": 600657.0199,
+      "cost": 416752.86
+    },
+    {
+      "date": "2026-11-19",
+      "value": 593849.9671,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-11-20",
+      "value": 591076.8346,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-11-23",
+      "value": 588069.8059,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-11-24",
+      "value": 586524.4706,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-11-25",
+      "value": 584497.4684,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-11-26",
+      "value": 582890.9163,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-11-27",
+      "value": 588464.235,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-11-30",
+      "value": 591492.8482,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-01",
+      "value": 596344.5672,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-02",
+      "value": 595462.5926,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-03",
+      "value": 593773.448,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-04",
+      "value": 595889.3341,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-07",
+      "value": 593810.8471,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-08",
+      "value": 602980.9703,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-09",
+      "value": 602812.122,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-10",
+      "value": 602992.0441,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-11",
+      "value": 598926.5439,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-14",
+      "value": 596840.2449,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-15",
+      "value": 594430.2059,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-16",
+      "value": 592575.8769,
+      "cost": 655740.86
+    },
+    {
+      "date": "2026-12-17",
+      "value": 593222.1056,
+      "cost": 655740.86
+    }
+  ],
+  "research": {
+    "reasons": {},
+    "news": [],
+    "events": [],
+    "outlook": [],
+    "market_wrap": null
+  },
+  "health": {
+    "notes": [
+      "Groww holdings fetch failed, using last known holdings: Could not get a Groww access token: Authorisation failed. Your API token does not have the required permissions."
+    ],
+    "price_source": "yahoo",
+    "last_cas": {
+      "filename": "CDSL-2026-10.pdf",
+      "period_to": "2026-10-31",
+      "imported_at": "2026-11-12T23:22:58.703198"
+    },
+    "reconciliation_vs_cas": []
+  },
+  "disclaimer": "Describes and explains the portfolio; not investment advice."
+}
