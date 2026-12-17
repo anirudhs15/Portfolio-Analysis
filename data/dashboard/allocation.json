@@ -2,14 +2,14 @@
  {
   "dimension": "Asset class",
   "name": "Equity",
-  "value": 415556.65,
-  "pct": 70.13
+  "value": 415519.92,
+  "pct": 70.04
  },
  {
   "dimension": "Asset class",
   "name": "Gold & Silver",
-  "value": 125768.31,
-  "pct": 21.22
+  "value": 126451.27,
+  "pct": 21.32
  },
  {
   "dimension": "Asset class",
@@ -26,20 +26,20 @@
  {
   "dimension": "Market cap (equity only)",
   "name": "Small",
-  "value": 144874.3,
-  "pct": 34.86
+  "value": 144914.16,
+  "pct": 34.88
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Mid",
-  "value": 106494.25,
-  "pct": 25.63
+  "value": 106608.65,
+  "pct": 25.66
  },
  {
   "dimension": "Market cap (equity only)",
   "name": "Thematic / other",
-  "value": 97274.85,
-  "pct": 23.41
+  "value": 97083.85,
+  "pct": 23.36
  },
  {
   "dimension": "Market cap (equity only)",
@@ -50,32 +50,32 @@
  {
   "dimension": "Category",
   "name": "Silver",
-  "value": 109288.35,
-  "pct": 18.44
+  "value": 109861.83,
+  "pct": 18.52
  },
  {
   "dimension": "Category",
   "name": "Small Cap",
   "value": 106814.08,
-  "pct": 18.03
+  "pct": 18.01
  },
  {
   "dimension": "Category",
   "name": "Mid Cap",
   "value": 100475.85,
-  "pct": 16.96
+  "pct": 16.94
  },
  {
   "dimension": "Category",
   "name": "Sector / thematic",
   "value": 89420.17,
-  "pct": 15.09
+  "pct": 15.07
  },
  {
   "dimension": "Category",
   "name": "Large Cap",
   "value": 66913.26,
-  "pct": 11.29
+  "pct": 11.28
  },
  {
   "dimension": "Category",
@@ -86,7 +86,7 @@
  {
   "dimension": "Category",
   "name": "Technology",
-  "value": 26157.95,
+  "value": 26183.6,
   "pct": 4.41
  },
  {
@@ -98,20 +98,20 @@
  {
   "dimension": "Category",
   "name": "Basic Materials",
-  "value": 20445.36,
+  "value": 20457.68,
   "pct": 3.45
  },
  {
   "dimension": "Category",
   "name": "Gold",
-  "value": 16479.96,
-  "pct": 2.78
+  "value": 16589.44,
+  "pct": 2.8
  },
  {
   "dimension": "Category",
   "name": "Consumer Defensive",
-  "value": 5238.3,
-  "pct": 0.88
+  "value": 5163.6,
+  "pct": 0.87
  },
  {
   "dimension": "Category",

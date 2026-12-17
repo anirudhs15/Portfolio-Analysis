@@ -1,18 +1,18 @@
 [
  {
-  "as_of": "2026-12-16",
-  "mode": "night",
-  "generated_at": "2026-12-16T22:05:55+05:30",
-  "total_value": 592575.88,
-  "day_inr": -1854.33,
-  "day_pct": -0.31,
-  "nifty_pct": -0.9,
-  "vs_nifty_pct": 0.59,
+  "as_of": "2026-12-17",
+  "mode": "close",
+  "generated_at": "2026-12-17T15:42:54+05:30",
+  "total_value": 593222.11,
+  "day_inr": 646.23,
+  "day_pct": 0.11,
+  "nifty_pct": -0.03,
+  "vs_nifty_pct": 0.13,
   "invested": 655740.86,
-  "gain_inr": -63256.67,
-  "gain_pct": -9.65,
+  "gain_inr": -62610.44,
+  "gain_pct": -9.55,
   "cost_coverage_pct": 100.0,
-  "value_with_cost": 592484.19,
+  "value_with_cost": 593130.42,
   "no_cost": [
    {
     "name": "CPSE ETF",
@@ -24,13 +24,13 @@
   "funds_count": 15,
   "effective_holdings": 12.6,
   "top5_pct": 54.3,
-  "volatility_pct": 17.67,
+  "volatility_pct": 17.73,
   "beta": 0.82,
-  "max_drawdown_pct": -19.5,
-  "sharpe": 0.19,
-  "one_year_return_pct": 9.9,
-  "movers_count": 3,
-  "market_wrap": "The Nifty fell 0.90% to 25,666.70 and the Sensex 1.09% to 83,537.32, as stronger US producer prices raised expectations of more Fed rate hikes and investors sold at higher levels. PSU banks (−3.8%) and IT (−2.7%) fell most and FMCG gained; midcaps and smallcaps lost about 0.8% each.",
-  "market_wrap_source": "https://hdfcsky.com/news/market-close-report-today-december-16-2026-nifty-sensex-crash-as-it-psu-banks-drag"
+  "max_drawdown_pct": -19.57,
+  "sharpe": 0.22,
+  "one_year_return_pct": 10.45,
+  "movers_count": 7,
+  "market_wrap": "The Nifty ended almost flat, down 0.02% at 25,662.55 in the closing auction, after recovering from an early fall, while the Sensex rose 0.12% to 83,641.06. Banks and pharma supported the recovery; IT and auto shares were among the weakest. Midcaps rose 0.43% and smallcaps 0.59%.",
+  "market_wrap_source": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
  }
 ]

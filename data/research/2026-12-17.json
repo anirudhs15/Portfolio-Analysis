@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-17",
+ "market_wrap": {
+  "text": "The Nifty ended almost flat, down 0.02% at 25,662.55 in the closing auction, after recovering from an early fall, while the Sensex rose 0.12% to 83,641.06. Banks and pharma supported the recovery; IT and auto shares were among the weakest. Midcaps rose 0.43% and smallcaps 0.59%.",
+  "source_name": "Business Standard (market live, 17 Dec)",
+  "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+ },
+ "reasons": [
+  {
+   "match": ["SILVERBEES"],
+   "theme": "Silver rebounds as the dollar eases",
+   "driver": "Commodity",
+   "reason": "Silver recovered Wednesday's losses as the dollar slipped and weak US industrial production data gave precious metals some support. MCX March silver was up about 2.7% at ₹1,51,553 a kg in the afternoon.",
+   "sentiment": "positive",
+   "sources": [
+    {"name": "Upstox via Dailyhunt (gold and silver, 17 Dec)", "url": "https://m.dailyhunt.in/news/india/english/upstox-epaper-upstox/gold+silver+market+tracker+dec+17+mcx+gold+soars+over+126+lakh+silver+surges+27+key+things+in+focus-newsid-n737005446"},
+    {"name": "FXStreet (silver, 17 Dec)", "url": "https://www.fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612170931"}
+   ]
+  },
+  {
+   "match": ["GOLDBEES"],
+   "theme": "Gold recovers with silver",
+   "driver": "Commodity",
+   "reason": "MCX February gold was up about 1.25% at ₹1,25,964/10g in the afternoon as the dollar eased and US industrial production came in weaker than expected.",
+   "sentiment": "positive",
+   "sources": [
+    {"name": "Upstox via Dailyhunt (gold and silver, 17 Dec)", "url": "https://m.dailyhunt.in/news/india/english/upstox-epaper-upstox/gold+silver+market+tracker+dec+17+mcx+gold+soars+over+126+lakh+silver+surges+27+key+things+in+focus-newsid-n737005446"}
+   ]
+  },
+  {
+   "match": ["KRN"],
+   "theme": "Rises with no clear trigger",
+   "driver": "Company / other",
+   "reason": "No company news found today that explains the 2.9% rise. The latest filing, on Wednesday evening, was the company secretary's resignation for personal reasons, which would not normally lift a share.",
+   "sentiment": "positive",
+   "sources": [
+    {"name": "ScanX (KRN company secretary, 16 Dec)", "url": "https://scanx.trade/stock-market-news/companies/krn-heat-exchanger-cs-jitendra-kumar-sharma-resigns-effective-dec-16/58972575"}
+   ]
+  },
+  {
+   "match": ["BLEL"],
+   "theme": "Slips with no fresh news",
+   "driver": "Company / other",
+   "reason": "No company news found today. The latest filing, on 15 December, was a routine resubmission of an investor-meeting notice with no change to its contents.",
+   "sentiment": "negative",
+   "sources": [
+    {"name": "ScanX (Behari Lal filing, 15 Dec)", "url": "https://scanx.trade/stock-market-news/companies/behari-lal-engineering-resubmits-analyst-meeting-intimation-bse/58881315"}
+   ]
+  },
+  {
+   "match": ["HAPPSTMNDS"],
+   "theme": "Falls with IT shares",
+   "driver": "Sector",
+   "reason": "No company news found today. IT was the weakest sector, with the Nifty IT down about 2.1%, as strong US producer prices kept expectations of more Fed rate hikes alive.",
+   "sentiment": "negative",
+   "sources": [
+    {"name": "HDFC Sky (market open, 17 Dec)", "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"},
+    {"name": "Business Upturn (IT stocks, 17 Dec)", "url": "https://businessupturn.com/finance/stock-market/it-sector-stocks-today-december-17-aurionpro-fall-2-infosys-down-1-32-mphasis-declines-1-19/"}
+   ]
+  },
+  {
+   "match": ["HINDCOPPER"],
+   "theme": "Rises as copper extends its rebound",
+   "driver": "Commodity",
+   "reason": "No company news found today, but copper rose: LME copper was up 2% at $11,876 a tonne in the morning, its second day of recovery from Tuesday's one-year-low close, helped by a rally in tech stocks.",
+   "sentiment": "positive",
+   "sources": [
+    {"name": "Moneycontrol/Bloomberg (copper, 17 Dec)", "url": "https://www.moneycontrol.com/europe/?url=https%3A%2F%2Fwww.moneycontrol.com%2Fnews%2Fbusiness%2Fcommodities%2Fcopper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand-14105800.html"}
+   ]
+  },
+  {
+   "match": ["KRONOX"],
+   "theme": "Small bounce after Wednesday's fall",
+   "driver": "Company / other",
+   "reason": "No company news found today. The 1.3% rise recovers part of Wednesday's 4.3% fall; no reply was found to the NSE's 14 December request to clarify its September-quarter results.",
+   "sentiment": "positive",
+   "sources": [
+    {"name": "BazaarWatch (NSE notice on Kronox, 14 Dec)", "url": "https://bazaarwatch.com/announcement/381147/kronox-lab-sciences-limited-clarification-financial-results"}
+   ]
+  },
+  {
+   "match": ["MANORAMA"],
+   "theme": "Drifts lower, no fresh news",
+   "driver": "Company / other",
+   "reason": "No price-moving company news found today. The only recent filing is a routine notice of an investor plant visit tomorrow, 18 December.",
+   "sentiment": "negative",
+   "sources": [
+    {"name": "ScanX (Manorama plant visit, 15 Dec)", "url": "https://scanx.trade/stock-market-news/companies/manorama-industries-schedules-investor-plant-visit-december-18/58888274"}
+   ]
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-17",
+   "holding": "Hindustan Copper",
+   "match": ["HINDCOPPER"],
+   "headline": "Copper extends its rebound from a one-year low",
+   "summary": "LME copper traded 2% higher at $11,876 a tonne on Thursday morning as a rally in tech stocks improved the demand outlook, two days after its lowest close since December 2025.",
+   "impact": "positive",
+   "source_name": "Moneycontrol/Bloomberg (copper, 17 Dec)",
+   "source_url": "https://www.moneycontrol.com/europe/?url=https%3A%2F%2Fwww.moneycontrol.com%2Fnews%2Fbusiness%2Fcommodities%2Fcopper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand-14105800.html"
+  },
+  {
+   "date": "2026-12-17",
+   "holding": "Silver and gold funds",
+   "match": ["SILVERBEES", "GOLDBEES", "150615", "149760", "150737"],
+   "headline": "Gold and silver rebound on weak US factory data",
+   "summary": "MCX silver was up about 2.7% and gold about 1.25% in the afternoon as the dollar eased. Markets still put about an 83% chance on a US rate hike in January, which keeps pressure on both metals.",
+   "impact": "positive",
+   "source_name": "Upstox via Dailyhunt (gold and silver, 17 Dec)",
+   "source_url": "https://m.dailyhunt.in/news/india/english/upstox-epaper-upstox/gold+silver+market+tracker+dec+17+mcx+gold+soars+over+126+lakh+silver+surges+27+key+things+in+focus-newsid-n737005446"
+  },
+  {
+   "date": "2026-12-16",
+   "holding": "KRN Heat Exchanger",
+   "match": ["KRN"],
+   "headline": "KRN's company secretary resigns",
+   "summary": "Jitendra Kumar Sharma, company secretary and compliance officer, left at the close of 16 December, citing personal reasons and no other material reason.",
+   "impact": "neutral",
+   "source_name": "ScanX (KRN company secretary, 16 Dec)",
+   "source_url": "https://scanx.trade/stock-market-news/companies/krn-heat-exchanger-cs-jitendra-kumar-sharma-resigns-effective-dec-16/58972575"
+  },
+  {
+   "date": "2026-12-17",
+   "holding": "Market-wide",
+   "match": ["118632", "118989", "118778", "127042", "145137", "147946"],
+   "headline": "Oil climbs back towards $88 a barrel",
+   "summary": "Brent rose about 2% to $87.96 on Thursday morning, extending Wednesday's rebound from four-month lows after US stockpiles fell and drones struck tankers off Iraq. India imports most of its oil, so dearer crude adds to inflation and rupee risks.",
+   "impact": "negative",
+   "source_name": "HDFC Sky (market open, 17 Dec)",
+   "source_url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
+  }
+ ]
+}
