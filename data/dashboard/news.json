@@ -11,6 +11,17 @@
   "scope": "holding"
  },
  {
+  "date": "2026-12-18",
+  "holding": "Bond fund and equity funds",
+  "headline": "RBI minutes: five of six backed the 50 bps hike",
+  "summary": "Minutes of the 2–4 December meeting show five members voted for the 50 bps hike to 6% and one for 25 bps; the Governor expects inflation to hover around 6% for a longish period, and a Deputy Governor said it has not yet peaked. Members avoided signalling how far the tightening cycle will go.",
+  "impact": "negative",
+  "source_name": "Business Standard (MPC minutes, 18 Dec)",
+  "source_url": "https://www.business-standard.com/amp/finance/news/mpc-minutes-resilient-growth-broadening-price-pressures-drove-50-bps-hike-126121801226_1.html",
+  "isins": "INF204K01C15,INF109K01W82",
+  "scope": "holding"
+ },
+ {
   "date": "2026-12-17",
   "holding": "Behari Lal Engineering",
   "headline": "₹25 crore plan to add machining capacity",

@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "theme": "Silver",
+  "view": "Silver has fallen about 64% from its 52-week high of $117.85 as the Fed raised rates and signalled more hikes. It rebounded on 17 December, then fell about 2.4% to around $42.5 an ounce on 18 December after rate hikes by the ECB and Bank of Japan; it is down about 40% this year.",
+  "watch": "US PCE inflation on 23 December and the Fed's next decision on 27 January.",
+  "tone": "cautious",
+  "source_name": "FinScans (silver, 18 Dec)",
+  "source_url": "https://finscans.com/news/2026/12/18/silver-price-slips-243-to-4252-per-troy-ounce-on-friday"
+ },
+ {
+  "theme": "Small & mid caps",
+  "view": "Midcaps and smallcaps fell about 0.8% each on 16 December, slightly less than the Nifty, but more shares fell than rose. They tend to fall harder when rates rise or foreign investors sell; foreign investors have put in about $19 billion since November.",
+  "watch": "Foreign investor flows and the RBI's response to inflation above 6%.",
+  "tone": "mixed",
+  "source_name": "HDFC Sky (market close, 16 Dec)",
+  "source_url": "https://hdfcsky.com/news/market-close-report-today-december-16-2026-nifty-sensex-crash-as-it-psu-banks-drag"
+ },
+ {
+  "theme": "Technology",
+  "view": "Nifty IT fell 2.7% on 16 December as stronger US producer prices raised expectations of more Fed hikes, which could slow US client spending. The early-December rotation into Indian IT had lifted the index to a 10-month high on 7 December, so it has been volatile.",
+  "watch": "US data and the rupee; December-quarter results from mid-January.",
+  "tone": "mixed",
+  "source_name": "HDFC Sky (market close, 16 Dec)",
+  "source_url": "https://hdfcsky.com/news/market-close-report-today-december-16-2026-nifty-sensex-crash-as-it-psu-banks-drag"
+ },
+ {
+  "theme": "Copper & metals",
+  "view": "LME copper touched $11,490.50 a tonne on 15 December, a 12-month low, and US copper is about 23% below September's record. A strong dollar, doubts about AI and EV demand, slower Chinese factory output and an expected 2027 surplus weigh on it; prices edged up on 16 December. That removes much of the price support behind Hindustan Copper's September-quarter profit surge.",
+  "watch": "Global copper prices, the dollar and planned output cuts by Chinese smelters.",
+  "tone": "cautious",
+  "source_name": "Spreadex (copper, 16 Dec)",
+  "source_url": "https://www.spreadex.com/financials/news-analysis/financial-trading-blog/16-12-2026"
+ },
+ {
+  "theme": "Interest rates",
+  "view": "The RBI raised the repo rate 50 bps to 6% on 4 December, its largest hike in over four years. Minutes released 18 December show a 5–1 vote, with the Governor expecting inflation around 6% for a longish period and a Deputy Governor saying it has not yet peaked; members declined to signal how far hikes will go. November CPI was 6.17%.",
+  "watch": "December CPI in mid-January and the RBI decision on 5 February.",
+  "tone": "cautious",
+  "source_name": "Business Standard (MPC minutes, 18 Dec)",
+  "source_url": "https://www.business-standard.com/amp/finance/news/mpc-minutes-resilient-growth-broadening-price-pressures-drove-50-bps-hike-126121801226_1.html"
+ }
+]
