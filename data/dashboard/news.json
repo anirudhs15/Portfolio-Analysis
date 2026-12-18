@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-18",
+  "holding": "Silver and gold funds",
+  "headline": "Gold and silver fall as rate-hike bets build",
+  "summary": "MCX silver fell about 1.6% and gold about 1% as the dollar stayed strong; the ECB raised rates on Thursday and the Bank of Japan on Friday, and markets see an 85% chance of a US hike in January.",
+  "impact": "negative",
+  "source_name": "Upstox (gold and silver, 18 Dec)",
+  "source_url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/",
+  "isins": "INF846K015J4,INF204KC1378,INF179KC1DU7,INF204KC1402,INF204KB17I5",
+  "scope": "holding"
+ },
+ {
+  "date": "2026-12-17",
+  "holding": "Behari Lal Engineering",
+  "headline": "₹25 crore plan to add machining capacity",
+  "summary": "The board approved about ₹25 crore, funded from internal cash, to raise steel melting shop machining capacity from 20,000 to about 30,000 tonnes a year by December 2027; current capacity is fully used.",
+  "impact": "positive",
+  "source_name": "EquityBulls (Behari Lal capex, 17 Dec)",
+  "source_url": "https://www.equitybulls.com/news/380843/behari-lal-engineering-ltd-approves-capex-approx-rs",
+  "isins": "INE1EEM01017",
+  "scope": "holding"
+ },
+ {
   "date": "2026-12-17",
   "holding": "Hindustan Copper",
   "headline": "Copper extends its rebound from a one-year low",
@@ -41,50 +63,6 @@
   "source_name": "ScanX (KRN company secretary, 16 Dec)",
   "source_url": "https://scanx.trade/stock-market-news/companies/krn-heat-exchanger-cs-jitendra-kumar-sharma-resigns-effective-dec-16/58972575",
   "isins": "INE0Q3J01015",
-  "scope": "holding"
- },
- {
-  "date": "2026-12-16",
-  "holding": "Hindustan Copper",
-  "headline": "Copper bounces from its one-year low on China supply worries",
-  "summary": "LME copper rose 1.2% to $11,744 a tonne on Wednesday morning after Tuesday's close of $11,601.50, the lowest since December 2025. Shipping delays to China and a temporary Congo export curb on 45 producers helped, while AI-spending and US rate worries remain.",
-  "impact": "positive",
-  "source_name": "Moneycontrol/Bloomberg (copper, 16 Dec)",
-  "source_url": "https://www.moneycontrol.com/news/business/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports-14105028.html",
-  "isins": "INE531E01026",
-  "scope": "holding"
- },
- {
-  "date": "2026-12-16",
-  "holding": "Silver and gold funds",
-  "headline": "Gold and silver fall as the dollar firms and US hike bets grow",
-  "summary": "US core producer prices rose 0.4% in November against 0.2% expected, and markets put over an 80% chance on another Fed hike in January. MCX silver was down about 2% and gold about 1.2% during the day.",
-  "impact": "negative",
-  "source_name": "Moneycontrol (gold and silver, 16 Dec)",
-  "source_url": "https://www.moneycontrol.com/news/business/personal-finance/gold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14104932.html",
-  "isins": "INF846K015J4,INF204KC1378,INF179KC1DU7,INF204KC1402,INF204KB17I5",
-  "scope": "holding"
- },
- {
-  "date": "2026-12-16",
-  "holding": "Market-wide",
-  "headline": "Foreign investors were net buyers even as the market fell",
-  "summary": "Provisional exchange data shows foreign investors bought a net ₹1,984 crore of Indian shares on 16 December, while domestic institutions sold a net ₹426 crore.",
-  "impact": "positive",
-  "source_name": "Market Dekho (FII/DII data, 16 Dec)",
-  "source_url": "https://market-dekho.com/fii-dii-data",
-  "isins": "INF204K01XI3,INF204K01K15,INF247L01445,INF179K01XQ0,INF205K013T3,INF194KB1AL4",
-  "scope": "holding"
- },
- {
-  "date": "2026-12-14",
-  "holding": "Kronox Lab Sciences",
-  "headline": "NSE asks Kronox to clarify its September-quarter results",
-  "summary": "The exchange sought a clarification on 14 December about the results filing under SEBI's Regulation 33. The notice does not spell out the issue, and the company's response was awaited.",
-  "impact": "neutral",
-  "source_name": "BazaarWatch (NSE notice on Kronox, 14 Dec)",
-  "source_url": "https://bazaarwatch.com/announcement/381147/kronox-lab-sciences-limited-clarification-financial-results",
-  "isins": "INE0ATZ01017",
   "scope": "holding"
  }
 ]

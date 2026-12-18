@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-18",
+  "market_wrap": {
+    "text": "The Nifty ended 0.27% higher at about 25,729 after recovering from an early fall of roughly 0.4%, when rising crude oil weighed on auto, FMCG and bank shares. IT led the recovery (Nifty IT +1.35%) after Accenture's quarterly results and a strong overnight Nasdaq; no closing report was published yet, so the close figures are from the portfolio's own data.",
+    "source_name": "Upstox (market at 9:38 am, 18 Dec)",
+    "source_url": "https://upstox.com/news/market-news/stocks/nifty-50-falls-100-pts-sensex-trades-around-83-180-amid-selling-in-auto-fmcg-stocks-nifty-it-in-the-green/article-205261/"
+  },
+  "reasons": [
+    {"match": ["NETWEB"], "theme": "Rises with the IT rally", "driver": "Sector",
+     "reason": "No company news found today. Technology shares were the day's strongest sector (Nifty IT +1.35%) after Accenture reported revenue up 4% with steady bookings and a strong overnight Nasdaq rally, and Netweb rose more than the sector.",
+     "sentiment": "positive",
+     "sources": [{"name": "Upstox (IT stocks after Accenture results, 18 Dec)", "url": "https://upstox.com/news/market-news/stocks/infosys-tcs-hcl-tech-it-stocks-in-spotlight-after-accenture-q1-earnings-what-you-need-to-know/article-205257/"}]},
+    {"match": ["BLEL"], "theme": "Board approves ₹25 crore expansion", "driver": "Company news",
+     "reason": "After Wednesday's close the board approved about ₹25 crore of capital spending to add 10,000 tonnes a year of machining capacity at its steel melting shop division, where current capacity is fully used. It will be paid for from internal cash, with work starting 21 December and finishing around December 2027.",
+     "sentiment": "positive",
+     "sources": [{"name": "EquityBulls (Behari Lal capex, 17 Dec)", "url": "https://www.equitybulls.com/news/380843/behari-lal-engineering-ltd-approves-capex-approx-rs"},
+                 {"name": "Perivis (Behari Lal capacity expansion, 18 Dec)", "url": "https://blog.perivis.com/2026/12/18/behari-lal-engineering-capacity-expansion/"}]},
+    {"match": ["KRONOX"], "theme": "Falls with no fresh news", "driver": "Company / other", 
+     "reason": "No company news found today. The latest items found are from November, when new promoter Indo Borax pledged more Kronox shares as security for a ₹225 crore loan.",
+     "sentiment": "negative",
+     "sources": [{"name": "Tulsian AI (Kronox news)", "url": "https://news.tulsian.ai/news/tags/kronox-lab-sciences-limited.html"}]},
+    {"match": ["KRN"], "theme": "Rises with no clear trigger", "driver": "Company / other",
+     "reason": "No company news found today that explains the 4% rise. The share has moved sharply in December without a stated trigger; the last filing found was the company secretary's resignation on 16 December.",
+     "sentiment": "positive",
+     "sources": [{"name": "MarketsMojo (KRN week to 4 Dec)", "url": "https://www.marketsmojo.com/news/stocks-in-action/krn-heat-exchanger-gains-931-4-key-technical-shifts-driving-the-week-4284262"},
+                 {"name": "ScanX (KRN company secretary, 16 Dec)", "url": "https://scanx.trade/stock-market-news/companies/krn-heat-exchanger-cs-jitendra-kumar-sharma-resigns-effective-dec-16/58972575"}]},
+    {"match": ["SILVERBEES", "150615", "149760", "150737"], "theme": "Silver slips on rate-hike worries", "driver": "Commodity",
+     "reason": "MCX silver was down about 1.6% in the afternoon on a strong dollar and expectations of further US rate rises in 2027; markets put about an 85% chance on a January hike after rate increases by the ECB and Bank of Japan this week.",
+     "sentiment": "negative",
+     "sources": [{"name": "Upstox (gold and silver, 18 Dec)", "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/"}]},
+    {"match": ["GOLDBEES"], "theme": "Gold eases", "driver": "Commodity",
+     "reason": "MCX February gold was down about 1% at ₹1,25,846 per 10 g in the afternoon, for the same reasons as silver.",
+     "sentiment": "negative",
+     "sources": [{"name": "Upstox (gold and silver, 18 Dec)", "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/"}]}
+  ],
+  "news": [
+    {"date": "2026-12-17", "holding": "Behari Lal Engineering", "match": ["BLEL"], "headline": "₹25 crore plan to add machining capacity", "summary": "The board approved about ₹25 crore, funded from internal cash, to raise steel melting shop machining capacity from 20,000 to about 30,000 tonnes a year by December 2027; current capacity is fully used.", "impact": "positive", "source_name": "EquityBulls (Behari Lal capex, 17 Dec)", "source_url": "https://www.equitybulls.com/news/380843/behari-lal-engineering-ltd-approves-capex-approx-rs"},
+    {"date": "2026-12-18", "holding": "Silver and gold funds", "match": ["SILVERBEES", "GOLDBEES", "150615", "149760", "150737"], "headline": "Gold and silver fall as rate-hike bets build", "summary": "MCX silver fell about 1.6% and gold about 1% as the dollar stayed strong; the ECB raised rates on Thursday and the Bank of Japan on Friday, and markets see an 85% chance of a US hike in January.", "impact": "negative", "source_name": "Upstox (gold and silver, 18 Dec)", "source_url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/"}
+  ]
+}
